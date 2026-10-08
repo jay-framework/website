@@ -1,6 +1,14 @@
 <html lang="en">
 
 <head>
+  <!-- Google tag (gtag.js) -->
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-SZ2707EPQV" jay-script="allow"></script>
+  <script jay-script="allow">
+    window.dataLayer = window.dataLayer || [];
+    function gtag() { dataLayer.push(arguments); }
+    gtag("js", new Date());
+    gtag("config", "G-SZ2707EPQV");
+  </script>
   <title>{post.title} — Wix Design Log</title>
   <meta name="description" content="{post.description}">
   <script type="application/jay-data" contract="./page.jay-contract"></script>

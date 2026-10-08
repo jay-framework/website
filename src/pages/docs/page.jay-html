@@ -1,6 +1,14 @@
 <html lang="en">
 
 <head>
+  <!-- Google tag (gtag.js) -->
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-SZ2707EPQV" jay-script="allow"></script>
+  <script jay-script="allow">
+    window.dataLayer = window.dataLayer || [];
+    function gtag() { dataLayer.push(arguments); }
+    gtag("js", new Date());
+    gtag("config", "G-SZ2707EPQV");
+  </script>
   <title>Documentation — The Agent Kit | Jay Framework</title>
   <meta name="description"
     content="The Jay Stack Agent Kit — documentation written for AI agents, readable by humans. Role-specific guides for Designer, Developer, Plugin Developer, and DevOps.">

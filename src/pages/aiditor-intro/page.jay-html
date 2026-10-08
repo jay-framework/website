@@ -1,6 +1,14 @@
 <html lang="en">
 
 <head>
+  <!-- Google tag (gtag.js) -->
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-SZ2707EPQV" jay-script="allow"></script>
+  <script jay-script="allow">
+    window.dataLayer = window.dataLayer || [];
+    function gtag() { dataLayer.push(arguments); }
+    gtag("js", new Date());
+    gtag("config", "G-SZ2707EPQV");
+  </script>
   <title>AIditor — Visual Editor for Jay Stack | Jay Framework</title>
   <meta name="description"
     content="Learn how to use AIditor: live preview, point-and-shoot annotations, Add Menu, video capture, and AI agent integration for Jay Stack projects.">
