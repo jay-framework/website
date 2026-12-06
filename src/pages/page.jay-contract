@@ -10,3 +10,13 @@ tags:
     type: data
     dataType: string
     phase: slow
+
+  - tag: heroWeave
+    type: interactive
+    elementType: HTMLDivElement
+    description: Hero animation stage (the spider weaving a website)
+
+  - tag: heroReplay
+    type: interactive
+    elementType: HTMLButtonElement
+    description: Replays the hero weaving animation

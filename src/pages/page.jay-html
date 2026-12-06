@@ -24,6 +24,8 @@
   <script type="application/jay-headless" plugin="@jay-framework/ui-kit" contract="clipboard-copy"></script>
   <link rel="icon" type="image/svg+xml"
     href="https://static.wixstatic.com/shapes/c569b3_448c7c0df8024b2786885af2054a24a8.svg">
+  <link rel="preload" as="image" fetchpriority="high"
+    href="https://static.wixstatic.com/media/c569b3_c77476bfb6564842814a9b4f3b6854fb~mv2.png/v1/fit/w_640,h_640/file.webp">
   <link rel="stylesheet" href="../styles/theme.css">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -132,12 +134,108 @@
       border-radius: 50%;
     }
 
-    .hero-logo {
+
+    /* ── Hero weave: the spider spins a website out of silk (animated by hero-weave.ts) ── */
+    .hero-weave {
       position: relative;
-      width: 100%;
       z-index: 1;
-      filter: brightness(1.1) drop-shadow(0 25px 50px rgba(0, 0, 0, 0.5));
+      width: 100%;
+      aspect-ratio: 1000 / 900;
     }
+
+    .hero-weave-svg {
+      position: absolute;
+      inset: 0;
+      width: 100%;
+      height: 100%;
+      overflow: visible;
+    }
+
+    .weave-drag {
+      stroke: #cfeeff;
+      stroke-opacity: 0.55;
+      stroke-width: 1.4;
+    }
+
+    .weave-feed {
+      stroke: #e6f8ff;
+      stroke-width: 1.3;
+      stroke-opacity: 0;
+    }
+
+    .weave-site {
+      stroke: #cdeeff;
+      stroke-linecap: round;
+      stroke-linejoin: round;
+      filter: drop-shadow(0 0 3px rgba(90, 209, 255, 0.4));
+    }
+
+    .weave-site path {
+      stroke-opacity: 0.35;
+    }
+
+    .weave-tip {
+      fill: #e9faff;
+      filter: drop-shadow(0 0 4px #5ad1ff) drop-shadow(0 0 10px #5ad1ff);
+    }
+
+    .weave-glow {
+      mix-blend-mode: screen;
+      opacity: 0.6;
+    }
+
+    .weave-glow circle {
+      fill: #ff3344;
+    }
+
+    .weave-lid {
+      fill: #4f86c6;
+      stroke: #16264d;
+      stroke-width: 5;
+    }
+
+    /* Until the script takes over, keep the finished page hidden so it doesn't flash before weaving;
+       if the script never runs, it fades in on its own. */
+    @media (prefers-reduced-motion: no-preference) {
+      .hero-weave:not(.is-live) .weave-site {
+        opacity: 0;
+        animation: weave-fallback 0.6s ease 2.5s forwards;
+      }
+    }
+
+    @keyframes weave-fallback {
+      to {
+        opacity: 1;
+      }
+    }
+
+    .hero-replay {
+      position: relative;
+      z-index: 1;
+      display: block;
+      min-height: 44px;
+      margin: 0 auto;
+      padding: 0 12px;
+      border: none;
+      background: none;
+      color: var(--color-text-muted);
+      font-family: var(--font-body, inherit);
+      font-size: 14px;
+      text-decoration: underline;
+      text-underline-offset: 3px;
+      cursor: pointer;
+    }
+
+    .hero-replay:hover {
+      color: var(--color-primary);
+    }
+
+    @media (prefers-reduced-motion: reduce) {
+      .hero-replay {
+        display: none;
+      }
+    }
+
 
     .hero-headline {
       position: relative;
@@ -1604,11 +1702,93 @@
         <div class="container">
           <div class="hero-content">
             <div class="hero-logo-wrapper">
-              <div class="hero-logo-glow"></div><img class="hero-logo"
-                src="https://static.wixstatic.com/media/c569b3_c77476bfb6564842814a9b4f3b6854fb~mv2.png/v1/fit/w_500,h_500/file.webp"
-                srcset="https://static.wixstatic.com/media/c569b3_c77476bfb6564842814a9b4f3b6854fb~mv2.png/v1/fit/w_300%2Ch_300/file.webp 300w, https://static.wixstatic.com/media/c569b3_c77476bfb6564842814a9b4f3b6854fb~mv2.png/v1/fit/w_500%2Ch_500/file.webp 500w"
-                sizes="(max-width: 600px) 80vw, 500px" alt="Jay Framework Logo" width="500"
-                height="500" loading="eager" fetchpriority="high">
+              <div class="hero-logo-glow"></div>
+              <div class="hero-weave" ref="heroWeave">
+                <svg class="hero-weave-svg" viewBox="0 0 1000 900" role="img"
+                  aria-label="The Jay spider weaving a website out of silk">
+                  <line class="weave-drag" data-weave="drag" x1="500.0" y1="-40" x2="500.0" y2="47"></line>
+                  <g class="weave-site" data-weave="site">
+                    <path d="M108 300H892Q910 300 910 318V842Q910 860 892 860H108Q90 860 90 842V318Q90 300 108 300Z" fill="#0b111c" stroke-width="1.8" data-fill="#0b111c"></path>
+                    <path d="M90 346H910" fill="none" stroke-width="1.8"></path>
+                    <path d="M112 323a6 6 0 1 0 12 0a6 6 0 1 0 -12 0" fill="#ff6b6b" stroke-width="1.8" data-fill="#ff6b6b"></path>
+                    <path d="M134 323a6 6 0 1 0 12 0a6 6 0 1 0 -12 0" fill="#ffd166" stroke-width="1.8" data-fill="#ffd166"></path>
+                    <path d="M156 323a6 6 0 1 0 12 0a6 6 0 1 0 -12 0" fill="#06d6a0" stroke-width="1.8" data-fill="#06d6a0"></path>
+                    <path d="M212 311H608Q620 311 620 323V323Q620 335 608 335H212Q200 335 200 323V323Q200 311 212 311Z" fill="#1a2232" stroke-width="1.8" data-fill="#1a2232"></path>
+                    <path d="M118 380a12 12 0 1 0 24 0a12 12 0 1 0 -24 0" fill="#5ad1ff" stroke-width="1.8" data-fill="#5ad1ff"></path>
+                    <path d="M156 374H214Q220 374 220 380V380Q220 386 214 386H156Q150 386 150 380V380Q150 374 156 374Z" fill="#e6f7ff" stroke-width="1.8" data-fill="#e6f7ff"></path>
+                    <path d="M646 374H684Q690 374 690 380V380Q690 386 684 386H646Q640 386 640 380V380Q640 374 646 374Z" fill="#7d8ba1" stroke-width="1.8" data-fill="#7d8ba1"></path>
+                    <path d="M716 374H754Q760 374 760 380V380Q760 386 754 386H716Q710 386 710 380V380Q710 374 716 374Z" fill="#7d8ba1" stroke-width="1.8" data-fill="#7d8ba1"></path>
+                    <path d="M786 374H824Q830 374 830 380V380Q830 386 824 386H786Q780 386 780 380V380Q780 374 786 374Z" fill="#7d8ba1" stroke-width="1.8" data-fill="#7d8ba1"></path>
+                    <path d="M138 420H502Q510 420 510 428V444Q510 452 502 452H138Q130 452 130 444V428Q130 420 138 420Z" fill="#e6f7ff" stroke-width="1.8" data-fill="#e6f7ff"></path>
+                    <path d="M138 462H412Q420 462 420 470V486Q420 494 412 494H138Q130 494 130 486V470Q130 462 138 462Z" fill="#e6f7ff" stroke-width="1.8" data-fill="#e6f7ff"></path>
+                    <path d="M135 512H485Q490 512 490 517V517Q490 522 485 522H135Q130 522 130 517V517Q130 512 135 512Z" fill="#7d8ba1" stroke-width="1.8" data-fill="#7d8ba1"></path>
+                    <path d="M135 530H425Q430 530 430 535V535Q430 540 425 540H135Q130 540 130 535V535Q130 530 135 530Z" fill="#7d8ba1" stroke-width="1.8" data-fill="#7d8ba1"></path>
+                    <path d="M140 562H260Q270 562 270 572V594Q270 604 260 604H140Q130 604 130 594V572Q130 562 140 562Z" fill="#5ad1ff" stroke-width="1.8" data-fill="#5ad1ff"></path>
+                    <path d="M294 562H454Q464 562 464 572V594Q464 604 454 604H294Q284 604 284 594V572Q284 562 294 562Z" fill="#1c2333" stroke-width="1.8" data-fill="#1c2333"></path>
+                    <path d="M720 490L815.0 490.0" fill="none" stroke-width="1.3"></path>
+                    <path d="M720 490L787.2 557.2" fill="none" stroke-width="1.3"></path>
+                    <path d="M720 490L720.0 585.0" fill="none" stroke-width="1.3"></path>
+                    <path d="M720 490L652.8 557.2" fill="none" stroke-width="1.3"></path>
+                    <path d="M720 490L625.0 490.0" fill="none" stroke-width="1.3"></path>
+                    <path d="M720 490L652.8 422.8" fill="none" stroke-width="1.3"></path>
+                    <path d="M720 490L720.0 395.0" fill="none" stroke-width="1.3"></path>
+                    <path d="M720 490L787.2 422.8" fill="none" stroke-width="1.3"></path>
+                    <path d="M692 490a28 28 0 1 0 56 0a28 28 0 1 0 -56 0" fill="none" stroke-width="1.3"></path>
+                    <path d="M668 490a52 52 0 1 0 104 0a52 52 0 1 0 -104 0" fill="none" stroke-width="1.3"></path>
+                    <path d="M644 490a76 76 0 1 0 152 0a76 76 0 1 0 -152 0" fill="none" stroke-width="1.3"></path>
+                    <path d="M144 650H336Q350 650 350 664V806Q350 820 336 820H144Q130 820 130 806V664Q130 650 144 650Z" fill="#121a28" stroke-width="1.8" data-fill="#121a28"></path>
+                    <path d="M148 686a14 14 0 1 0 28 0a14 14 0 1 0 -28 0" fill="#5ad1ff" stroke-width="1.8" data-fill="#5ad1ff"></path>
+                    <path d="M156 716H274Q280 716 280 722V722Q280 728 274 728H156Q150 728 150 722V722Q150 716 156 716Z" fill="#cfe9f7" stroke-width="1.8" data-fill="#cfe9f7"></path>
+                    <path d="M154 740H321Q325 740 325 744V744Q325 748 321 748H154Q150 748 150 744V744Q150 740 154 740Z" fill="#4b5a70" stroke-width="1.8" data-fill="#4b5a70"></path>
+                    <path d="M154 756H296Q300 756 300 760V760Q300 764 296 764H154Q150 764 150 760V760Q150 756 154 756Z" fill="#4b5a70" stroke-width="1.8" data-fill="#4b5a70"></path>
+                    <path d="M404 650H596Q610 650 610 664V806Q610 820 596 820H404Q390 820 390 806V664Q390 650 404 650Z" fill="#121a28" stroke-width="1.8" data-fill="#121a28"></path>
+                    <path d="M408 686a14 14 0 1 0 28 0a14 14 0 1 0 -28 0" fill="#5ad1ff" stroke-width="1.8" data-fill="#5ad1ff"></path>
+                    <path d="M416 716H534Q540 716 540 722V722Q540 728 534 728H416Q410 728 410 722V722Q410 716 416 716Z" fill="#cfe9f7" stroke-width="1.8" data-fill="#cfe9f7"></path>
+                    <path d="M414 740H581Q585 740 585 744V744Q585 748 581 748H414Q410 748 410 744V744Q410 740 414 740Z" fill="#4b5a70" stroke-width="1.8" data-fill="#4b5a70"></path>
+                    <path d="M414 756H556Q560 756 560 760V760Q560 764 556 764H414Q410 764 410 760V760Q410 756 414 756Z" fill="#4b5a70" stroke-width="1.8" data-fill="#4b5a70"></path>
+                    <path d="M664 650H856Q870 650 870 664V806Q870 820 856 820H664Q650 820 650 806V664Q650 650 664 650Z" fill="#121a28" stroke-width="1.8" data-fill="#121a28"></path>
+                    <path d="M668 686a14 14 0 1 0 28 0a14 14 0 1 0 -28 0" fill="#5ad1ff" stroke-width="1.8" data-fill="#5ad1ff"></path>
+                    <path d="M676 716H794Q800 716 800 722V722Q800 728 794 728H676Q670 728 670 722V722Q670 716 676 716Z" fill="#cfe9f7" stroke-width="1.8" data-fill="#cfe9f7"></path>
+                    <path d="M674 740H841Q845 740 845 744V744Q845 748 841 748H674Q670 748 670 744V744Q670 740 674 740Z" fill="#4b5a70" stroke-width="1.8" data-fill="#4b5a70"></path>
+                    <path d="M674 756H816Q820 756 820 760V760Q820 764 816 764H674Q670 764 670 760V760Q670 756 674 756Z" fill="#4b5a70" stroke-width="1.8" data-fill="#4b5a70"></path>
+                  </g>
+                  <line class="weave-feed" data-weave="feed" x1="0" y1="0" x2="0" y2="0"></line>
+                  <g data-weave="spider" transform="translate(337.55 40) scale(0.18)">
+                    <image href="https://static.wixstatic.com/media/c569b3_c77476bfb6564842814a9b4f3b6854fb~mv2.png/v1/fit/w_640,h_640/file.webp" width="1805" height="1221"></image>
+                    <g class="weave-glow" data-weave="glow">
+                      <circle cx="802" cy="680" r="66" fill-opacity="0.45"></circle>
+                      <circle cx="802" cy="680" r="89" fill-opacity="0.22"></circle>
+                      <circle cx="802" cy="680" r="119" fill-opacity="0.1"></circle>
+                      <circle cx="987" cy="680" r="66" fill-opacity="0.45"></circle>
+                      <circle cx="987" cy="680" r="89" fill-opacity="0.22"></circle>
+                      <circle cx="987" cy="680" r="119" fill-opacity="0.1"></circle>
+                      <circle cx="742" cy="556" r="24" fill-opacity="0.45"></circle>
+                      <circle cx="742" cy="556" r="32" fill-opacity="0.22"></circle>
+                      <circle cx="742" cy="556" r="43" fill-opacity="0.1"></circle>
+                      <circle cx="1042" cy="556" r="24" fill-opacity="0.45"></circle>
+                      <circle cx="1042" cy="556" r="32" fill-opacity="0.22"></circle>
+                      <circle cx="1042" cy="556" r="43" fill-opacity="0.1"></circle>
+                      <circle cx="691" cy="627" r="31" fill-opacity="0.45"></circle>
+                      <circle cx="691" cy="627" r="42" fill-opacity="0.22"></circle>
+                      <circle cx="691" cy="627" r="56" fill-opacity="0.1"></circle>
+                      <circle cx="1096" cy="626" r="31" fill-opacity="0.45"></circle>
+                      <circle cx="1096" cy="626" r="42" fill-opacity="0.22"></circle>
+                      <circle cx="1096" cy="626" r="56" fill-opacity="0.1"></circle>
+                    </g>
+                    <g data-weave="lids">
+                      <path class="weave-lid" d="" data-cx="802" data-cy="680" data-r="72"></path>
+                      <path class="weave-lid" d="" data-cx="987" data-cy="680" data-r="72"></path>
+                      <path class="weave-lid" d="" data-cx="742" data-cy="556" data-r="30"></path>
+                      <path class="weave-lid" d="" data-cx="1042" data-cy="556" data-r="30"></path>
+                      <path class="weave-lid" d="" data-cx="691" data-cy="627" data-r="37"></path>
+                      <path class="weave-lid" d="" data-cx="1096" data-cy="626" data-r="37"></path>
+                    </g>
+                  </g>
+                  <circle class="weave-tip" data-weave="tip" cx="0" cy="0" r="7" opacity="0"></circle>
+                </svg>
+              </div>
+              <button type="button" class="hero-replay" ref="heroReplay"
+                aria-label="Replay the weaving animation">Replay</button>
             </div>
             <div>
               <h1 class="hero-headline"><span class="hero-headline-base">The web framework for AI

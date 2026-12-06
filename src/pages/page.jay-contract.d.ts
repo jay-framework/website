@@ -1,4 +1,4 @@
-import {JayContract} from "@jay-framework/runtime";
+import {HTMLElementCollectionProxy, HTMLElementProxy, JayContract} from "@jay-framework/runtime";
 
 
 export interface PageViewState {
@@ -12,8 +12,16 @@ export type PageFastViewState = {};
 
 export type PageInteractiveViewState = {};
 
-export interface PageRefs {}
 
-export interface PageRepeatedRefs {}
+export interface PageRefs {
+  heroWeave: HTMLElementProxy<PageViewState, HTMLDivElement>,
+  heroReplay: HTMLElementProxy<PageViewState, HTMLButtonElement>
+}
+
+
+export interface PageRepeatedRefs {
+  heroWeave: HTMLElementCollectionProxy<PageViewState, HTMLDivElement>,
+  heroReplay: HTMLElementCollectionProxy<PageViewState, HTMLButtonElement>
+}
 
 export type PageContract = JayContract<PageViewState, PageRefs, PageSlowViewState, PageFastViewState, PageInteractiveViewState>
