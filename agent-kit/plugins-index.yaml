@@ -80,6 +80,17 @@ plugins:
   - name: wix-server-client
     path: ./node_modules/@jay-framework/wix-server-client
     contracts: []
+    actions:
+      - name: getDashboardUrl
+        description: Dev-only. Build the Wix dashboard URL for a dashboard path (site id
+          read server-side), e.g. path
+          "wix-stores/products/product/<productId>". Use it to send the site
+          owner to dashboard-managed content instead of editing code or data.
+        path: ./node_modules/@jay-framework/wix-server-client/dist/actions/get-dashboard-url.jay-action
+      - name: syncSession
+        description: Mirror the browser's Wix access token into the httpOnly wix_session
+          cookie after verifying it with token-info, or clear it.
+        path: ./node_modules/@jay-framework/wix-server-client/dist/actions/sync-session.jay-action
     services:
       - name: wix-client
         marker: WIX_CLIENT_SERVICE
@@ -201,6 +212,27 @@ plugins:
       - name: rerunPluginSetupAction
         description: Re-run jay-stack setup for a plugin
         path: ./node_modules/@jay-framework/aiditor/dist/actions/rerun-plugin-setup.jay-action
+      - name: getShareStatusAction
+        description: Local (or fetched) status of shared plugins (DL#68)
+        path: ./node_modules/@jay-framework/aiditor/dist/actions/get-share-status.jay-action
+      - name: runShareLinkAction
+        description: Import a shared plugin from git via shareLink (DL#68)
+        path: ./node_modules/@jay-framework/aiditor/dist/actions/run-share-link.jay-action
+      - name: checkShareIncomingAction
+        description: Dry-run sharePull to list incoming files (DL#68)
+        path: ./node_modules/@jay-framework/aiditor/dist/actions/check-share-incoming.jay-action
+      - name: runSharePullAction
+        description: Update a shared plugin via sharePull (DL#68)
+        path: ./node_modules/@jay-framework/aiditor/dist/actions/run-share-pull.jay-action
+      - name: runSharePushAction
+        description: Publish committed changes via sharePush (DL#68)
+        path: ./node_modules/@jay-framework/aiditor/dist/actions/run-share-push.jay-action
+      - name: runSharePublishAction
+        description: Share the site design system via sharePublish (DL#68)
+        path: ./node_modules/@jay-framework/aiditor/dist/actions/run-share-publish.jay-action
+      - name: runShareRestoreAction
+        description: Download shared plugins via shareRestore (DL#68)
+        path: ./node_modules/@jay-framework/aiditor/dist/actions/run-share-restore.jay-action
       - name: syncAddPagePluginManifestAction
         description: Sync selected plugins to content.md managed section and request.json
         path: ./node_modules/@jay-framework/aiditor/dist/actions/sync-add-page-plugin-manifest.jay-action
@@ -260,6 +292,38 @@ plugins:
     routes:
       - path: /aiditor
         description: AIditor — visual AI-driven code editor
+  - name: aiditor-borders
+    path: ./node_modules/@jay-framework/aiditor-borders
+    contracts: []
+  - name: aiditor-galleries
+    path: ./node_modules/@jay-framework/aiditor-galleries
+    contracts:
+      - name: gallery
+        description: Active-item engine for slideshows, thumbnails, stacks, 3D carousels
+          and lightboxes — index, prev/next, thumbs, swipe, keyboard, autoplay,
+          dialog; CSS hooks --offset / data-gallery-state on items
+        type: static
+        path: ./node_modules/@jay-framework/aiditor-galleries/dist/gallery.jay-contract
+      - name: pointer-track
+        description: Writes pointer position as CSS variables on a surface and the
+          hovered item — tilt grids, spotlights, cursor-following previews
+        type: static
+        path: ./node_modules/@jay-framework/aiditor-galleries/dist/pointer-track.jay-contract
+  - name: aiditor-inputs
+    path: ./node_modules/@jay-framework/aiditor-inputs
+    contracts: []
+  - name: aiditor-layouts
+    path: ./node_modules/@jay-framework/aiditor-layouts
+    contracts: []
+  - name: aiditor-motion
+    path: ./node_modules/@jay-framework/aiditor-motion
+    contracts: []
+  - name: aiditor-navigation
+    path: ./node_modules/@jay-framework/aiditor-navigation
+    contracts: []
+  - name: aiditor-overlays
+    path: ./node_modules/@jay-framework/aiditor-overlays
+    contracts: []
   - name: aiditor-quill
     path: ./node_modules/@jay-framework/aiditor-quill
     contracts: []
@@ -289,5 +353,7 @@ plugins:
           rebuild
     commands:
       - name: upload-public
+        description: Upload local public/ files to Wix Media Manager
       - name: rebuild-index
+        description: Rebuild agent-kit media index from current Wix Media Manager state
 designSystemIndex: ./design-system-index.yaml
