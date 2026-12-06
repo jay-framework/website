@@ -10,6 +10,12 @@
  */
 
 const URLS = [
+    "https://npm.dev.wixpress.com/api/npm/npm-repos/@jay-framework/wix-utils/-/wix-utils-0.25.5.tgz",
+    "https://npm.dev.wixpress.com/api/npm/npm-repos/@jay-framework/wix-media/-/wix-media-0.25.5.tgz",
+    "https://npm.dev.wixpress.com/is-number",
+    "https://npm.dev.wixpress.com/picomatch",
+    "https://npm.dev.wixpress.com/api/npm/npm-repos/@jay-framework/wix-server-client/-/wix-server-client-0.25.5.tgz",
+    "https://npm.dev.wixpress.com/@jay-framework%2fagent-skills",
     "https://npm.dev.wixpress.com/api/npm/npm-repos/@jay-framework/data-files/-/data-files-0.25.0.tgz",
     "https://npm.dev.wixpress.com/@nodelib%2ffs.walk",
     "https://npm.dev.wixpress.com/@nodelib%2ffs.stat",

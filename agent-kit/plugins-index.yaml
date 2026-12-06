@@ -91,6 +91,13 @@ plugins:
   - name: a11y-validator
     path: ./node_modules/@jay-framework/a11y-validator
     contracts: []
+  - name: agent-skills
+    path: ./node_modules/@jay-framework/agent-skills
+    contracts: []
+    commands:
+      - name: publish-skills
+        description: Package authored skills into /.well-known/agent-skills/ with fresh
+          sha256 digests
   - name: aiditor
     path: ./node_modules/@jay-framework/aiditor
     contracts:

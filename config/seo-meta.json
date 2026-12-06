@@ -315,9 +315,9 @@
     "description": "Read HTTP cookies and set response headers during fast phase. Enable login protection and cache control for member-specific content rendering."
   },
   "design-log/jay/142-plugin-cli-commands": {
-    "hash": "3c81fb56edc652e2",
+    "hash": "9c14c58d827e4f08",
     "title": "Plugin CLI Commands",
-    "description": "Define CLI commands for plugins via jay-stack run. Create one-shot terminal operations with service access, argument validation, and real-time feedback."
+    "description": "Expose CLI commands from plugins for admin operations. One-shot tasks with initialized services, typed arguments, and full discoverability."
   },
   "design-log/jay/142-ui-kit-add-menu-contribution": {
     "hash": "489c8c39d9d47c3d",
@@ -350,14 +350,14 @@
     "description": "Complete reference of validation rules for jay-html templates: media optimization, SEO best practices, and WCAG accessibility."
   },
   "design-log/jay/148-head-tag-bindings": {
-    "hash": "857d7270b8ddf4f1",
+    "hash": "17e42ca3bbccc328",
     "title": "Head Tag Bindings",
-    "description": "Enable dynamic head metadata in templates with binding expressions. Resolve titles, descriptions, and canonical URLs from component ViewState."
+    "description": "Use binding expressions like productName in head tags. Resolve dynamic titles, descriptions, and canonical URLs from ViewState data at server-render time."
   },
   "design-log/jay/149-script-tags-in-jay-html": {
-    "hash": "a9c7cf0e991fce94",
+    "hash": "e6486820fea35778",
     "title": "Script Tags in Jay-HTML",
-    "description": "Script validation in Jay-HTML: inline and external script rules, safely integrate third-party analytics and marketing tools with the jay-script attribute."
+    "description": "Learn Jay-HTML's script tag handling: validation rules, the jay-script attribute, and integrating third-party analytics and marketing tools."
   },
   "design-log/jay/15-main-to-worker-communication-protocol": {
     "hash": "a764a2febc88c1e8",
@@ -435,9 +435,9 @@
     "description": "Design structural components without TypeScript boilerplate. Framework auto-generates passthrough components from your contract and HTML template."
   },
   "design-log/jay/163-params-binding-in-templates": {
-    "hash": "d43f76254354b917",
-    "title": "Parameter Binding in Templates",
-    "description": "Bind route parameters directly to templates using jay.* syntax. Enable field comparisons and reduce boilerplate without page.ts files."
+    "hash": "4ebc67ce761070a9",
+    "title": "Route Params Binding in Templates",
+    "description": "Bind route parameters directly in templates using the jay. namespace. Eliminate page.ts boilerplate and enable string comparison for active states."
   },
   "design-log/jay/164-inline-style-in-body": {
     "hash": "9517c134848df4d4",
@@ -704,6 +704,46 @@
     "title": "Build-Output Validation",
     "description": "Opt-in validation tier that checks enumerated URLs, rendered-content links, and per-instance SEO metadata against materialized build artifacts."
   },
+  "design-log/jay/212-agent-readability-of-generated-sites": {
+    "hash": "953adda3e44de958",
+    "title": "Agent-Readability Gap Mapping",
+    "description": "Address agent-readability gaps in generated sites, mapped from a 59/100 assessment. Prioritizes structured data, agent-discovery files, and WebMCP fixes."
+  },
+  "design-log/jay/213-json-ld-structured-data-generation": {
+    "hash": "93515742adf73941",
+    "title": "JSON-LD Structured Data Generation",
+    "description": "Add JSON-LD structured data to your pages. Learn how to help search engines and AI agents understand your site's content, identity, and key information."
+  },
+  "design-log/jay/214-agent-discovery-files": {
+    "hash": "33f73ad4a00119be",
+    "title": "Agent-Discovery Files",
+    "description": "Static agent-discovery files generated at build time: llms.txt, robots.txt, .well-known/, and ard.json. Make your site discoverable to AI agents."
+  },
+  "design-log/jay/215-server-action-api-documentation": {
+    "hash": "3eb8c460d39ab8bf",
+    "title": "Server-Action API Documentation",
+    "description": "Server-action API exposure guide for AI agents. Docs on core framework support, plugin architecture, and OpenAPI integration patterns."
+  },
+  "design-log/jay/216-agent-skills-publishing": {
+    "hash": "c77da1714c657706",
+    "title": "Agent-Skills Publishing",
+    "description": "Publish agent skills with validation and agent-invoked tools. Implements agent-skills-discovery spec v0.2.0 with plugin-based architecture."
+  },
+  "design-log/jay/217-static-response-headers": {
+    "hash": "306297f79d6097d3",
+    "title": "Static Response Headers",
+    "description": "Configure CORS and content-type headers for static files under `.well-known/` to meet agent-readiness specifications with zero configuration."
+  },
+  "design-log/jay/218-error-pages": {
+    "hash": "38f6ea2f8d8c686b",
+    "title": "Error Pages — Design & Implementation",
+    "description": "Build custom error pages for 4xx/5xx responses. Learn resolution precedence, error contracts, and how to pass error details to your page templates."
+  },
+  "design-log/jay/219-source-editing": {
+    "hash": "a34f07e6df0e67b6",
+    "title": "Source Editing for Contract-Bound Data",
+    "description": "Design guide for source editing of contract-bound data. Covers binding inspectors, plugin actions, write paths, and how agents edit data at its source."
+  },
   "design-log/jay/22-serialized-mutable": {
     "hash": "6d7f28a0e736e7ed",
     "title": "Serializing Mutable State",
@@ -955,9 +995,9 @@
     "description": "Discover transitive plugin dependencies in Jay Stack: automatically resolve nested plugins and transform client imports for correct initialization."
   },
   "design-log/jay/67-figma-vendor-convesion-algorithm": {
-    "hash": "8758fc2f3df90baf",
+    "hash": "726c2164cec14d86",
     "title": "Figma Vendor Conversion Algorithm",
-    "description": "Technical documentation for Jay Stack's Figma vendor system: converting design documents to Jay-HTML with dynamic bindings, repeaters, and variants."
+    "description": "Comprehensive guide to the Figma vendor conversion algorithm for transforming design documents into Jay-HTML with advanced binding and variant support."
   },
   "design-log/jay/67-registerreactiveglobalcontext": {
     "hash": "429f8468da4fbf69",
@@ -1125,9 +1165,9 @@
     "description": "Hydration coordinate alignment bugs: forEach child prefixes, conditional ref counters, and container coordinates. Root cause analysis and design fixes."
   },
   "design-log/jay/index": {
-    "hash": "75bf057694f6469d",
+    "hash": "1b76be38dbd83c3c",
     "title": "Design Log Index",
-    "description": "Quick reference to find design logs by topic. Track design decisions with status tags, implementation results, and architectural documentation."
+    "description": "Index of Jay design logs organized by topic. Quickly find design decisions, implementation status, and architectural patterns."
   },
   "design-log/website/01-design-log-import": {
     "hash": "4cca3a0a5010cc46",
@@ -1345,14 +1385,14 @@
     "description": "Full-stack component contracts for Jay Stack. Create headless UI components with props, templates, and design system patterns for multiple pages."
   },
   "docs/contracts/guide": {
-    "hash": "74727da1c7a4b1da",
+    "hash": "7974465c6dfbb728",
     "title": "Contract Authoring Guide",
-    "description": "Learn to author contracts that define component data shapes, interaction points, and rendering phases for the Jay Stack framework."
+    "description": "Author Jay contracts to define component data shapes and rendering phases. Learn contract types, syntax reference, decision checklist, and practical…"
   },
   "docs/contracts/linked-contracts": {
-    "hash": "b713eb8a52beba47",
+    "hash": "03a94a44c10aaabd",
     "title": "Linked and Composed Contracts",
-    "description": "Compose contracts from linked reusable pieces. Learn extraction patterns, composition hierarchies, and best practices for organizing complex contracts."
+    "description": "Create reusable contract components using link: syntax. Discover composition patterns, extraction guidelines, and cross-package linking."
   },
   "docs/contracts/page-contracts": {
     "hash": "63959647637fbdb2",
@@ -1375,9 +1415,9 @@
     "description": "Build collapsible accordion sections using native HTML `<details>` and `<summary>`. Fully accessible, SEO-friendly, and requires no component library."
   },
   "docs/designer/cli-commands": {
-    "hash": "769d1153b65de03b",
-    "title": "jay-stack CLI Commands Reference",
-    "description": "Complete jay-stack CLI command reference. Setup plugins, generate contracts, validate files, and sync design systems with detailed examples and options."
+    "hash": "e802e8417796d021",
+    "title": "Jay-Stack CLI Commands",
+    "description": "Complete reference for jay-stack CLI commands including setup, validation, agent-kit generation, and design-system syncing for the Designer Agent Kit."
   },
   "docs/designer/click-popover": {
     "hash": "6eb2d1c51f30b762",
@@ -1390,9 +1430,9 @@
     "description": "Headless copy-to-clipboard component with automatic 'Copied!' feedback. Features aria-live accessibility support and ViewState integration."
   },
   "docs/designer/contracts-and-plugins": {
-    "hash": "59f0e3a3b335af9f",
-    "title": "Contracts and Plugin Components",
-    "description": "Explore plugins and contracts in Designer Agent Kit. Discover design-system components, understand plugin configuration, and define contract schemas."
+    "hash": "42c9486b201e9d17",
+    "title": "Contracts and Plugins",
+    "description": "Learn contracts and plugins in Designer Agent Kit. Discover design-system indices, learn plugin schemas, and master component integration patterns."
   },
   "docs/designer/data-files-usage": {
     "hash": "6382eab31ad90371",
@@ -1435,9 +1475,9 @@
     "description": "Build AI-designed web pages with Jay-HTML data bindings. Learn component types, nesting rules, validation, and template syntax for dynamic content."
   },
   "docs/designer/jay-html-template-syntax": {
-    "hash": "7a6bec094ec73897",
+    "hash": "7a693d0c438b2d37",
     "title": "Jay-HTML Template Syntax",
-    "description": "Learn Jay-HTML template syntax: data bindings, conditional rendering, boolean attributes, and SEO head tags for dynamic component templates."
+    "description": "Learn to write Jay-HTML templates: master data bindings, conditional rendering, boolean attributes, and dynamic head tags for modern web apps."
   },
   "docs/designer/letter-split": {
     "hash": "9eb2515ce77d315f",
@@ -1505,9 +1545,14 @@
     "description": "Build accessible hover tooltips with pure CSS using the ::after pseudo-element. Code examples include ARIA labels for screen reader support."
   },
   "docs/designer/validation-guide": {
-    "hash": "172ef016caea32d0",
-    "title": "Reading Validation Output",
-    "description": "Learn how to interpret validation warnings and errors, understand what validators check in templates, and discover how to resolve validation issues."
+    "hash": "48b736a433ecf2ff",
+    "title": "Understanding Validation Output",
+    "description": "Understand how jay-stack validates your HTML templates, what's checked, and how to interpret and fix warnings and errors."
+  },
+  "docs/designer/validation-tier-2-guide": {
+    "hash": "53dfcdde27c815ec",
+    "title": "Tier 2 Validation — Build Output Checks",
+    "description": "Validate your build's output with deep checks: resolve dynamic routes, find broken links, and check SEO metadata before deployment."
   },
   "docs/designer/wix-media": {
     "hash": "a7948cc99b51cc4e",
@@ -1550,9 +1595,9 @@
     "description": "Service API for listing routes, loading parameters, and managing frozen page states in design boards, CLI tools, and plugins."
   },
   "docs/developer/instructions": {
-    "hash": "821a8e8c04b0883a",
-    "title": "Developer Agent Kit",
-    "description": "Build Jay Stack projects: setup, routing, contracts, components, and shared UI. Learn workflows, CLI commands, and developer API references."
+    "hash": "7859ccd8bb8af584",
+    "title": "Developer Guide",
+    "description": "Master Jay Stack development. Comprehensive guides covering project setup, routing, components, contracts, state management, and architecture."
   },
   "docs/developer/page-components": {
     "hash": "c9bcd185bb259377",
@@ -1569,6 +1614,11 @@
     "title": "Project Structure",
     "description": "Explore the complete directory layout of jay-stack projects, including components, pages, theming, and what you need to create."
   },
+  "docs/developer/publish-skills-guide": {
+    "hash": "a458c52a8c8fe035",
+    "title": "Publishing Agent Skills",
+    "description": "Publish discoverable agent skills for your website. Learn how to create, configure, and publish SKILL.md files that agents can find and use."
+  },
   "docs/developer/render-results": {
     "hash": "d013315d653f03e2",
     "title": "Render Results",
@@ -1580,9 +1630,9 @@
     "description": "Implement file system routing: map directories to URLs with dynamic parameters, static overrides, catch-all patterns, and route priority rules."
   },
   "docs/developer/seo-guide": {
-    "hash": "dedc6d993dada16c",
-    "title": "SEO Head Tags for SSR Components",
-    "description": "Inject SEO head tags into HTML during server-side rendering: title, meta descriptions, Open Graph, Twitter cards, canonical URLs, and structured data."
+    "hash": "75b7eec076933dda",
+    "title": "Inject SEO Head Tags",
+    "description": "Learn to inject SEO head tags during server-side rendering. Covers HeadTag interface, meta tags, Open Graph, Twitter Cards, and JSON-LD."
   },
   "docs/devops/fetch-handler": {
     "hash": "86d0a00226cf0c56",

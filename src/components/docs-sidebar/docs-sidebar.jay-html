@@ -216,7 +216,7 @@
             <img src="https://static.wixstatic.com/media/c569b3_ebd9e460d96049b195b5ef0b340cffc8~mv2.png/v1/fill/w_24,h_24/file.webp" alt="" width="20" height="20" class="sidebar-role-icon" loading="lazy">
             <span class="sidebar-role-label">Designer</span>
           </a>
-          <span class="sidebar-role-count">31</span>
+          <span class="sidebar-role-count">32</span>
         </summary>
         <ul class="sidebar-guides">
           <li><a href="/docs/designer/a11y-patterns" class="sidebar-link {currentPath === '/docs/designer/a11y-patterns' ? active}">Accessible Patterns for Jay-HTML</a></li>
@@ -244,6 +244,7 @@
           <li><a href="/docs/designer/spring-button-hover" class="sidebar-link {currentPath === '/docs/designer/spring-button-hover' ? active}">Spring button hover</a></li>
           <li><a href="/docs/designer/sticky-header-scroll" class="sidebar-link {currentPath === '/docs/designer/sticky-header-scroll' ? active}">Sticky header that “sticks” (scroll-driven)</a></li>
           <li><a href="/docs/designer/tabs" class="sidebar-link {currentPath === '/docs/designer/tabs' ? active}">Tabs</a></li>
+          <li><a href="/docs/designer/validation-tier-2-guide" class="sidebar-link {currentPath === '/docs/designer/validation-tier-2-guide' ? active}">Tier 2 Validation — Deep Checks Against a Build</a></li>
           <li><a href="/docs/designer/toggle-switch" class="sidebar-link {currentPath === '/docs/designer/toggle-switch' ? active}">Toggle Switch</a></li>
           <li><a href="/docs/designer/tooltip" class="sidebar-link {currentPath === '/docs/designer/tooltip' ? active}">Tooltip</a></li>
           <li><a href="/docs/designer/validation-guide" class="sidebar-link {currentPath === '/docs/designer/validation-guide' ? active}">Understanding Validation Output</a></li>
@@ -258,7 +259,7 @@
             <img src="https://static.wixstatic.com/media/c569b3_838a1a4885714dae9579fe0b4d1a2293~mv2.png/v1/fill/w_24,h_24/file.webp" alt="" width="20" height="20" class="sidebar-role-icon" loading="lazy">
             <span class="sidebar-role-label">Developer</span>
           </a>
-          <span class="sidebar-role-count">13</span>
+          <span class="sidebar-role-count">14</span>
         </summary>
         <ul class="sidebar-guides">
           <li><a href="/docs/developer/cli-commands" class="sidebar-link {currentPath === '/docs/developer/cli-commands' ? active}">CLI Commands Reference</a></li>
@@ -271,6 +272,7 @@
           <li><a href="/docs/developer/page-components" class="sidebar-link {currentPath === '/docs/developer/page-components' ? active}">Page Components</a></li>
           <li><a href="/docs/developer/page-contracts" class="sidebar-link {currentPath === '/docs/developer/page-contracts' ? active}">Page Contracts</a></li>
           <li><a href="/docs/developer/project-structure" class="sidebar-link {currentPath === '/docs/developer/project-structure' ? active}">Project Structure</a></li>
+          <li><a href="/docs/developer/publish-skills-guide" class="sidebar-link {currentPath === '/docs/developer/publish-skills-guide' ? active}">Publishing Agent Skills</a></li>
           <li><a href="/docs/developer/render-results" class="sidebar-link {currentPath === '/docs/developer/render-results' ? active}">Render Results</a></li>
           <li><a href="/docs/developer/seo-guide" class="sidebar-link {currentPath === '/docs/developer/seo-guide' ? active}">SEO Head Tags</a></li>
         </ul>
@@ -353,7 +355,7 @@
             <img src="https://static.wixstatic.com/media/c569b3_ebd9e460d96049b195b5ef0b340cffc8~mv2.png/v1/fill/w_24,h_24/file.webp" alt="" width="20" height="20" class="sidebar-role-icon" loading="lazy">
             <span class="sidebar-role-label">Designer</span>
           </a>
-          <span class="sidebar-role-count">31</span>
+          <span class="sidebar-role-count">32</span>
         </summary>
         <ul class="sidebar-guides">
           <li><a href="/docs/designer/a11y-patterns" class="sidebar-link {currentPath === '/docs/designer/a11y-patterns' ? active}">Accessible Patterns for Jay-HTML</a></li>
@@ -381,6 +383,7 @@
           <li><a href="/docs/designer/spring-button-hover" class="sidebar-link {currentPath === '/docs/designer/spring-button-hover' ? active}">Spring button hover</a></li>
           <li><a href="/docs/designer/sticky-header-scroll" class="sidebar-link {currentPath === '/docs/designer/sticky-header-scroll' ? active}">Sticky header that “sticks” (scroll-driven)</a></li>
           <li><a href="/docs/designer/tabs" class="sidebar-link {currentPath === '/docs/designer/tabs' ? active}">Tabs</a></li>
+          <li><a href="/docs/designer/validation-tier-2-guide" class="sidebar-link {currentPath === '/docs/designer/validation-tier-2-guide' ? active}">Tier 2 Validation — Deep Checks Against a Build</a></li>
           <li><a href="/docs/designer/toggle-switch" class="sidebar-link {currentPath === '/docs/designer/toggle-switch' ? active}">Toggle Switch</a></li>
           <li><a href="/docs/designer/tooltip" class="sidebar-link {currentPath === '/docs/designer/tooltip' ? active}">Tooltip</a></li>
           <li><a href="/docs/designer/validation-guide" class="sidebar-link {currentPath === '/docs/designer/validation-guide' ? active}">Understanding Validation Output</a></li>
@@ -395,7 +398,7 @@
             <img src="https://static.wixstatic.com/media/c569b3_838a1a4885714dae9579fe0b4d1a2293~mv2.png/v1/fill/w_24,h_24/file.webp" alt="" width="20" height="20" class="sidebar-role-icon" loading="lazy">
             <span class="sidebar-role-label">Developer</span>
           </a>
-          <span class="sidebar-role-count">13</span>
+          <span class="sidebar-role-count">14</span>
         </summary>
         <ul class="sidebar-guides">
           <li><a href="/docs/developer/cli-commands" class="sidebar-link {currentPath === '/docs/developer/cli-commands' ? active}">CLI Commands Reference</a></li>
@@ -408,6 +411,7 @@
           <li><a href="/docs/developer/page-components" class="sidebar-link {currentPath === '/docs/developer/page-components' ? active}">Page Components</a></li>
           <li><a href="/docs/developer/page-contracts" class="sidebar-link {currentPath === '/docs/developer/page-contracts' ? active}">Page Contracts</a></li>
           <li><a href="/docs/developer/project-structure" class="sidebar-link {currentPath === '/docs/developer/project-structure' ? active}">Project Structure</a></li>
+          <li><a href="/docs/developer/publish-skills-guide" class="sidebar-link {currentPath === '/docs/developer/publish-skills-guide' ? active}">Publishing Agent Skills</a></li>
           <li><a href="/docs/developer/render-results" class="sidebar-link {currentPath === '/docs/developer/render-results' ? active}">Render Results</a></li>
           <li><a href="/docs/developer/seo-guide" class="sidebar-link {currentPath === '/docs/developer/seo-guide' ? active}">SEO Head Tags</a></li>
         </ul>
