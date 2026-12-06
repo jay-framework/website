@@ -1,11 +1,14 @@
 <html lang="en">
 
 <head>
-  <!-- Google tag (gtag.js) -->
-  <script async src="https://www.googletagmanager.com/gtag/js?id=G-SZ2707EPQV" jay-script="allow"></script>
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-SZ2707EPQV" jay-script="allow">
+  </script>
   <script jay-script="allow">
     window.dataLayer = window.dataLayer || [];
-    function gtag() { dataLayer.push(arguments); }
+
+    function gtag() {
+      dataLayer.push(arguments);
+    }
     gtag("js", new Date());
     gtag("config", "G-SZ2707EPQV");
   </script>
@@ -824,7 +827,7 @@
 
 <body>
   <div class="page-root"><jay:site-header ref="siteHeader">
-      <div class="site-header-root"><input type="checkbox" id="mobile-menu-toggle">
+      <div class="site-header-root"><input type="checkbox" id="mobile-menu-toggle" ref="menuToggle">
         <header class="site-header">
           <nav class="header-inner"><a href="/" class="header-brand" aria-label="Jay Framework"><img
                 src="https://static.wixstatic.com/shapes/c569b3_448c7c0df8024b2786885af2054a24a8.svg"
@@ -850,12 +853,8 @@
               </label></div>
           </nav>
         </header>
-        <div class="mobile-menu"><a href="/aiditor-intro"
-            onclick="document.getElementById('mobile-menu-toggle').checked=false">AIditor</a><a
-            href="/ecosystem"
-            onclick="document.getElementById('mobile-menu-toggle').checked=false">Ecosystem</a><a
-            href="/docs"
-            onclick="document.getElementById('mobile-menu-toggle').checked=false">Documentation</a><a
+        <div class="mobile-menu" ref="mobileMenu"><a href="/aiditor-intro">AIditor</a><a
+            href="/ecosystem">Ecosystem</a><a href="/docs">Documentation</a><a
             href="/design-log">Design Log</a>
           <div class="mobile-menu-actions"><a class="mobile-menu-github"
               href="https://github.com/jay-framework/jay/" target="_blank"><svg
@@ -866,7 +865,6 @@
                   </path>
                 </g>
               </svg> GitHub</a><a class="btn-get-started" href="/get-started"
-              onclick="document.getElementById('mobile-menu-toggle').checked=false"
               style="text-align: center; justify-content: center;">Get Started</a></div>
         </div>
       </div>
@@ -907,7 +905,7 @@
                     src="https://static.wixstatic.com/media/c569b3_ebd9e460d96049b195b5ef0b340cffc8~mv2.png/v1/fill/w_24,h_24/file.webp"
                     alt="" width="20" height="20" class="sidebar-role-icon" loading="lazy"><span
                     class="sidebar-role-label">Designer</span></a><span
-                  class="sidebar-role-count">31</span></summary>
+                  class="sidebar-role-count">32</span></summary>
               <ul class="sidebar-guides">
                 <li><a href="/docs/designer/a11y-patterns"
                     class="sidebar-link {currentPath === '/docs/designer/a11y-patterns' ? active}">Accessible
@@ -984,6 +982,9 @@
                 <li><a href="/docs/designer/tabs"
                     class="sidebar-link {currentPath === '/docs/designer/tabs' ? active}">Tabs</a>
                 </li>
+                <li><a href="/docs/designer/validation-tier-2-guide"
+                    class="sidebar-link {currentPath === '/docs/designer/validation-tier-2-guide' ? active}">Tier
+                    2 Validation — Deep Checks Against a Build</a></li>
                 <li><a href="/docs/designer/toggle-switch"
                     class="sidebar-link {currentPath === '/docs/designer/toggle-switch' ? active}">Toggle
                     Switch</a></li>
@@ -1007,7 +1008,7 @@
                     src="https://static.wixstatic.com/media/c569b3_838a1a4885714dae9579fe0b4d1a2293~mv2.png/v1/fill/w_24,h_24/file.webp"
                     alt="" width="20" height="20" class="sidebar-role-icon" loading="lazy"><span
                     class="sidebar-role-label">Developer</span></a><span
-                  class="sidebar-role-count">13</span></summary>
+                  class="sidebar-role-count">14</span></summary>
               <ul class="sidebar-guides">
                 <li><a href="/docs/developer/cli-commands"
                     class="sidebar-link {currentPath === '/docs/developer/cli-commands' ? active}">CLI
@@ -1039,6 +1040,9 @@
                 <li><a href="/docs/developer/project-structure"
                     class="sidebar-link {currentPath === '/docs/developer/project-structure' ? active}">Project
                     Structure</a></li>
+                <li><a href="/docs/developer/publish-skills-guide"
+                    class="sidebar-link {currentPath === '/docs/developer/publish-skills-guide' ? active}">Publishing
+                    Agent Skills</a></li>
                 <li><a href="/docs/developer/render-results"
                     class="sidebar-link {currentPath === '/docs/developer/render-results' ? active}">Render
                     Results</a></li>
@@ -1177,7 +1181,7 @@
                     src="https://static.wixstatic.com/media/c569b3_ebd9e460d96049b195b5ef0b340cffc8~mv2.png/v1/fill/w_24,h_24/file.webp"
                     alt="" width="20" height="20" class="sidebar-role-icon" loading="lazy"><span
                     class="sidebar-role-label">Designer</span></a><span
-                  class="sidebar-role-count">31</span></summary>
+                  class="sidebar-role-count">32</span></summary>
               <ul class="sidebar-guides">
                 <li><a href="/docs/designer/a11y-patterns"
                     class="sidebar-link {currentPath === '/docs/designer/a11y-patterns' ? active}">Accessible
@@ -1254,6 +1258,9 @@
                 <li><a href="/docs/designer/tabs"
                     class="sidebar-link {currentPath === '/docs/designer/tabs' ? active}">Tabs</a>
                 </li>
+                <li><a href="/docs/designer/validation-tier-2-guide"
+                    class="sidebar-link {currentPath === '/docs/designer/validation-tier-2-guide' ? active}">Tier
+                    2 Validation — Deep Checks Against a Build</a></li>
                 <li><a href="/docs/designer/toggle-switch"
                     class="sidebar-link {currentPath === '/docs/designer/toggle-switch' ? active}">Toggle
                     Switch</a></li>
@@ -1277,7 +1284,7 @@
                     src="https://static.wixstatic.com/media/c569b3_838a1a4885714dae9579fe0b4d1a2293~mv2.png/v1/fill/w_24,h_24/file.webp"
                     alt="" width="20" height="20" class="sidebar-role-icon" loading="lazy"><span
                     class="sidebar-role-label">Developer</span></a><span
-                  class="sidebar-role-count">13</span></summary>
+                  class="sidebar-role-count">14</span></summary>
               <ul class="sidebar-guides">
                 <li><a href="/docs/developer/cli-commands"
                     class="sidebar-link {currentPath === '/docs/developer/cli-commands' ? active}">CLI
@@ -1309,6 +1316,9 @@
                 <li><a href="/docs/developer/project-structure"
                     class="sidebar-link {currentPath === '/docs/developer/project-structure' ? active}">Project
                     Structure</a></li>
+                <li><a href="/docs/developer/publish-skills-guide"
+                    class="sidebar-link {currentPath === '/docs/developer/publish-skills-guide' ? active}">Publishing
+                    Agent Skills</a></li>
                 <li><a href="/docs/developer/render-results"
                     class="sidebar-link {currentPath === '/docs/developer/render-results' ? active}">Render
                     Results</a></li>

@@ -1,4 +1,4 @@
-import {JayContract} from "@jay-framework/runtime";
+import {HTMLElementCollectionProxy, HTMLElementProxy, JayContract} from "@jay-framework/runtime";
 
 
 export interface SiteHeaderViewState {}
@@ -9,9 +9,17 @@ export type SiteHeaderFastViewState = {};
 
 export type SiteHeaderInteractiveViewState = {};
 
-export interface SiteHeaderRefs {}
 
-export interface SiteHeaderRepeatedRefs {}
+export interface SiteHeaderRefs {
+  menuToggle: HTMLElementProxy<SiteHeaderViewState, HTMLInputElement>,
+  mobileMenu: HTMLElementProxy<SiteHeaderViewState, HTMLDivElement>
+}
+
+
+export interface SiteHeaderRepeatedRefs {
+  menuToggle: HTMLElementCollectionProxy<SiteHeaderViewState, HTMLInputElement>,
+  mobileMenu: HTMLElementCollectionProxy<SiteHeaderViewState, HTMLDivElement>
+}
 
 export interface SiteHeaderProps {
   jc?: string;

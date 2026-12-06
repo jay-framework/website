@@ -1,6 +1,14 @@
 name: site-header
 description: Site-wide header with navigation and mobile hamburger menu.
-tags: []
+tags:
+  - tag: menuToggle
+    type: interactive
+    elementType: HTMLInputElement
+    description: Hidden checkbox that drives the mobile menu open state
+  - tag: mobileMenu
+    type: interactive
+    elementType: HTMLDivElement
+    description: Mobile menu container; clicking a link inside closes the menu
 props:
   - name: jc
     kind: optional

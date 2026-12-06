@@ -1,10 +1,14 @@
-import {JayElement, RenderElement, RenderElementOptions, JayContract} from "@jay-framework/runtime";
+import {JayElement, RenderElement, HTMLElementProxy, RenderElementOptions, JayContract} from "@jay-framework/runtime";
 
 import './site-header.css';
 
 export interface SiteHeaderViewState {}
 
-export interface SiteHeaderElementRefs {}
+
+export interface SiteHeaderElementRefs {
+  menuToggle: HTMLElementProxy<SiteHeaderViewState, HTMLInputElement>,
+  mobileMenu: HTMLElementProxy<SiteHeaderViewState, HTMLDivElement>
+}
 
 export type SiteHeaderSlowViewState = {};
 

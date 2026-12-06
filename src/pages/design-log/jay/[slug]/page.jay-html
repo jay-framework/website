@@ -1,11 +1,14 @@
 <html lang="en">
 
 <head>
-  <!-- Google tag (gtag.js) -->
-  <script async src="https://www.googletagmanager.com/gtag/js?id=G-SZ2707EPQV" jay-script="allow"></script>
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-SZ2707EPQV" jay-script="allow">
+  </script>
   <script jay-script="allow">
     window.dataLayer = window.dataLayer || [];
-    function gtag() { dataLayer.push(arguments); }
+
+    function gtag() {
+      dataLayer.push(arguments);
+    }
     gtag("js", new Date());
     gtag("config", "G-SZ2707EPQV");
   </script>
@@ -568,7 +571,7 @@ mediaMap: config/.design-log-media-map-jay.yaml
 
 <body>
   <div class="page-root"><jay:site-header ref="siteHeader">
-      <div class="site-header-root"><input type="checkbox" id="mobile-menu-toggle">
+      <div class="site-header-root"><input type="checkbox" id="mobile-menu-toggle" ref="menuToggle">
         <header class="site-header">
           <nav class="header-inner"><a href="/" class="header-brand" aria-label="Jay Framework"><img
                 src="https://static.wixstatic.com/shapes/c569b3_448c7c0df8024b2786885af2054a24a8.svg"
@@ -594,12 +597,8 @@ mediaMap: config/.design-log-media-map-jay.yaml
               </label></div>
           </nav>
         </header>
-        <div class="mobile-menu"><a href="/aiditor-intro"
-            onclick="document.getElementById('mobile-menu-toggle').checked=false">AIditor</a><a
-            href="/ecosystem"
-            onclick="document.getElementById('mobile-menu-toggle').checked=false">Ecosystem</a><a
-            href="/docs"
-            onclick="document.getElementById('mobile-menu-toggle').checked=false">Documentation</a><a
+        <div class="mobile-menu" ref="mobileMenu"><a href="/aiditor-intro">AIditor</a><a
+            href="/ecosystem">Ecosystem</a><a href="/docs">Documentation</a><a
             href="/design-log">Design Log</a>
           <div class="mobile-menu-actions"><a class="mobile-menu-github"
               href="https://github.com/jay-framework/jay/" target="_blank"><svg
@@ -610,7 +609,6 @@ mediaMap: config/.design-log-media-map-jay.yaml
                   </path>
                 </g>
               </svg> GitHub</a><a class="btn-get-started" href="/get-started"
-              onclick="document.getElementById('mobile-menu-toggle').checked=false"
               style="text-align: center; justify-content: center;">Get Started</a></div>
         </div>
       </div>

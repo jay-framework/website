@@ -1,11 +1,14 @@
 <html lang="en">
 
 <head>
-  <!-- Google tag (gtag.js) -->
-  <script async src="https://www.googletagmanager.com/gtag/js?id=G-SZ2707EPQV" jay-script="allow"></script>
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-SZ2707EPQV" jay-script="allow">
+  </script>
   <script jay-script="allow">
     window.dataLayer = window.dataLayer || [];
-    function gtag() { dataLayer.push(arguments); }
+
+    function gtag() {
+      dataLayer.push(arguments);
+    }
     gtag("js", new Date());
     gtag("config", "G-SZ2707EPQV");
   </script>
@@ -777,7 +780,7 @@
 
 <body>
   <div class="page-root"><jay:site-header ref="siteHeader">
-      <div class="site-header-root"><input type="checkbox" id="mobile-menu-toggle">
+      <div class="site-header-root"><input type="checkbox" id="mobile-menu-toggle" ref="menuToggle">
         <header class="site-header">
           <nav class="header-inner"><a href="/" class="header-brand" aria-label="Jay Framework"><img
                 src="https://static.wixstatic.com/shapes/c569b3_448c7c0df8024b2786885af2054a24a8.svg"
@@ -803,11 +806,10 @@
               </label></div>
           </nav>
         </header>
-        <div class="mobile-menu" override="children"><a href="/aiditor-intro"
-            onclick="document.getElementById('mobile-menu-toggle').checked=false">AIditor</a><a
-            href="/ecosystem"
-            onclick="document.getElementById('mobile-menu-toggle').checked=false">Ecosystem</a><span>Documentation</span><a
-            href="/design-log">Design Log</a>
+        <div class="mobile-menu" ref="mobileMenu" override="children"><a
+            href="/aiditor-intro">AIditor</a><a
+            href="/ecosystem">Ecosystem</a><span>Documentation</span><a href="/design-log">Design
+            Log</a>
           <div class="mobile-menu-actions"><a class="mobile-menu-github"
               href="https://github.com/jay-framework/jay/" target="_blank"><svg
                 xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24">
@@ -817,7 +819,6 @@
                   </path>
                 </g>
               </svg> GitHub</a><a class="btn-get-started" href="/get-started"
-              onclick="document.getElementById('mobile-menu-toggle').checked=false"
               style="text-align: center; justify-content: center;">Get Started</a></div>
         </div>
       </div>
@@ -902,8 +903,9 @@
             </div>
             <div class="docs-kit-card glass-panel">
               <h3>Role Guides</h3>
-              <p><code>designer/</code>
-                <code>developer/</code><code>plugin/</code><code>devops/</code></p>
+              <p>
+                <code>designer/</code><code>developer/</code><code>plugin/</code><code>devops/</code>
+              </p>
               <p>Each role gets its own directory with an <code>INSTRUCTIONS.md</code> entry point
                 and topic-specific guides — template syntax, routing, component state, deployment,
                 and more. Agents read only the guides relevant to their role.</p>
