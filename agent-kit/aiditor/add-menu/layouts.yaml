@@ -1,0 +1,591 @@
+# Generated catalog — Layouts (Design Log #76). 26 items.
+items:
+  - id: jay-layout:two-columns
+    title: Two columns
+    category: Layouts
+    subCategory: Grids
+    pluginName: aiditor-layouts
+    packageName: "@jay-framework/aiditor-layouts"
+    interaction:
+      mode: stage-place
+      stagePromptTemplate: |
+        Add a "Two columns" layout at this marker location, adapted to the site's design system.
+    prompt: |
+      Add a "Two columns" layout at the marker location on the page.
+      Tier: Basic — the preview is an inspiration, not a spec.
+      What it is: Two equal columns side by side for paired content (text + image, two cards, two lists).
+      Structure: A container with two equal children. Stacks to one column below the tablet breakpoint.
+      Adapt to this site: the Add Menu preview is a wireframe — do not copy its grey boxes, colors, sizes or fonts. Style it with the tokens in the nearest DESIGN.md (colors, typography, spacing, rounded, animations, breakpoints) and reuse components from agent-kit/design-system-index.yaml (buttons, cards, inputs, icons) where they fit. With no DESIGN.md, match the surrounding sections of the page. Use real-sounding content that fits the page. Keep the rest of the page unchanged.
+      Read agent-kit/aiditor/skills/aiditor-layouts/guide.md for the full Layouts rules.
+    presentation:
+      type: html-fragment
+      html: '<div class="am-preview am-preview--aiditor-layouts-two-columns"><style>@scope (.am-preview--aiditor-layouts-two-columns){:scope{position:relative;display:flex;align-items:center;justify-content:center;width:100%;height:100%;min-height:96px;padding:10px;box-sizing:border-box;overflow:hidden;background:#f8fafc;font-family:system-ui,sans-serif;color:#475569}*{box-sizing:border-box}.sf{background:#fff;border:1.5px solid #cbd5e1;border-radius:6px}.wf{border:1.5px dashed #94a3b8;border-radius:4px}.bar{height:5px;border-radius:3px;background:#cbd5e1;flex:none}.hd{height:9px;border-radius:3px;background:#94a3b8;flex:none}.img{background-color:#e2e8f0;background-image:linear-gradient(to top right,transparent calc(50% - .75px),#cbd5e1 calc(50% - .75px),#cbd5e1 calc(50% + .75px),transparent calc(50% + .75px)),linear-gradient(to top left,transparent calc(50% - .75px),#cbd5e1 calc(50% - .75px),#cbd5e1 calc(50% + .75px),transparent calc(50% + .75px));border-radius:4px}.btn{height:12px;width:34px;border-radius:999px;background:#64748b;flex:none}.btno{height:12px;width:34px;border-radius:999px;border:1.5px solid #64748b;flex:none}.ac{background:#6366f1}.acb{border-color:#6366f1}.row{display:flex;gap:6px;align-items:center}.col{display:flex;flex-direction:column;gap:5px}.f1{flex:1;min-width:0}.c{align-items:center;text-align:center}.lbl{font-size:9px;font-weight:600;color:#64748b;line-height:1}.tier{position:absolute;top:5px;right:5px;z-index:9;font-size:8px;font-weight:700;letter-spacing:.06em;text-transform:uppercase;color:#4f46e5;background:#eef2ff;border-radius:999px;padding:2px 6px;line-height:1}@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}}</style><div class="row" style="width:100%;height:100%;gap:8px"><div class="wf f1 col" style="height:100%;padding:6px"><div class="img" style="flex:1"></div><div class="bar" style="width:70%"></div></div><div class="wf f1 col" style="height:100%;padding:6px"><div class="col f1"><div class="hd" style="width:70%"></div><div class="bar"></div><div class="bar" style="width:85%"></div><div class="bar" style="width:60%"></div></div></div></div></div>'
+  - id: jay-layout:three-columns
+    title: Three columns
+    category: Layouts
+    subCategory: Grids
+    pluginName: aiditor-layouts
+    packageName: "@jay-framework/aiditor-layouts"
+    interaction:
+      mode: stage-place
+      stagePromptTemplate: |
+        Add a "Three columns" layout at this marker location, adapted to the site's design system.
+    prompt: |
+      Add a "Three columns" layout at the marker location on the page.
+      Tier: Basic — the preview is an inspiration, not a spec.
+      What it is: Three equal columns for short parallel items (features, services, team members).
+      Structure: grid-template-columns: repeat(3, 1fr). Two columns on tablet, one on mobile.
+      Adapt to this site: the Add Menu preview is a wireframe — do not copy its grey boxes, colors, sizes or fonts. Style it with the tokens in the nearest DESIGN.md (colors, typography, spacing, rounded, animations, breakpoints) and reuse components from agent-kit/design-system-index.yaml (buttons, cards, inputs, icons) where they fit. With no DESIGN.md, match the surrounding sections of the page. Use real-sounding content that fits the page. Keep the rest of the page unchanged.
+      Read agent-kit/aiditor/skills/aiditor-layouts/guide.md for the full Layouts rules.
+    presentation:
+      type: html-fragment
+      html: '<div class="am-preview am-preview--aiditor-layouts-three-columns"><style>@scope (.am-preview--aiditor-layouts-three-columns){:scope{position:relative;display:flex;align-items:center;justify-content:center;width:100%;height:100%;min-height:96px;padding:10px;box-sizing:border-box;overflow:hidden;background:#f8fafc;font-family:system-ui,sans-serif;color:#475569}*{box-sizing:border-box}.sf{background:#fff;border:1.5px solid #cbd5e1;border-radius:6px}.wf{border:1.5px dashed #94a3b8;border-radius:4px}.bar{height:5px;border-radius:3px;background:#cbd5e1;flex:none}.hd{height:9px;border-radius:3px;background:#94a3b8;flex:none}.img{background-color:#e2e8f0;background-image:linear-gradient(to top right,transparent calc(50% - .75px),#cbd5e1 calc(50% - .75px),#cbd5e1 calc(50% + .75px),transparent calc(50% + .75px)),linear-gradient(to top left,transparent calc(50% - .75px),#cbd5e1 calc(50% - .75px),#cbd5e1 calc(50% + .75px),transparent calc(50% + .75px));border-radius:4px}.btn{height:12px;width:34px;border-radius:999px;background:#64748b;flex:none}.btno{height:12px;width:34px;border-radius:999px;border:1.5px solid #64748b;flex:none}.ac{background:#6366f1}.acb{border-color:#6366f1}.row{display:flex;gap:6px;align-items:center}.col{display:flex;flex-direction:column;gap:5px}.f1{flex:1;min-width:0}.c{align-items:center;text-align:center}.lbl{font-size:9px;font-weight:600;color:#64748b;line-height:1}.tier{position:absolute;top:5px;right:5px;z-index:9;font-size:8px;font-weight:700;letter-spacing:.06em;text-transform:uppercase;color:#4f46e5;background:#eef2ff;border-radius:999px;padding:2px 6px;line-height:1}@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}}</style><div class="row" style="width:100%;gap:6px"><div class="sf col" style="padding:5px;flex:1"><div class="img" style="height:26px"></div><div class="bar" style="width:70%"></div><div class="bar" style="width:45%"></div></div><div class="sf col" style="padding:5px;flex:1"><div class="img" style="height:26px"></div><div class="bar" style="width:70%"></div><div class="bar" style="width:45%"></div></div><div class="sf col" style="padding:5px;flex:1"><div class="img" style="height:26px"></div><div class="bar" style="width:70%"></div><div class="bar" style="width:45%"></div></div></div></div>'
+  - id: jay-layout:auto-fit-grid
+    title: Auto-fit card grid
+    category: Layouts
+    subCategory: Grids
+    pluginName: aiditor-layouts
+    packageName: "@jay-framework/aiditor-layouts"
+    interaction:
+      mode: stage-place
+      stagePromptTemplate: |
+        Add an "Auto-fit card grid" layout at this marker location, adapted to the site's design system.
+    prompt: |
+      Add an "Auto-fit card grid" layout at the marker location on the page.
+      Tier: Basic — the preview is an inspiration, not a spec.
+      What it is: A responsive grid of cards that fills the row and wraps as the width shrinks — no breakpoints needed.
+      Structure: grid-template-columns: repeat(auto-fit, minmax(<min card width>, 1fr)). Pick the min width from the card content (≈220–280px).
+      Adapt to this site: the Add Menu preview is a wireframe — do not copy its grey boxes, colors, sizes or fonts. Style it with the tokens in the nearest DESIGN.md (colors, typography, spacing, rounded, animations, breakpoints) and reuse components from agent-kit/design-system-index.yaml (buttons, cards, inputs, icons) where they fit. With no DESIGN.md, match the surrounding sections of the page. Use real-sounding content that fits the page. Keep the rest of the page unchanged.
+      Read agent-kit/aiditor/skills/aiditor-layouts/guide.md for the full Layouts rules.
+    presentation:
+      type: html-fragment
+      html: '<div class="am-preview am-preview--aiditor-layouts-auto-fit-grid"><style>@scope (.am-preview--aiditor-layouts-auto-fit-grid){:scope{position:relative;display:flex;align-items:center;justify-content:center;width:100%;height:100%;min-height:96px;padding:10px;box-sizing:border-box;overflow:hidden;background:#f8fafc;font-family:system-ui,sans-serif;color:#475569}*{box-sizing:border-box}.sf{background:#fff;border:1.5px solid #cbd5e1;border-radius:6px}.wf{border:1.5px dashed #94a3b8;border-radius:4px}.bar{height:5px;border-radius:3px;background:#cbd5e1;flex:none}.hd{height:9px;border-radius:3px;background:#94a3b8;flex:none}.img{background-color:#e2e8f0;background-image:linear-gradient(to top right,transparent calc(50% - .75px),#cbd5e1 calc(50% - .75px),#cbd5e1 calc(50% + .75px),transparent calc(50% + .75px)),linear-gradient(to top left,transparent calc(50% - .75px),#cbd5e1 calc(50% - .75px),#cbd5e1 calc(50% + .75px),transparent calc(50% + .75px));border-radius:4px}.btn{height:12px;width:34px;border-radius:999px;background:#64748b;flex:none}.btno{height:12px;width:34px;border-radius:999px;border:1.5px solid #64748b;flex:none}.ac{background:#6366f1}.acb{border-color:#6366f1}.row{display:flex;gap:6px;align-items:center}.col{display:flex;flex-direction:column;gap:5px}.f1{flex:1;min-width:0}.c{align-items:center;text-align:center}.lbl{font-size:9px;font-weight:600;color:#64748b;line-height:1}.tier{position:absolute;top:5px;right:5px;z-index:9;font-size:8px;font-weight:700;letter-spacing:.06em;text-transform:uppercase;color:#4f46e5;background:#eef2ff;border-radius:999px;padding:2px 6px;line-height:1}@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}.img{height:16px!important}}</style><div style="display:grid;grid-template-columns:repeat(4,1fr);gap:5px;width:100%"><div class="sf col" style="padding:5px;"><div class="img" style="height:26px"></div><div class="bar" style="width:70%"></div><div class="bar" style="width:45%"></div></div><div class="sf col" style="padding:5px;"><div class="img" style="height:26px"></div><div class="bar" style="width:70%"></div><div class="bar" style="width:45%"></div></div><div class="sf col" style="padding:5px;"><div class="img" style="height:26px"></div><div class="bar" style="width:70%"></div><div class="bar" style="width:45%"></div></div><div class="sf col" style="padding:5px;"><div class="img" style="height:26px"></div><div class="bar" style="width:70%"></div><div class="bar" style="width:45%"></div></div><div class="sf col" style="padding:5px;"><div class="img" style="height:26px"></div><div class="bar" style="width:70%"></div><div class="bar" style="width:45%"></div></div><div class="sf col" style="padding:5px;"><div class="img" style="height:26px"></div><div class="bar" style="width:70%"></div><div class="bar" style="width:45%"></div></div></div></div>'
+  - id: jay-layout:sidebar-content
+    title: Sidebar + content
+    category: Layouts
+    subCategory: Grids
+    pluginName: aiditor-layouts
+    packageName: "@jay-framework/aiditor-layouts"
+    interaction:
+      mode: stage-place
+      stagePromptTemplate: |
+        Add a "Sidebar + content" layout at this marker location, adapted to the site's design system.
+    prompt: |
+      Add a "Sidebar + content" layout at the marker location on the page.
+      Tier: Basic — the preview is an inspiration, not a spec.
+      What it is: A narrow side column (filters, table of contents, profile) next to the main content.
+      Structure: Grid with a fixed-ish aside (minmax(200px, 1fr)) and a wider main (3fr). Aside moves above main on mobile.
+      Adapt to this site: the Add Menu preview is a wireframe — do not copy its grey boxes, colors, sizes or fonts. Style it with the tokens in the nearest DESIGN.md (colors, typography, spacing, rounded, animations, breakpoints) and reuse components from agent-kit/design-system-index.yaml (buttons, cards, inputs, icons) where they fit. With no DESIGN.md, match the surrounding sections of the page. Use real-sounding content that fits the page. Keep the rest of the page unchanged.
+      Read agent-kit/aiditor/skills/aiditor-layouts/guide.md for the full Layouts rules.
+    presentation:
+      type: html-fragment
+      html: '<div class="am-preview am-preview--aiditor-layouts-sidebar-content"><style>@scope (.am-preview--aiditor-layouts-sidebar-content){:scope{position:relative;display:flex;align-items:center;justify-content:center;width:100%;height:100%;min-height:96px;padding:10px;box-sizing:border-box;overflow:hidden;background:#f8fafc;font-family:system-ui,sans-serif;color:#475569}*{box-sizing:border-box}.sf{background:#fff;border:1.5px solid #cbd5e1;border-radius:6px}.wf{border:1.5px dashed #94a3b8;border-radius:4px}.bar{height:5px;border-radius:3px;background:#cbd5e1;flex:none}.hd{height:9px;border-radius:3px;background:#94a3b8;flex:none}.img{background-color:#e2e8f0;background-image:linear-gradient(to top right,transparent calc(50% - .75px),#cbd5e1 calc(50% - .75px),#cbd5e1 calc(50% + .75px),transparent calc(50% + .75px)),linear-gradient(to top left,transparent calc(50% - .75px),#cbd5e1 calc(50% - .75px),#cbd5e1 calc(50% + .75px),transparent calc(50% + .75px));border-radius:4px}.btn{height:12px;width:34px;border-radius:999px;background:#64748b;flex:none}.btno{height:12px;width:34px;border-radius:999px;border:1.5px solid #64748b;flex:none}.ac{background:#6366f1}.acb{border-color:#6366f1}.row{display:flex;gap:6px;align-items:center}.col{display:flex;flex-direction:column;gap:5px}.f1{flex:1;min-width:0}.c{align-items:center;text-align:center}.lbl{font-size:9px;font-weight:600;color:#64748b;line-height:1}.tier{position:absolute;top:5px;right:5px;z-index:9;font-size:8px;font-weight:700;letter-spacing:.06em;text-transform:uppercase;color:#4f46e5;background:#eef2ff;border-radius:999px;padding:2px 6px;line-height:1}@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}}</style><div class="row" style="width:100%;height:100%;gap:8px;align-items:stretch"><div class="wf col" style="width:28%;padding:6px"><div class="hd" style="width:70%"></div><div class="bar"></div><div class="bar"></div><div class="bar" style="width:60%"></div><div class="bar"></div></div><div class="wf f1 col" style="padding:6px"><div class="img" style="height:45%"></div><div class="col f1"><div class="hd" style="width:50%"></div><div class="bar"></div><div class="bar" style="width:85%"></div><div class="bar" style="width:60%"></div></div></div></div></div>'
+  - id: jay-layout:asymmetric-split
+    title: Asymmetric split 2:1
+    category: Layouts
+    subCategory: Grids
+    pluginName: aiditor-layouts
+    packageName: "@jay-framework/aiditor-layouts"
+    interaction:
+      mode: stage-place
+      stagePromptTemplate: |
+        Add an "Asymmetric split 2:1" layout at this marker location, adapted to the site's design system.
+    prompt: |
+      Add an "Asymmetric split 2:1" layout at the marker location on the page.
+      Tier: Basic — the preview is an inspiration, not a spec.
+      What it is: A wide primary column next to a narrow secondary one — article + related, product + summary.
+      Structure: grid-template-columns: 2fr 1fr. Stack on mobile with the primary first.
+      Adapt to this site: the Add Menu preview is a wireframe — do not copy its grey boxes, colors, sizes or fonts. Style it with the tokens in the nearest DESIGN.md (colors, typography, spacing, rounded, animations, breakpoints) and reuse components from agent-kit/design-system-index.yaml (buttons, cards, inputs, icons) where they fit. With no DESIGN.md, match the surrounding sections of the page. Use real-sounding content that fits the page. Keep the rest of the page unchanged.
+      Read agent-kit/aiditor/skills/aiditor-layouts/guide.md for the full Layouts rules.
+    presentation:
+      type: html-fragment
+      html: '<div class="am-preview am-preview--aiditor-layouts-asymmetric-split"><style>@scope (.am-preview--aiditor-layouts-asymmetric-split){:scope{position:relative;display:flex;align-items:center;justify-content:center;width:100%;height:100%;min-height:96px;padding:10px;box-sizing:border-box;overflow:hidden;background:#f8fafc;font-family:system-ui,sans-serif;color:#475569}*{box-sizing:border-box}.sf{background:#fff;border:1.5px solid #cbd5e1;border-radius:6px}.wf{border:1.5px dashed #94a3b8;border-radius:4px}.bar{height:5px;border-radius:3px;background:#cbd5e1;flex:none}.hd{height:9px;border-radius:3px;background:#94a3b8;flex:none}.img{background-color:#e2e8f0;background-image:linear-gradient(to top right,transparent calc(50% - .75px),#cbd5e1 calc(50% - .75px),#cbd5e1 calc(50% + .75px),transparent calc(50% + .75px)),linear-gradient(to top left,transparent calc(50% - .75px),#cbd5e1 calc(50% - .75px),#cbd5e1 calc(50% + .75px),transparent calc(50% + .75px));border-radius:4px}.btn{height:12px;width:34px;border-radius:999px;background:#64748b;flex:none}.btno{height:12px;width:34px;border-radius:999px;border:1.5px solid #64748b;flex:none}.ac{background:#6366f1}.acb{border-color:#6366f1}.row{display:flex;gap:6px;align-items:center}.col{display:flex;flex-direction:column;gap:5px}.f1{flex:1;min-width:0}.c{align-items:center;text-align:center}.lbl{font-size:9px;font-weight:600;color:#64748b;line-height:1}.tier{position:absolute;top:5px;right:5px;z-index:9;font-size:8px;font-weight:700;letter-spacing:.06em;text-transform:uppercase;color:#4f46e5;background:#eef2ff;border-radius:999px;padding:2px 6px;line-height:1}@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}}</style><div class="row" style="width:100%;height:100%;gap:8px;align-items:stretch"><div class="wf col" style="flex:2;padding:6px"><div class="img" style="flex:1"></div><div class="hd" style="width:60%"></div><div class="bar"></div></div><div class="wf col" style="flex:1;padding:6px"><div class="hd" style="width:70%"></div><div class="bar"></div><div class="bar" style="width:80%"></div><div class="btn" style="margin-top:auto"></div></div></div></div>'
+  - id: jay-layout:holy-grail
+    title: Holy grail page
+    category: Layouts
+    subCategory: Grids
+    pluginName: aiditor-layouts
+    packageName: "@jay-framework/aiditor-layouts"
+    interaction:
+      mode: stage-place
+      stagePromptTemplate: |
+        Add a "Holy grail page" layout at this marker location, adapted to the site's design system.
+    prompt: |
+      Add a "Holy grail page" layout at the marker location on the page.
+      Tier: Advanced — the preview is an inspiration, not a spec.
+      What it is: The classic full-page shell: header, left nav, main, right aside and footer.
+      Structure: grid-template-areas: "header header header" "nav main aside" "footer footer footer"; columns ≈ 1fr 3fr 1fr. On mobile: header, main, nav, aside, footer in one column.
+      Accessibility: Use header/nav/main/aside/footer landmarks; only one main per page.
+      Reference sketch (structure and the key technique only — style it with the site's tokens):
+      ```html
+      <div class="page-grid">
+        <header class="area-header">…</header>
+        <nav class="area-nav">…</nav>
+        <main class="area-main">…</main>
+        <aside class="area-aside">…</aside>
+        <footer class="area-footer">…</footer>
+      </div>
+      <style>.page-grid{display:grid;grid-template-areas:"header header header" "nav main aside" "footer footer footer";grid-template-columns:1fr 3fr 1fr}</style>
+      ```
+      Adapt to this site: the Add Menu preview is a wireframe — do not copy its grey boxes, colors, sizes or fonts. Style it with the tokens in the nearest DESIGN.md (colors, typography, spacing, rounded, animations, breakpoints) and reuse components from agent-kit/design-system-index.yaml (buttons, cards, inputs, icons) where they fit. With no DESIGN.md, match the surrounding sections of the page. Use real-sounding content that fits the page. Keep the rest of the page unchanged.
+      Read agent-kit/aiditor/skills/aiditor-layouts/guide.md for the full Layouts rules.
+    presentation:
+      type: html-fragment
+      html: '<div class="am-preview am-preview--aiditor-layouts-holy-grail"><style>@scope (.am-preview--aiditor-layouts-holy-grail){:scope{position:relative;display:flex;align-items:center;justify-content:center;width:100%;height:100%;min-height:96px;padding:10px;box-sizing:border-box;overflow:hidden;background:#f8fafc;font-family:system-ui,sans-serif;color:#475569}*{box-sizing:border-box}.sf{background:#fff;border:1.5px solid #cbd5e1;border-radius:6px}.wf{border:1.5px dashed #94a3b8;border-radius:4px}.bar{height:5px;border-radius:3px;background:#cbd5e1;flex:none}.hd{height:9px;border-radius:3px;background:#94a3b8;flex:none}.img{background-color:#e2e8f0;background-image:linear-gradient(to top right,transparent calc(50% - .75px),#cbd5e1 calc(50% - .75px),#cbd5e1 calc(50% + .75px),transparent calc(50% + .75px)),linear-gradient(to top left,transparent calc(50% - .75px),#cbd5e1 calc(50% - .75px),#cbd5e1 calc(50% + .75px),transparent calc(50% + .75px));border-radius:4px}.btn{height:12px;width:34px;border-radius:999px;background:#64748b;flex:none}.btno{height:12px;width:34px;border-radius:999px;border:1.5px solid #64748b;flex:none}.ac{background:#6366f1}.acb{border-color:#6366f1}.row{display:flex;gap:6px;align-items:center}.col{display:flex;flex-direction:column;gap:5px}.f1{flex:1;min-width:0}.c{align-items:center;text-align:center}.lbl{font-size:9px;font-weight:600;color:#64748b;line-height:1}.tier{position:absolute;top:5px;right:5px;z-index:9;font-size:8px;font-weight:700;letter-spacing:.06em;text-transform:uppercase;color:#4f46e5;background:#eef2ff;border-radius:999px;padding:2px 6px;line-height:1}@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}}</style><span class="tier">Adv</span><div style="display:grid;grid-template-columns:1fr 3fr 1fr;grid-template-rows:16px 1fr 14px;gap:5px;width:100%;height:100%"><div class="wf row" style="grid-column:1/-1;padding:0 6px"><div class="hd" style="width:40px"></div><div class="bar" style="width:20px;margin-left:auto"></div><div class="bar" style="width:20px"></div></div><div class="wf col" style="padding:5px"><div class="bar"></div><div class="bar"></div><div class="bar" style="width:70%"></div></div><div class="wf row" style="padding:5px;align-items:stretch"><div class="img" style="width:40%"></div><div class="col f1"><div class="hd" style="width:70%"></div><div class="bar"></div><div class="bar" style="width:85%"></div><div class="bar" style="width:60%"></div></div></div><div class="wf col" style="padding:5px"><div class="bar"></div><div class="bar" style="width:60%"></div></div><div class="wf" style="grid-column:1/-1"></div></div></div>'
+    browse:
+      size: large
+  - id: jay-layout:container-query-card
+    title: Container-query card
+    category: Layouts
+    subCategory: Grids
+    pluginName: aiditor-layouts
+    packageName: "@jay-framework/aiditor-layouts"
+    interaction:
+      mode: stage-place
+      stagePromptTemplate: |
+        Add a "Container-query card" layout at this marker location, adapted to the site's design system.
+    prompt: |
+      Add a "Container-query card" layout at the marker location on the page.
+      Tier: Advanced — the preview is an inspiration, not a spec.
+      What it is: A card that lays itself out by the width of its container, not the viewport — stacked when narrow, side-by-side when wide. Works anywhere it is dropped.
+      Structure: Wrapper with container-type: inline-size; inside, an @container rule switches the card from column to row (image left) above ≈ 420px.
+      Reference sketch (structure and the key technique only — style it with the site's tokens):
+      ```html
+      <div class="cq"><article class="cq-card"><img …><div class="cq-body">…</div></article></div>
+      <style>.cq{container-type:inline-size}.cq-card{display:grid;gap:…}@container (min-width:420px){.cq-card{grid-template-columns:2fr 3fr}}</style>
+      ```
+      Adapt to this site: the Add Menu preview is a wireframe — do not copy its grey boxes, colors, sizes or fonts. Style it with the tokens in the nearest DESIGN.md (colors, typography, spacing, rounded, animations, breakpoints) and reuse components from agent-kit/design-system-index.yaml (buttons, cards, inputs, icons) where they fit. With no DESIGN.md, match the surrounding sections of the page. Use real-sounding content that fits the page. Keep the rest of the page unchanged.
+      Read agent-kit/aiditor/skills/aiditor-layouts/guide.md for the full Layouts rules.
+    presentation:
+      type: html-fragment
+      html: '<div class="am-preview am-preview--aiditor-layouts-container-query-card"><style>@scope (.am-preview--aiditor-layouts-container-query-card){:scope{position:relative;display:flex;align-items:center;justify-content:center;width:100%;height:100%;min-height:96px;padding:10px;box-sizing:border-box;overflow:hidden;background:#f8fafc;font-family:system-ui,sans-serif;color:#475569}*{box-sizing:border-box}.sf{background:#fff;border:1.5px solid #cbd5e1;border-radius:6px}.wf{border:1.5px dashed #94a3b8;border-radius:4px}.bar{height:5px;border-radius:3px;background:#cbd5e1;flex:none}.hd{height:9px;border-radius:3px;background:#94a3b8;flex:none}.img{background-color:#e2e8f0;background-image:linear-gradient(to top right,transparent calc(50% - .75px),#cbd5e1 calc(50% - .75px),#cbd5e1 calc(50% + .75px),transparent calc(50% + .75px)),linear-gradient(to top left,transparent calc(50% - .75px),#cbd5e1 calc(50% - .75px),#cbd5e1 calc(50% + .75px),transparent calc(50% + .75px));border-radius:4px}.btn{height:12px;width:34px;border-radius:999px;background:#64748b;flex:none}.btno{height:12px;width:34px;border-radius:999px;border:1.5px solid #64748b;flex:none}.ac{background:#6366f1}.acb{border-color:#6366f1}.row{display:flex;gap:6px;align-items:center}.col{display:flex;flex-direction:column;gap:5px}.f1{flex:1;min-width:0}.c{align-items:center;text-align:center}.lbl{font-size:9px;font-weight:600;color:#64748b;line-height:1}.tier{position:absolute;top:5px;right:5px;z-index:9;font-size:8px;font-weight:700;letter-spacing:.06em;text-transform:uppercase;color:#4f46e5;background:#eef2ff;border-radius:999px;padding:2px 6px;line-height:1}@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}}</style><span class="tier">Adv</span><div class="row" style="width:100%;gap:8px;align-items:flex-start"><div class="wf col" style="width:30%;padding:4px"><div class="lbl">narrow</div><div class="sf col" style="padding:5px;"><div class="img" style="height:26px"></div><div class="bar" style="width:70%"></div><div class="bar" style="width:45%"></div></div></div><div class="wf col f1" style="padding:4px"><div class="lbl">wide</div><div class="sf row" style="padding:5px;align-items:stretch"><div class="img" style="width:40%;min-height:40px"></div><div class="col f1"><div class="hd" style="width:70%"></div><div class="bar"></div><div class="bar" style="width:85%"></div><div class="bar" style="width:60%"></div></div></div></div></div></div>'
+  - id: jay-layout:bento-grid
+    title: Bento grid
+    category: Layouts
+    subCategory: Grids
+    pluginName: aiditor-layouts
+    packageName: "@jay-framework/aiditor-layouts"
+    interaction:
+      mode: stage-place
+      stagePromptTemplate: |
+        Add a "Bento grid" layout at this marker location, adapted to the site's design system.
+    prompt: |
+      Add a "Bento grid" layout at the marker location on the page.
+      Tier: Designed — the preview is an inspiration, not a spec.
+      What it is: A tiled grid of mixed-size boxes — one hero tile, tall and wide tiles around it — for showcasing features or a portfolio.
+      Structure: 4-column grid with dense auto-flow; tiles span 2×2, 1×2, 2×1. On mobile, a 2-column grid and the hero spans both.
+      Behavior: Optional subtle hover lift on tiles.
+      Reference sketch (structure and the key technique only — style it with the site's tokens):
+      ```html
+      <div class="bento">
+        <div class="tile tile--hero">…</div><div class="tile tile--tall">…</div>
+        <div class="tile">…</div><div class="tile tile--wide">…</div><div class="tile">…</div>
+      </div>
+      <style>.bento{display:grid;grid-template-columns:repeat(4,1fr);grid-auto-rows:minmax(140px,auto);grid-auto-flow:dense}
+      .tile--hero{grid-column:span 2;grid-row:span 2}.tile--tall{grid-row:span 2}.tile--wide{grid-column:span 2}</style>
+      ```
+      Adapt to this site: the Add Menu preview is a wireframe — do not copy its grey boxes, colors, sizes or fonts. Style it with the tokens in the nearest DESIGN.md (colors, typography, spacing, rounded, animations, breakpoints) and reuse components from agent-kit/design-system-index.yaml (buttons, cards, inputs, icons) where they fit. With no DESIGN.md, match the surrounding sections of the page. Use real-sounding content that fits the page. Keep the rest of the page unchanged.
+      Read agent-kit/aiditor/skills/aiditor-layouts/guide.md for the full Layouts rules.
+    presentation:
+      type: html-fragment
+      html: '<div class="am-preview am-preview--aiditor-layouts-bento-grid"><style>@scope (.am-preview--aiditor-layouts-bento-grid){:scope{position:relative;display:flex;align-items:center;justify-content:center;width:100%;height:100%;min-height:96px;padding:10px;box-sizing:border-box;overflow:hidden;background:#f8fafc;font-family:system-ui,sans-serif;color:#475569}*{box-sizing:border-box}.sf{background:#fff;border:1.5px solid #cbd5e1;border-radius:6px}.wf{border:1.5px dashed #94a3b8;border-radius:4px}.bar{height:5px;border-radius:3px;background:#cbd5e1;flex:none}.hd{height:9px;border-radius:3px;background:#94a3b8;flex:none}.img{background-color:#e2e8f0;background-image:linear-gradient(to top right,transparent calc(50% - .75px),#cbd5e1 calc(50% - .75px),#cbd5e1 calc(50% + .75px),transparent calc(50% + .75px)),linear-gradient(to top left,transparent calc(50% - .75px),#cbd5e1 calc(50% - .75px),#cbd5e1 calc(50% + .75px),transparent calc(50% + .75px));border-radius:4px}.btn{height:12px;width:34px;border-radius:999px;background:#64748b;flex:none}.btno{height:12px;width:34px;border-radius:999px;border:1.5px solid #64748b;flex:none}.ac{background:#6366f1}.acb{border-color:#6366f1}.row{display:flex;gap:6px;align-items:center}.col{display:flex;flex-direction:column;gap:5px}.f1{flex:1;min-width:0}.c{align-items:center;text-align:center}.lbl{font-size:9px;font-weight:600;color:#64748b;line-height:1}.tier{position:absolute;top:5px;right:5px;z-index:9;font-size:8px;font-weight:700;letter-spacing:.06em;text-transform:uppercase;color:#4f46e5;background:#eef2ff;border-radius:999px;padding:2px 6px;line-height:1}@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}}</style><span class="tier">✦ Designed</span><div style="display:grid;grid-template-columns:repeat(5,1fr);grid-template-rows:1fr 1fr;gap:5px;width:100%;height:100%"><div class="sf col" style="grid-column:span 2;grid-row:span 2;padding:6px"><div class="img" style="flex:1"></div><div class="hd" style="width:60%"></div></div><div class="sf col" style="grid-row:span 2;padding:6px"><div class="hd" style="width:70%"></div><div class="bar"></div><div class="img" style="flex:1"></div></div><div class="sf col" style="padding:6px"><div class="hd" style="width:50%"></div><div class="bar"></div></div><div class="sf img" style="border-radius:6px"></div><div class="sf col" style="grid-column:span 2;padding:6px"><div class="hd" style="width:40%"></div><div class="bar" style="width:80%"></div></div></div></div>'
+    browse:
+      size: large
+  - id: jay-layout:masonry
+    title: Masonry
+    category: Layouts
+    subCategory: Grids
+    pluginName: aiditor-layouts
+    packageName: "@jay-framework/aiditor-layouts"
+    interaction:
+      mode: stage-place
+      stagePromptTemplate: |
+        Add a "Masonry" layout at this marker location, adapted to the site's design system.
+    prompt: |
+      Add a "Masonry" layout at the marker location on the page.
+      Tier: Designed — the preview is an inspiration, not a spec.
+      What it is: Columns of items with uneven heights packed without row gaps — galleries, testimonials, pins.
+      Structure: CSS columns (column-count by breakpoint, column-gap), items with break-inside: avoid and margin-bottom equal to the gap. 1 column mobile, 2 tablet, 3 desktop.
+      Adapt to this site: the Add Menu preview is a wireframe — do not copy its grey boxes, colors, sizes or fonts. Style it with the tokens in the nearest DESIGN.md (colors, typography, spacing, rounded, animations, breakpoints) and reuse components from agent-kit/design-system-index.yaml (buttons, cards, inputs, icons) where they fit. With no DESIGN.md, match the surrounding sections of the page. Use real-sounding content that fits the page. Keep the rest of the page unchanged.
+      Read agent-kit/aiditor/skills/aiditor-layouts/guide.md for the full Layouts rules.
+    presentation:
+      type: html-fragment
+      html: '<div class="am-preview am-preview--aiditor-layouts-masonry"><style>@scope (.am-preview--aiditor-layouts-masonry){:scope{position:relative;display:flex;align-items:center;justify-content:center;width:100%;height:100%;min-height:96px;padding:10px;box-sizing:border-box;overflow:hidden;background:#f8fafc;font-family:system-ui,sans-serif;color:#475569}*{box-sizing:border-box}.sf{background:#fff;border:1.5px solid #cbd5e1;border-radius:6px}.wf{border:1.5px dashed #94a3b8;border-radius:4px}.bar{height:5px;border-radius:3px;background:#cbd5e1;flex:none}.hd{height:9px;border-radius:3px;background:#94a3b8;flex:none}.img{background-color:#e2e8f0;background-image:linear-gradient(to top right,transparent calc(50% - .75px),#cbd5e1 calc(50% - .75px),#cbd5e1 calc(50% + .75px),transparent calc(50% + .75px)),linear-gradient(to top left,transparent calc(50% - .75px),#cbd5e1 calc(50% - .75px),#cbd5e1 calc(50% + .75px),transparent calc(50% + .75px));border-radius:4px}.btn{height:12px;width:34px;border-radius:999px;background:#64748b;flex:none}.btno{height:12px;width:34px;border-radius:999px;border:1.5px solid #64748b;flex:none}.ac{background:#6366f1}.acb{border-color:#6366f1}.row{display:flex;gap:6px;align-items:center}.col{display:flex;flex-direction:column;gap:5px}.f1{flex:1;min-width:0}.c{align-items:center;text-align:center}.lbl{font-size:9px;font-weight:600;color:#64748b;line-height:1}.tier{position:absolute;top:5px;right:5px;z-index:9;font-size:8px;font-weight:700;letter-spacing:.06em;text-transform:uppercase;color:#4f46e5;background:#eef2ff;border-radius:999px;padding:2px 6px;line-height:1}@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}}</style><span class="tier">✦ Designed</span><div style="columns:3;column-gap:6px;width:100%"><div class="img" style="height:34px;margin-bottom:6px;break-inside:avoid"></div><div class="img" style="height:20px;margin-bottom:6px;break-inside:avoid"></div><div class="img" style="height:26px;margin-bottom:6px;break-inside:avoid"></div><div class="img" style="height:40px;margin-bottom:6px;break-inside:avoid"></div><div class="img" style="height:18px;margin-bottom:6px;break-inside:avoid"></div><div class="img" style="height:30px;margin-bottom:6px;break-inside:avoid"></div><div class="img" style="height:24px;margin-bottom:6px;break-inside:avoid"></div><div class="img" style="height:36px;margin-bottom:6px;break-inside:avoid"></div></div></div>'
+  - id: jay-layout:broken-grid
+    title: Broken grid overlap
+    category: Layouts
+    subCategory: Grids
+    pluginName: aiditor-layouts
+    packageName: "@jay-framework/aiditor-layouts"
+    interaction:
+      mode: stage-place
+      stagePromptTemplate: |
+        Add a "Broken grid overlap" layout at this marker location, adapted to the site's design system.
+    prompt: |
+      Add a "Broken grid overlap" layout at the marker location on the page.
+      Tier: Designed — the preview is an inspiration, not a spec.
+      What it is: An editorial arrangement where a text card overlaps a large image, breaking the grid for a crafted look.
+      Structure: 12-column grid: image spans columns 1–8, card spans 7–12 on the same row and is raised (z-index) so they overlap by one or two columns. On mobile the card sits below the image with a small negative top margin.
+      Reference sketch (structure and the key technique only — style it with the site's tokens):
+      ```html
+      <section class="broken"><img class="broken-img" …><div class="broken-card">…</div></section>
+      <style>.broken{display:grid;grid-template-columns:repeat(12,1fr);align-items:center}
+      .broken-img{grid-column:1/9;grid-row:1}.broken-card{grid-column:7/13;grid-row:1;z-index:1}</style>
+      ```
+      Adapt to this site: the Add Menu preview is a wireframe — do not copy its grey boxes, colors, sizes or fonts. Style it with the tokens in the nearest DESIGN.md (colors, typography, spacing, rounded, animations, breakpoints) and reuse components from agent-kit/design-system-index.yaml (buttons, cards, inputs, icons) where they fit. With no DESIGN.md, match the surrounding sections of the page. Use real-sounding content that fits the page. Keep the rest of the page unchanged.
+      Read agent-kit/aiditor/skills/aiditor-layouts/guide.md for the full Layouts rules.
+    presentation:
+      type: html-fragment
+      html: '<div class="am-preview am-preview--aiditor-layouts-broken-grid"><style>@scope (.am-preview--aiditor-layouts-broken-grid){:scope{position:relative;display:flex;align-items:center;justify-content:center;width:100%;height:100%;min-height:96px;padding:10px;box-sizing:border-box;overflow:hidden;background:#f8fafc;font-family:system-ui,sans-serif;color:#475569}*{box-sizing:border-box}.sf{background:#fff;border:1.5px solid #cbd5e1;border-radius:6px}.wf{border:1.5px dashed #94a3b8;border-radius:4px}.bar{height:5px;border-radius:3px;background:#cbd5e1;flex:none}.hd{height:9px;border-radius:3px;background:#94a3b8;flex:none}.img{background-color:#e2e8f0;background-image:linear-gradient(to top right,transparent calc(50% - .75px),#cbd5e1 calc(50% - .75px),#cbd5e1 calc(50% + .75px),transparent calc(50% + .75px)),linear-gradient(to top left,transparent calc(50% - .75px),#cbd5e1 calc(50% - .75px),#cbd5e1 calc(50% + .75px),transparent calc(50% + .75px));border-radius:4px}.btn{height:12px;width:34px;border-radius:999px;background:#64748b;flex:none}.btno{height:12px;width:34px;border-radius:999px;border:1.5px solid #64748b;flex:none}.ac{background:#6366f1}.acb{border-color:#6366f1}.row{display:flex;gap:6px;align-items:center}.col{display:flex;flex-direction:column;gap:5px}.f1{flex:1;min-width:0}.c{align-items:center;text-align:center}.lbl{font-size:9px;font-weight:600;color:#64748b;line-height:1}.tier{position:absolute;top:5px;right:5px;z-index:9;font-size:8px;font-weight:700;letter-spacing:.06em;text-transform:uppercase;color:#4f46e5;background:#eef2ff;border-radius:999px;padding:2px 6px;line-height:1}@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}}</style><span class="tier">✦ Designed</span><div style="display:grid;grid-template-columns:repeat(12,1fr);align-items:center;width:100%;height:100%"><div class="img" style="grid-column:1/9;grid-row:1;height:85%"></div><div class="sf col" style="grid-column:7/13;grid-row:1;z-index:1;padding:8px;box-shadow:0 6px 14px rgba(15,23,42,.12)"><div class="hd" style="width:80%"></div><div class="bar"></div><div class="bar" style="width:70%"></div><div class="btn" style="margin-top:3px"></div></div></div></div>'
+  - id: jay-layout:hero-centered
+    title: Centered hero
+    category: Layouts
+    subCategory: Sections
+    pluginName: aiditor-layouts
+    packageName: "@jay-framework/aiditor-layouts"
+    interaction:
+      mode: stage-place
+      stagePromptTemplate: |
+        Add a "Centered hero" section at this marker location, adapted to the site's design system.
+    prompt: |
+      Add a "Centered hero" section at the marker location on the page.
+      Tier: Basic — the preview is an inspiration, not a spec.
+      What it is: An opening section with a centered headline, a supporting line and one or two buttons.
+      Structure: Headline, subheadline, primary + secondary button, all centered with a constrained text width (≈ 60ch). Generous vertical padding.
+      Accessibility: Headline is the page h1 only if the page has no other h1.
+      Adapt to this site: the Add Menu preview is a wireframe — do not copy its grey boxes, colors, sizes or fonts. Style it with the tokens in the nearest DESIGN.md (colors, typography, spacing, rounded, animations, breakpoints) and reuse components from agent-kit/design-system-index.yaml (buttons, cards, inputs, icons) where they fit. With no DESIGN.md, match the surrounding sections of the page. Use real-sounding content that fits the page. Keep the rest of the page unchanged.
+      Read agent-kit/aiditor/skills/aiditor-layouts/guide.md for the full Layouts rules.
+    presentation:
+      type: html-fragment
+      html: '<div class="am-preview am-preview--aiditor-layouts-hero-centered"><style>@scope (.am-preview--aiditor-layouts-hero-centered){:scope{position:relative;display:flex;align-items:center;justify-content:center;width:100%;height:100%;min-height:96px;padding:10px;box-sizing:border-box;overflow:hidden;background:#f8fafc;font-family:system-ui,sans-serif;color:#475569}*{box-sizing:border-box}.sf{background:#fff;border:1.5px solid #cbd5e1;border-radius:6px}.wf{border:1.5px dashed #94a3b8;border-radius:4px}.bar{height:5px;border-radius:3px;background:#cbd5e1;flex:none}.hd{height:9px;border-radius:3px;background:#94a3b8;flex:none}.img{background-color:#e2e8f0;background-image:linear-gradient(to top right,transparent calc(50% - .75px),#cbd5e1 calc(50% - .75px),#cbd5e1 calc(50% + .75px),transparent calc(50% + .75px)),linear-gradient(to top left,transparent calc(50% - .75px),#cbd5e1 calc(50% - .75px),#cbd5e1 calc(50% + .75px),transparent calc(50% + .75px));border-radius:4px}.btn{height:12px;width:34px;border-radius:999px;background:#64748b;flex:none}.btno{height:12px;width:34px;border-radius:999px;border:1.5px solid #64748b;flex:none}.ac{background:#6366f1}.acb{border-color:#6366f1}.row{display:flex;gap:6px;align-items:center}.col{display:flex;flex-direction:column;gap:5px}.f1{flex:1;min-width:0}.c{align-items:center;text-align:center}.lbl{font-size:9px;font-weight:600;color:#64748b;line-height:1}.tier{position:absolute;top:5px;right:5px;z-index:9;font-size:8px;font-weight:700;letter-spacing:.06em;text-transform:uppercase;color:#4f46e5;background:#eef2ff;border-radius:999px;padding:2px 6px;line-height:1}@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}}</style><div class="col c" style="width:60%;gap:7px"><div class="hd" style="width:80%;height:12px"></div><div class="hd" style="width:55%;height:12px"></div><div class="bar" style="width:70%"></div><div class="row" style="justify-content:center;margin-top:4px"><div class="btn"></div><div class="btno"></div></div></div></div>'
+    browse:
+      size: large
+  - id: jay-layout:hero-split
+    title: Split hero
+    category: Layouts
+    subCategory: Sections
+    pluginName: aiditor-layouts
+    packageName: "@jay-framework/aiditor-layouts"
+    interaction:
+      mode: stage-place
+      stagePromptTemplate: |
+        Add a "Split hero" section at this marker location, adapted to the site's design system.
+    prompt: |
+      Add a "Split hero" section at the marker location on the page.
+      Tier: Basic — the preview is an inspiration, not a spec.
+      What it is: An opening section with copy and buttons on one side and an image or product shot on the other.
+      Structure: Two columns (≈ 1fr 1fr or 5fr 6fr): left = headline, text, buttons; right = image. Image goes above or below the text on mobile.
+      Adapt to this site: the Add Menu preview is a wireframe — do not copy its grey boxes, colors, sizes or fonts. Style it with the tokens in the nearest DESIGN.md (colors, typography, spacing, rounded, animations, breakpoints) and reuse components from agent-kit/design-system-index.yaml (buttons, cards, inputs, icons) where they fit. With no DESIGN.md, match the surrounding sections of the page. Use real-sounding content that fits the page. Keep the rest of the page unchanged.
+      Read agent-kit/aiditor/skills/aiditor-layouts/guide.md for the full Layouts rules.
+    presentation:
+      type: html-fragment
+      html: '<div class="am-preview am-preview--aiditor-layouts-hero-split"><style>@scope (.am-preview--aiditor-layouts-hero-split){:scope{position:relative;display:flex;align-items:center;justify-content:center;width:100%;height:100%;min-height:96px;padding:10px;box-sizing:border-box;overflow:hidden;background:#f8fafc;font-family:system-ui,sans-serif;color:#475569}*{box-sizing:border-box}.sf{background:#fff;border:1.5px solid #cbd5e1;border-radius:6px}.wf{border:1.5px dashed #94a3b8;border-radius:4px}.bar{height:5px;border-radius:3px;background:#cbd5e1;flex:none}.hd{height:9px;border-radius:3px;background:#94a3b8;flex:none}.img{background-color:#e2e8f0;background-image:linear-gradient(to top right,transparent calc(50% - .75px),#cbd5e1 calc(50% - .75px),#cbd5e1 calc(50% + .75px),transparent calc(50% + .75px)),linear-gradient(to top left,transparent calc(50% - .75px),#cbd5e1 calc(50% - .75px),#cbd5e1 calc(50% + .75px),transparent calc(50% + .75px));border-radius:4px}.btn{height:12px;width:34px;border-radius:999px;background:#64748b;flex:none}.btno{height:12px;width:34px;border-radius:999px;border:1.5px solid #64748b;flex:none}.ac{background:#6366f1}.acb{border-color:#6366f1}.row{display:flex;gap:6px;align-items:center}.col{display:flex;flex-direction:column;gap:5px}.f1{flex:1;min-width:0}.c{align-items:center;text-align:center}.lbl{font-size:9px;font-weight:600;color:#64748b;line-height:1}.tier{position:absolute;top:5px;right:5px;z-index:9;font-size:8px;font-weight:700;letter-spacing:.06em;text-transform:uppercase;color:#4f46e5;background:#eef2ff;border-radius:999px;padding:2px 6px;line-height:1}@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}}</style><div class="row" style="width:100%;height:100%;gap:14px"><div class="col f1" style="gap:6px;padding-left:12px"><div class="hd" style="width:85%;height:11px"></div><div class="hd" style="width:60%;height:11px"></div><div class="bar" style="width:80%"></div><div class="bar" style="width:65%"></div><div class="row" style="margin-top:4px"><div class="btn"></div><div class="btno"></div></div></div><div class="img f1" style="height:100%"></div></div></div>'
+    browse:
+      size: large
+  - id: jay-layout:feature-grid
+    title: Feature grid
+    category: Layouts
+    subCategory: Sections
+    pluginName: aiditor-layouts
+    packageName: "@jay-framework/aiditor-layouts"
+    interaction:
+      mode: stage-place
+      stagePromptTemplate: |
+        Add a "Feature grid" section at this marker location, adapted to the site's design system.
+    prompt: |
+      Add a "Feature grid" section at the marker location on the page.
+      Tier: Basic — the preview is an inspiration, not a spec.
+      What it is: A section heading followed by a grid of features, each with an icon, short title and one sentence.
+      Structure: Section heading + intro, then 3 columns (2 tablet, 1 mobile) of icon / title / text items.
+      Adapt to this site: the Add Menu preview is a wireframe — do not copy its grey boxes, colors, sizes or fonts. Style it with the tokens in the nearest DESIGN.md (colors, typography, spacing, rounded, animations, breakpoints) and reuse components from agent-kit/design-system-index.yaml (buttons, cards, inputs, icons) where they fit. With no DESIGN.md, match the surrounding sections of the page. Use real-sounding content that fits the page. Keep the rest of the page unchanged.
+      Read agent-kit/aiditor/skills/aiditor-layouts/guide.md for the full Layouts rules.
+    presentation:
+      type: html-fragment
+      html: '<div class="am-preview am-preview--aiditor-layouts-feature-grid"><style>@scope (.am-preview--aiditor-layouts-feature-grid){:scope{position:relative;display:flex;align-items:center;justify-content:center;width:100%;height:100%;min-height:96px;padding:10px;box-sizing:border-box;overflow:hidden;background:#f8fafc;font-family:system-ui,sans-serif;color:#475569}*{box-sizing:border-box}.sf{background:#fff;border:1.5px solid #cbd5e1;border-radius:6px}.wf{border:1.5px dashed #94a3b8;border-radius:4px}.bar{height:5px;border-radius:3px;background:#cbd5e1;flex:none}.hd{height:9px;border-radius:3px;background:#94a3b8;flex:none}.img{background-color:#e2e8f0;background-image:linear-gradient(to top right,transparent calc(50% - .75px),#cbd5e1 calc(50% - .75px),#cbd5e1 calc(50% + .75px),transparent calc(50% + .75px)),linear-gradient(to top left,transparent calc(50% - .75px),#cbd5e1 calc(50% - .75px),#cbd5e1 calc(50% + .75px),transparent calc(50% + .75px));border-radius:4px}.btn{height:12px;width:34px;border-radius:999px;background:#64748b;flex:none}.btno{height:12px;width:34px;border-radius:999px;border:1.5px solid #64748b;flex:none}.ac{background:#6366f1}.acb{border-color:#6366f1}.row{display:flex;gap:6px;align-items:center}.col{display:flex;flex-direction:column;gap:5px}.f1{flex:1;min-width:0}.c{align-items:center;text-align:center}.lbl{font-size:9px;font-weight:600;color:#64748b;line-height:1}.tier{position:absolute;top:5px;right:5px;z-index:9;font-size:8px;font-weight:700;letter-spacing:.06em;text-transform:uppercase;color:#4f46e5;background:#eef2ff;border-radius:999px;padding:2px 6px;line-height:1}@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}}</style><div class="col" style="width:100%;gap:8px"><div class="hd" style="width:40%;align-self:center"></div><div style="display:grid;grid-template-columns:repeat(3,1fr);gap:8px"><div class="col"><div style="width:12px;height:12px;border-radius:4px;background:#94a3b8"></div><div class="bar" style="width:70%;background:#94a3b8"></div><div class="bar"></div></div><div class="col"><div style="width:12px;height:12px;border-radius:4px;background:#94a3b8"></div><div class="bar" style="width:70%;background:#94a3b8"></div><div class="bar"></div></div><div class="col"><div style="width:12px;height:12px;border-radius:4px;background:#94a3b8"></div><div class="bar" style="width:70%;background:#94a3b8"></div><div class="bar"></div></div><div class="col"><div style="width:12px;height:12px;border-radius:4px;background:#94a3b8"></div><div class="bar" style="width:70%;background:#94a3b8"></div><div class="bar"></div></div><div class="col"><div style="width:12px;height:12px;border-radius:4px;background:#94a3b8"></div><div class="bar" style="width:70%;background:#94a3b8"></div><div class="bar"></div></div><div class="col"><div style="width:12px;height:12px;border-radius:4px;background:#94a3b8"></div><div class="bar" style="width:70%;background:#94a3b8"></div><div class="bar"></div></div></div></div></div>'
+  - id: jay-layout:alternating-rows
+    title: Alternating feature rows
+    category: Layouts
+    subCategory: Sections
+    pluginName: aiditor-layouts
+    packageName: "@jay-framework/aiditor-layouts"
+    interaction:
+      mode: stage-place
+      stagePromptTemplate: |
+        Add an "Alternating feature rows" section at this marker location, adapted to the site's design system.
+    prompt: |
+      Add an "Alternating feature rows" section at the marker location on the page.
+      Tier: Basic — the preview is an inspiration, not a spec.
+      What it is: Image-and-text rows that swap sides each row (zig-zag), for walking through features or steps.
+      Structure: Repeating two-column rows; every even row reverses the order (grid-auto-flow or order). All rows stack image-first on mobile.
+      Adapt to this site: the Add Menu preview is a wireframe — do not copy its grey boxes, colors, sizes or fonts. Style it with the tokens in the nearest DESIGN.md (colors, typography, spacing, rounded, animations, breakpoints) and reuse components from agent-kit/design-system-index.yaml (buttons, cards, inputs, icons) where they fit. With no DESIGN.md, match the surrounding sections of the page. Use real-sounding content that fits the page. Keep the rest of the page unchanged.
+      Read agent-kit/aiditor/skills/aiditor-layouts/guide.md for the full Layouts rules.
+    presentation:
+      type: html-fragment
+      html: '<div class="am-preview am-preview--aiditor-layouts-alternating-rows"><style>@scope (.am-preview--aiditor-layouts-alternating-rows){:scope{position:relative;display:flex;align-items:center;justify-content:center;width:100%;height:100%;min-height:96px;padding:10px;box-sizing:border-box;overflow:hidden;background:#f8fafc;font-family:system-ui,sans-serif;color:#475569}*{box-sizing:border-box}.sf{background:#fff;border:1.5px solid #cbd5e1;border-radius:6px}.wf{border:1.5px dashed #94a3b8;border-radius:4px}.bar{height:5px;border-radius:3px;background:#cbd5e1;flex:none}.hd{height:9px;border-radius:3px;background:#94a3b8;flex:none}.img{background-color:#e2e8f0;background-image:linear-gradient(to top right,transparent calc(50% - .75px),#cbd5e1 calc(50% - .75px),#cbd5e1 calc(50% + .75px),transparent calc(50% + .75px)),linear-gradient(to top left,transparent calc(50% - .75px),#cbd5e1 calc(50% - .75px),#cbd5e1 calc(50% + .75px),transparent calc(50% + .75px));border-radius:4px}.btn{height:12px;width:34px;border-radius:999px;background:#64748b;flex:none}.btno{height:12px;width:34px;border-radius:999px;border:1.5px solid #64748b;flex:none}.ac{background:#6366f1}.acb{border-color:#6366f1}.row{display:flex;gap:6px;align-items:center}.col{display:flex;flex-direction:column;gap:5px}.f1{flex:1;min-width:0}.c{align-items:center;text-align:center}.lbl{font-size:9px;font-weight:600;color:#64748b;line-height:1}.tier{position:absolute;top:5px;right:5px;z-index:9;font-size:8px;font-weight:700;letter-spacing:.06em;text-transform:uppercase;color:#4f46e5;background:#eef2ff;border-radius:999px;padding:2px 6px;line-height:1}@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}}</style><div class="col" style="width:100%;gap:8px"><div class="row" style="gap:8px"><div class="img" style="width:45%;height:38px"></div><div class="col f1"><div class="hd" style="width:70%"></div><div class="bar"></div><div class="bar" style="width:85%"></div><div class="bar" style="width:60%"></div></div></div><div class="row" style="gap:8px"><div class="col f1"><div class="hd" style="width:70%"></div><div class="bar"></div><div class="bar" style="width:85%"></div><div class="bar" style="width:60%"></div></div><div class="img" style="width:45%;height:38px"></div></div></div></div>'
+  - id: jay-layout:logo-strip
+    title: Logo strip
+    category: Layouts
+    subCategory: Sections
+    pluginName: aiditor-layouts
+    packageName: "@jay-framework/aiditor-layouts"
+    interaction:
+      mode: stage-place
+      stagePromptTemplate: |
+        Add a "Logo strip" section at this marker location, adapted to the site's design system.
+    prompt: |
+      Add a "Logo strip" section at the marker location on the page.
+      Tier: Basic — the preview is an inspiration, not a spec.
+      What it is: A row of partner or customer logos under a short label ("Trusted by …").
+      Structure: Small centered label, then logos in a wrapping flex row with even gaps; logos share one height and are muted (grayscale or reduced opacity) to stay calm.
+      Accessibility: Each logo image has alt text with the company name.
+      Adapt to this site: the Add Menu preview is a wireframe — do not copy its grey boxes, colors, sizes or fonts. Style it with the tokens in the nearest DESIGN.md (colors, typography, spacing, rounded, animations, breakpoints) and reuse components from agent-kit/design-system-index.yaml (buttons, cards, inputs, icons) where they fit. With no DESIGN.md, match the surrounding sections of the page. Use real-sounding content that fits the page. Keep the rest of the page unchanged.
+      Read agent-kit/aiditor/skills/aiditor-layouts/guide.md for the full Layouts rules.
+    presentation:
+      type: html-fragment
+      html: '<div class="am-preview am-preview--aiditor-layouts-logo-strip"><style>@scope (.am-preview--aiditor-layouts-logo-strip){:scope{position:relative;display:flex;align-items:center;justify-content:center;width:100%;height:100%;min-height:96px;padding:10px;box-sizing:border-box;overflow:hidden;background:#f8fafc;font-family:system-ui,sans-serif;color:#475569}*{box-sizing:border-box}.sf{background:#fff;border:1.5px solid #cbd5e1;border-radius:6px}.wf{border:1.5px dashed #94a3b8;border-radius:4px}.bar{height:5px;border-radius:3px;background:#cbd5e1;flex:none}.hd{height:9px;border-radius:3px;background:#94a3b8;flex:none}.img{background-color:#e2e8f0;background-image:linear-gradient(to top right,transparent calc(50% - .75px),#cbd5e1 calc(50% - .75px),#cbd5e1 calc(50% + .75px),transparent calc(50% + .75px)),linear-gradient(to top left,transparent calc(50% - .75px),#cbd5e1 calc(50% - .75px),#cbd5e1 calc(50% + .75px),transparent calc(50% + .75px));border-radius:4px}.btn{height:12px;width:34px;border-radius:999px;background:#64748b;flex:none}.btno{height:12px;width:34px;border-radius:999px;border:1.5px solid #64748b;flex:none}.ac{background:#6366f1}.acb{border-color:#6366f1}.row{display:flex;gap:6px;align-items:center}.col{display:flex;flex-direction:column;gap:5px}.f1{flex:1;min-width:0}.c{align-items:center;text-align:center}.lbl{font-size:9px;font-weight:600;color:#64748b;line-height:1}.tier{position:absolute;top:5px;right:5px;z-index:9;font-size:8px;font-weight:700;letter-spacing:.06em;text-transform:uppercase;color:#4f46e5;background:#eef2ff;border-radius:999px;padding:2px 6px;line-height:1}@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}}</style><div class="col c" style="width:100%;gap:10px"><div class="bar" style="width:22%"></div><div class="row" style="justify-content:space-around;width:90%"><div class="img" style="width:46px;height:16px"></div><div class="img" style="width:36px;height:16px"></div><div class="img" style="width:52px;height:16px"></div><div class="img" style="width:40px;height:16px"></div><div class="img" style="width:44px;height:16px"></div><div class="img" style="width:34px;height:16px"></div></div></div></div>'
+    browse:
+      size: large
+  - id: jay-layout:stats-band
+    title: Stats band
+    category: Layouts
+    subCategory: Sections
+    pluginName: aiditor-layouts
+    packageName: "@jay-framework/aiditor-layouts"
+    interaction:
+      mode: stage-place
+      stagePromptTemplate: |
+        Add a "Stats band" section at this marker location, adapted to the site's design system.
+    prompt: |
+      Add a "Stats band" section at the marker location on the page.
+      Tier: Basic — the preview is an inspiration, not a spec.
+      What it is: A band of 3–4 large numbers with short labels — social proof or results.
+      Structure: Equal columns, each with a big number and a label below; 2×2 on mobile. Optional thin dividers between columns.
+      Adapt to this site: the Add Menu preview is a wireframe — do not copy its grey boxes, colors, sizes or fonts. Style it with the tokens in the nearest DESIGN.md (colors, typography, spacing, rounded, animations, breakpoints) and reuse components from agent-kit/design-system-index.yaml (buttons, cards, inputs, icons) where they fit. With no DESIGN.md, match the surrounding sections of the page. Use real-sounding content that fits the page. Keep the rest of the page unchanged.
+      Read agent-kit/aiditor/skills/aiditor-layouts/guide.md for the full Layouts rules.
+    presentation:
+      type: html-fragment
+      html: '<div class="am-preview am-preview--aiditor-layouts-stats-band"><style>@scope (.am-preview--aiditor-layouts-stats-band){:scope{position:relative;display:flex;align-items:center;justify-content:center;width:100%;height:100%;min-height:96px;padding:10px;box-sizing:border-box;overflow:hidden;background:#f8fafc;font-family:system-ui,sans-serif;color:#475569}*{box-sizing:border-box}.sf{background:#fff;border:1.5px solid #cbd5e1;border-radius:6px}.wf{border:1.5px dashed #94a3b8;border-radius:4px}.bar{height:5px;border-radius:3px;background:#cbd5e1;flex:none}.hd{height:9px;border-radius:3px;background:#94a3b8;flex:none}.img{background-color:#e2e8f0;background-image:linear-gradient(to top right,transparent calc(50% - .75px),#cbd5e1 calc(50% - .75px),#cbd5e1 calc(50% + .75px),transparent calc(50% + .75px)),linear-gradient(to top left,transparent calc(50% - .75px),#cbd5e1 calc(50% - .75px),#cbd5e1 calc(50% + .75px),transparent calc(50% + .75px));border-radius:4px}.btn{height:12px;width:34px;border-radius:999px;background:#64748b;flex:none}.btno{height:12px;width:34px;border-radius:999px;border:1.5px solid #64748b;flex:none}.ac{background:#6366f1}.acb{border-color:#6366f1}.row{display:flex;gap:6px;align-items:center}.col{display:flex;flex-direction:column;gap:5px}.f1{flex:1;min-width:0}.c{align-items:center;text-align:center}.lbl{font-size:9px;font-weight:600;color:#64748b;line-height:1}.tier{position:absolute;top:5px;right:5px;z-index:9;font-size:8px;font-weight:700;letter-spacing:.06em;text-transform:uppercase;color:#4f46e5;background:#eef2ff;border-radius:999px;padding:2px 6px;line-height:1}@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}}</style><div class="row" style="width:90%;justify-content:space-around"><div class="col c" style="gap:5px"><div class="hd" style="width:44px;height:16px;background:#64748b"></div><div class="bar" style="width:52px"></div></div><div class="col c" style="gap:5px"><div class="hd" style="width:44px;height:16px;background:#64748b"></div><div class="bar" style="width:52px"></div></div><div class="col c" style="gap:5px"><div class="hd" style="width:44px;height:16px;background:#64748b"></div><div class="bar" style="width:52px"></div></div><div class="col c" style="gap:5px"><div class="hd" style="width:44px;height:16px;background:#64748b"></div><div class="bar" style="width:52px"></div></div></div></div>'
+    browse:
+      size: large
+  - id: jay-layout:cta-band
+    title: CTA band
+    category: Layouts
+    subCategory: Sections
+    pluginName: aiditor-layouts
+    packageName: "@jay-framework/aiditor-layouts"
+    interaction:
+      mode: stage-place
+      stagePromptTemplate: |
+        Add a "CTA band" section at this marker location, adapted to the site's design system.
+    prompt: |
+      Add a "CTA band" section at the marker location on the page.
+      Tier: Basic — the preview is an inspiration, not a spec.
+      What it is: A full-width call-to-action section with a headline and one primary button, usually before the footer.
+      Structure: Contained band on a contrasting surface color (from the design system), headline + one line + button, centered or with the button on the right on desktop.
+      Adapt to this site: the Add Menu preview is a wireframe — do not copy its grey boxes, colors, sizes or fonts. Style it with the tokens in the nearest DESIGN.md (colors, typography, spacing, rounded, animations, breakpoints) and reuse components from agent-kit/design-system-index.yaml (buttons, cards, inputs, icons) where they fit. With no DESIGN.md, match the surrounding sections of the page. Use real-sounding content that fits the page. Keep the rest of the page unchanged.
+      Read agent-kit/aiditor/skills/aiditor-layouts/guide.md for the full Layouts rules.
+    presentation:
+      type: html-fragment
+      html: '<div class="am-preview am-preview--aiditor-layouts-cta-band"><style>@scope (.am-preview--aiditor-layouts-cta-band){:scope{position:relative;display:flex;align-items:center;justify-content:center;width:100%;height:100%;min-height:96px;padding:10px;box-sizing:border-box;overflow:hidden;background:#f8fafc;font-family:system-ui,sans-serif;color:#475569}*{box-sizing:border-box}.sf{background:#fff;border:1.5px solid #cbd5e1;border-radius:6px}.wf{border:1.5px dashed #94a3b8;border-radius:4px}.bar{height:5px;border-radius:3px;background:#cbd5e1;flex:none}.hd{height:9px;border-radius:3px;background:#94a3b8;flex:none}.img{background-color:#e2e8f0;background-image:linear-gradient(to top right,transparent calc(50% - .75px),#cbd5e1 calc(50% - .75px),#cbd5e1 calc(50% + .75px),transparent calc(50% + .75px)),linear-gradient(to top left,transparent calc(50% - .75px),#cbd5e1 calc(50% - .75px),#cbd5e1 calc(50% + .75px),transparent calc(50% + .75px));border-radius:4px}.btn{height:12px;width:34px;border-radius:999px;background:#64748b;flex:none}.btno{height:12px;width:34px;border-radius:999px;border:1.5px solid #64748b;flex:none}.ac{background:#6366f1}.acb{border-color:#6366f1}.row{display:flex;gap:6px;align-items:center}.col{display:flex;flex-direction:column;gap:5px}.f1{flex:1;min-width:0}.c{align-items:center;text-align:center}.lbl{font-size:9px;font-weight:600;color:#64748b;line-height:1}.tier{position:absolute;top:5px;right:5px;z-index:9;font-size:8px;font-weight:700;letter-spacing:.06em;text-transform:uppercase;color:#4f46e5;background:#eef2ff;border-radius:999px;padding:2px 6px;line-height:1}@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}}</style><div class="sf row" style="width:92%;padding:16px 20px;background:#e2e8f0;border:none"><div class="col f1"><div class="hd" style="width:55%;height:11px"></div><div class="bar" style="width:40%"></div></div><div class="btn" style="width:52px;height:16px"></div></div></div>'
+    browse:
+      size: large
+  - id: jay-layout:faq-two-column
+    title: FAQ two-column
+    category: Layouts
+    subCategory: Sections
+    pluginName: aiditor-layouts
+    packageName: "@jay-framework/aiditor-layouts"
+    interaction:
+      mode: stage-place
+      stagePromptTemplate: |
+        Add a "FAQ two-column" section at this marker location, adapted to the site's design system.
+    prompt: |
+      Add a "FAQ two-column" section at the marker location on the page.
+      Tier: Basic — the preview is an inspiration, not a spec.
+      What it is: An FAQ section with the heading and intro on the left and expandable questions on the right.
+      Structure: Two columns (1fr 2fr): left = heading, text, contact link; right = list of question rows that expand to answers. Stacks on mobile.
+      Behavior: Questions use native details/summary; one or many may be open.
+      If @jay-framework/ui-kit is installed, build on it: read agent-kit/designer/accordion.md. Otherwise use the native approach above.
+      Adapt to this site: the Add Menu preview is a wireframe — do not copy its grey boxes, colors, sizes or fonts. Style it with the tokens in the nearest DESIGN.md (colors, typography, spacing, rounded, animations, breakpoints) and reuse components from agent-kit/design-system-index.yaml (buttons, cards, inputs, icons) where they fit. With no DESIGN.md, match the surrounding sections of the page. Use real-sounding content that fits the page. Keep the rest of the page unchanged.
+      Read agent-kit/aiditor/skills/aiditor-layouts/guide.md for the full Layouts rules.
+    presentation:
+      type: html-fragment
+      html: '<div class="am-preview am-preview--aiditor-layouts-faq-two-column"><style>@scope (.am-preview--aiditor-layouts-faq-two-column){:scope{position:relative;display:flex;align-items:center;justify-content:center;width:100%;height:100%;min-height:96px;padding:10px;box-sizing:border-box;overflow:hidden;background:#f8fafc;font-family:system-ui,sans-serif;color:#475569}*{box-sizing:border-box}.sf{background:#fff;border:1.5px solid #cbd5e1;border-radius:6px}.wf{border:1.5px dashed #94a3b8;border-radius:4px}.bar{height:5px;border-radius:3px;background:#cbd5e1;flex:none}.hd{height:9px;border-radius:3px;background:#94a3b8;flex:none}.img{background-color:#e2e8f0;background-image:linear-gradient(to top right,transparent calc(50% - .75px),#cbd5e1 calc(50% - .75px),#cbd5e1 calc(50% + .75px),transparent calc(50% + .75px)),linear-gradient(to top left,transparent calc(50% - .75px),#cbd5e1 calc(50% - .75px),#cbd5e1 calc(50% + .75px),transparent calc(50% + .75px));border-radius:4px}.btn{height:12px;width:34px;border-radius:999px;background:#64748b;flex:none}.btno{height:12px;width:34px;border-radius:999px;border:1.5px solid #64748b;flex:none}.ac{background:#6366f1}.acb{border-color:#6366f1}.row{display:flex;gap:6px;align-items:center}.col{display:flex;flex-direction:column;gap:5px}.f1{flex:1;min-width:0}.c{align-items:center;text-align:center}.lbl{font-size:9px;font-weight:600;color:#64748b;line-height:1}.tier{position:absolute;top:5px;right:5px;z-index:9;font-size:8px;font-weight:700;letter-spacing:.06em;text-transform:uppercase;color:#4f46e5;background:#eef2ff;border-radius:999px;padding:2px 6px;line-height:1}@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}}</style><div class="row" style="width:100%;gap:10px;align-items:flex-start"><div class="col" style="width:32%"><div class="hd" style="width:80%"></div><div class="bar"></div><div class="bar" style="width:60%"></div></div><div class="col f1" style="gap:4px"><div class="sf row" style="padding:5px 6px"><div class="bar f1" style="background:#94a3b8;flex:1"></div><div style="font-size:10px;line-height:1">−</div></div><div class="bar" style="width:85%;margin:0 6px 2px"></div><div class="sf row" style="padding:5px 6px"><div class="bar f1" style="background:#94a3b8;flex:1"></div><div style="font-size:10px;line-height:1">+</div></div><div class="sf row" style="padding:5px 6px"><div class="bar f1" style="background:#94a3b8;flex:1"></div><div style="font-size:10px;line-height:1">+</div></div><div class="sf row" style="padding:5px 6px"><div class="bar f1" style="background:#94a3b8;flex:1"></div><div style="font-size:10px;line-height:1">+</div></div></div></div></div>'
+  - id: jay-layout:footer-columns
+    title: Multi-column footer
+    category: Layouts
+    subCategory: Sections
+    pluginName: aiditor-layouts
+    packageName: "@jay-framework/aiditor-layouts"
+    interaction:
+      mode: stage-place
+      stagePromptTemplate: |
+        Add a "Multi-column footer" at this marker location, adapted to the site's design system.
+    prompt: |
+      Add a "Multi-column footer" at the marker location on the page.
+      Tier: Basic — the preview is an inspiration, not a spec.
+      What it is: A site footer with brand and short text, columns of links, and a bottom bar with legal links and copyright.
+      Structure: Top: brand column + 3–4 link columns (grid); bottom bar separated by a divider with copyright left and legal/social links right. Link columns collapse to 2 columns on mobile.
+      Accessibility: Use <footer>; group link lists in <nav aria-label> per column.
+      Adapt to this site: the Add Menu preview is a wireframe — do not copy its grey boxes, colors, sizes or fonts. Style it with the tokens in the nearest DESIGN.md (colors, typography, spacing, rounded, animations, breakpoints) and reuse components from agent-kit/design-system-index.yaml (buttons, cards, inputs, icons) where they fit. With no DESIGN.md, match the surrounding sections of the page. Use real-sounding content that fits the page. Keep the rest of the page unchanged.
+      Read agent-kit/aiditor/skills/aiditor-layouts/guide.md for the full Layouts rules.
+    presentation:
+      type: html-fragment
+      html: '<div class="am-preview am-preview--aiditor-layouts-footer-columns"><style>@scope (.am-preview--aiditor-layouts-footer-columns){:scope{position:relative;display:flex;align-items:center;justify-content:center;width:100%;height:100%;min-height:96px;padding:10px;box-sizing:border-box;overflow:hidden;background:#f8fafc;font-family:system-ui,sans-serif;color:#475569}*{box-sizing:border-box}.sf{background:#fff;border:1.5px solid #cbd5e1;border-radius:6px}.wf{border:1.5px dashed #94a3b8;border-radius:4px}.bar{height:5px;border-radius:3px;background:#cbd5e1;flex:none}.hd{height:9px;border-radius:3px;background:#94a3b8;flex:none}.img{background-color:#e2e8f0;background-image:linear-gradient(to top right,transparent calc(50% - .75px),#cbd5e1 calc(50% - .75px),#cbd5e1 calc(50% + .75px),transparent calc(50% + .75px)),linear-gradient(to top left,transparent calc(50% - .75px),#cbd5e1 calc(50% - .75px),#cbd5e1 calc(50% + .75px),transparent calc(50% + .75px));border-radius:4px}.btn{height:12px;width:34px;border-radius:999px;background:#64748b;flex:none}.btno{height:12px;width:34px;border-radius:999px;border:1.5px solid #64748b;flex:none}.ac{background:#6366f1}.acb{border-color:#6366f1}.row{display:flex;gap:6px;align-items:center}.col{display:flex;flex-direction:column;gap:5px}.f1{flex:1;min-width:0}.c{align-items:center;text-align:center}.lbl{font-size:9px;font-weight:600;color:#64748b;line-height:1}.tier{position:absolute;top:5px;right:5px;z-index:9;font-size:8px;font-weight:700;letter-spacing:.06em;text-transform:uppercase;color:#4f46e5;background:#eef2ff;border-radius:999px;padding:2px 6px;line-height:1}@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}}</style><div class="col" style="width:100%;gap:8px"><div class="row" style="align-items:flex-start;gap:14px"><div class="col" style="width:26%"><div class="hd" style="width:50%"></div><div class="bar"></div><div class="bar" style="width:70%"></div></div><div class="col f1"><div class="bar" style="width:60%;background:#94a3b8"></div><div class="bar" style="width:80%"></div><div class="bar" style="width:70%"></div><div class="bar" style="width:75%"></div></div><div class="col f1"><div class="bar" style="width:60%;background:#94a3b8"></div><div class="bar" style="width:80%"></div><div class="bar" style="width:70%"></div><div class="bar" style="width:75%"></div></div><div class="col f1"><div class="bar" style="width:60%;background:#94a3b8"></div><div class="bar" style="width:80%"></div><div class="bar" style="width:70%"></div><div class="bar" style="width:75%"></div></div><div class="col f1"><div class="bar" style="width:60%;background:#94a3b8"></div><div class="bar" style="width:80%"></div><div class="bar" style="width:70%"></div><div class="bar" style="width:75%"></div></div></div><div style="border-top:1.5px solid #cbd5e1;padding-top:6px" class="row"><div class="bar" style="width:20%"></div><div class="bar" style="width:8%;margin-left:auto"></div><div class="bar" style="width:8%"></div></div></div></div>'
+    browse:
+      size: large
+  - id: jay-layout:pricing-tiers
+    title: Pricing tiers
+    category: Layouts
+    subCategory: Sections
+    pluginName: aiditor-layouts
+    packageName: "@jay-framework/aiditor-layouts"
+    interaction:
+      mode: stage-place
+      stagePromptTemplate: |
+        Add a "Pricing tiers" section at this marker location, adapted to the site's design system.
+    prompt: |
+      Add a "Pricing tiers" section at the marker location on the page.
+      Tier: Advanced — the preview is an inspiration, not a spec.
+      What it is: Side-by-side plan cards with price, feature list and button; the recommended plan is highlighted.
+      Structure: 3 cards in a row (stack on mobile, recommended first). Each: plan name, price + period, short description, feature checklist, button. Recommended card gets a badge and stronger border/surface; optional monthly/yearly toggle above.
+      Accessibility: Feature lists are <ul>; price includes the period in text ("$12 per month") for screen readers.
+      Adapt to this site: the Add Menu preview is a wireframe — do not copy its grey boxes, colors, sizes or fonts. Style it with the tokens in the nearest DESIGN.md (colors, typography, spacing, rounded, animations, breakpoints) and reuse components from agent-kit/design-system-index.yaml (buttons, cards, inputs, icons) where they fit. With no DESIGN.md, match the surrounding sections of the page. Use real-sounding content that fits the page. Keep the rest of the page unchanged.
+      Read agent-kit/aiditor/skills/aiditor-layouts/guide.md for the full Layouts rules.
+    presentation:
+      type: html-fragment
+      html: '<div class="am-preview am-preview--aiditor-layouts-pricing-tiers"><style>@scope (.am-preview--aiditor-layouts-pricing-tiers){:scope{position:relative;display:flex;align-items:center;justify-content:center;width:100%;height:100%;min-height:96px;padding:10px;box-sizing:border-box;overflow:hidden;background:#f8fafc;font-family:system-ui,sans-serif;color:#475569}*{box-sizing:border-box}.sf{background:#fff;border:1.5px solid #cbd5e1;border-radius:6px}.wf{border:1.5px dashed #94a3b8;border-radius:4px}.bar{height:5px;border-radius:3px;background:#cbd5e1;flex:none}.hd{height:9px;border-radius:3px;background:#94a3b8;flex:none}.img{background-color:#e2e8f0;background-image:linear-gradient(to top right,transparent calc(50% - .75px),#cbd5e1 calc(50% - .75px),#cbd5e1 calc(50% + .75px),transparent calc(50% + .75px)),linear-gradient(to top left,transparent calc(50% - .75px),#cbd5e1 calc(50% - .75px),#cbd5e1 calc(50% + .75px),transparent calc(50% + .75px));border-radius:4px}.btn{height:12px;width:34px;border-radius:999px;background:#64748b;flex:none}.btno{height:12px;width:34px;border-radius:999px;border:1.5px solid #64748b;flex:none}.ac{background:#6366f1}.acb{border-color:#6366f1}.row{display:flex;gap:6px;align-items:center}.col{display:flex;flex-direction:column;gap:5px}.f1{flex:1;min-width:0}.c{align-items:center;text-align:center}.lbl{font-size:9px;font-weight:600;color:#64748b;line-height:1}.tier{position:absolute;top:5px;right:5px;z-index:9;font-size:8px;font-weight:700;letter-spacing:.06em;text-transform:uppercase;color:#4f46e5;background:#eef2ff;border-radius:999px;padding:2px 6px;line-height:1}@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}}</style><span class="tier">Adv</span><div class="row" style="gap:8px;align-items:center"><div class="sf col" style="width:96px;padding:7px;height:104px"><div class="bar" style="width:50%;background:#94a3b8"></div><div class="hd" style="width:60%;height:13px;background:#64748b"></div><div class="row" style="gap:3px"><div style="width:5px;height:5px;border-radius:50%;background:#94a3b8"></div><div class="bar" style="width:80%"></div></div><div class="row" style="gap:3px"><div style="width:5px;height:5px;border-radius:50%;background:#94a3b8"></div><div class="bar" style="width:70%"></div></div><div class="row" style="gap:3px"><div style="width:5px;height:5px;border-radius:50%;background:#94a3b8"></div><div class="bar" style="width:75%"></div></div><div class="btno" style="width:100%;margin-top:auto"></div></div><div class="sf col acb" style="width:96px;padding:7px;height:118px;border-width:2px"><div style="height:7px;width:34px;border-radius:999px" class="ac"></div><div class="bar" style="width:50%;background:#94a3b8"></div><div class="hd" style="width:60%;height:13px;background:#64748b"></div><div class="row" style="gap:3px"><div style="width:5px;height:5px;border-radius:50%;background:#94a3b8"></div><div class="bar" style="width:80%"></div></div><div class="row" style="gap:3px"><div style="width:5px;height:5px;border-radius:50%;background:#94a3b8"></div><div class="bar" style="width:70%"></div></div><div class="row" style="gap:3px"><div style="width:5px;height:5px;border-radius:50%;background:#94a3b8"></div><div class="bar" style="width:75%"></div></div><div class="btn ac" style="width:100%;margin-top:auto"></div></div><div class="sf col" style="width:96px;padding:7px;height:104px"><div class="bar" style="width:50%;background:#94a3b8"></div><div class="hd" style="width:60%;height:13px;background:#64748b"></div><div class="row" style="gap:3px"><div style="width:5px;height:5px;border-radius:50%;background:#94a3b8"></div><div class="bar" style="width:80%"></div></div><div class="row" style="gap:3px"><div style="width:5px;height:5px;border-radius:50%;background:#94a3b8"></div><div class="bar" style="width:70%"></div></div><div class="row" style="gap:3px"><div style="width:5px;height:5px;border-radius:50%;background:#94a3b8"></div><div class="bar" style="width:75%"></div></div><div class="btno" style="width:100%;margin-top:auto"></div></div></div></div>'
+    browse:
+      size: large
+  - id: jay-layout:hero-full-bleed
+    title: Full-bleed hero with overlay
+    category: Layouts
+    subCategory: Sections
+    pluginName: aiditor-layouts
+    packageName: "@jay-framework/aiditor-layouts"
+    interaction:
+      mode: stage-place
+      stagePromptTemplate: |
+        Add a "Full-bleed hero with overlay" section at this marker location, adapted to the site's design system.
+    prompt: |
+      Add a "Full-bleed hero with overlay" section at the marker location on the page.
+      Tier: Designed — the preview is an inspiration, not a spec.
+      What it is: An edge-to-edge image or video hero with the headline set over it on a gradient scrim.
+      Structure: Full-bleed section (breaks out of the container) with a cover image; a gradient scrim from one edge keeps text readable; headline, line and button anchored bottom-left. Min-height ≈ 70–90svh.
+      Accessibility: Check text contrast over the scrim (design-system-validator contrast rule). Decorative image may use alt="".
+      Adapt to this site: the Add Menu preview is a wireframe — do not copy its grey boxes, colors, sizes or fonts. Style it with the tokens in the nearest DESIGN.md (colors, typography, spacing, rounded, animations, breakpoints) and reuse components from agent-kit/design-system-index.yaml (buttons, cards, inputs, icons) where they fit. With no DESIGN.md, match the surrounding sections of the page. Use real-sounding content that fits the page. Keep the rest of the page unchanged.
+      Read agent-kit/aiditor/skills/aiditor-layouts/guide.md for the full Layouts rules.
+    presentation:
+      type: html-fragment
+      html: '<div class="am-preview am-preview--aiditor-layouts-hero-full-bleed"><style>@scope (.am-preview--aiditor-layouts-hero-full-bleed){:scope{position:relative;display:flex;align-items:center;justify-content:center;width:100%;height:100%;min-height:96px;padding:10px;box-sizing:border-box;overflow:hidden;background:#f8fafc;font-family:system-ui,sans-serif;color:#475569}*{box-sizing:border-box}.sf{background:#fff;border:1.5px solid #cbd5e1;border-radius:6px}.wf{border:1.5px dashed #94a3b8;border-radius:4px}.bar{height:5px;border-radius:3px;background:#cbd5e1;flex:none}.hd{height:9px;border-radius:3px;background:#94a3b8;flex:none}.img{background-color:#e2e8f0;background-image:linear-gradient(to top right,transparent calc(50% - .75px),#cbd5e1 calc(50% - .75px),#cbd5e1 calc(50% + .75px),transparent calc(50% + .75px)),linear-gradient(to top left,transparent calc(50% - .75px),#cbd5e1 calc(50% - .75px),#cbd5e1 calc(50% + .75px),transparent calc(50% + .75px));border-radius:4px}.btn{height:12px;width:34px;border-radius:999px;background:#64748b;flex:none}.btno{height:12px;width:34px;border-radius:999px;border:1.5px solid #64748b;flex:none}.ac{background:#6366f1}.acb{border-color:#6366f1}.row{display:flex;gap:6px;align-items:center}.col{display:flex;flex-direction:column;gap:5px}.f1{flex:1;min-width:0}.c{align-items:center;text-align:center}.lbl{font-size:9px;font-weight:600;color:#64748b;line-height:1}.tier{position:absolute;top:5px;right:5px;z-index:9;font-size:8px;font-weight:700;letter-spacing:.06em;text-transform:uppercase;color:#4f46e5;background:#eef2ff;border-radius:999px;padding:2px 6px;line-height:1}@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}}</style><span class="tier">✦ Designed</span><div class="img" style="position:absolute;inset:0;border-radius:0"></div><div style="position:absolute;inset:0;background:linear-gradient(90deg,rgba(15,23,42,.55),rgba(15,23,42,0) 70%)"></div><div class="col" style="position:absolute;left:18px;bottom:16px;width:45%;gap:6px"><div class="hd" style="background:#fff;height:12px;width:90%"></div><div class="hd" style="background:#fff;height:12px;width:60%"></div><div class="bar" style="background:#e2e8f0;width:75%"></div><div class="btn" style="background:#fff"></div></div></div>'
+    browse:
+      size: large
+  - id: jay-layout:testimonial-wall
+    title: Testimonial wall
+    category: Layouts
+    subCategory: Sections
+    pluginName: aiditor-layouts
+    packageName: "@jay-framework/aiditor-layouts"
+    interaction:
+      mode: stage-place
+      stagePromptTemplate: |
+        Add a "Testimonial wall" section at this marker location, adapted to the site's design system.
+    prompt: |
+      Add a "Testimonial wall" section at the marker location on the page.
+      Tier: Designed — the preview is an inspiration, not a spec.
+      What it is: A dense wall of customer quotes in a masonry layout, with avatars, names and roles.
+      Structure: Section heading, then CSS columns (3 desktop / 2 tablet / 1 mobile) of quote cards of varied length. Each card: quote, avatar + name + role. Optional fade-out at the bottom with a "show more" button.
+      Accessibility: Quotes in <blockquote> with <figcaption>/<cite> for the person.
+      Adapt to this site: the Add Menu preview is a wireframe — do not copy its grey boxes, colors, sizes or fonts. Style it with the tokens in the nearest DESIGN.md (colors, typography, spacing, rounded, animations, breakpoints) and reuse components from agent-kit/design-system-index.yaml (buttons, cards, inputs, icons) where they fit. With no DESIGN.md, match the surrounding sections of the page. Use real-sounding content that fits the page. Keep the rest of the page unchanged.
+      Read agent-kit/aiditor/skills/aiditor-layouts/guide.md for the full Layouts rules.
+    presentation:
+      type: html-fragment
+      html: '<div class="am-preview am-preview--aiditor-layouts-testimonial-wall"><style>@scope (.am-preview--aiditor-layouts-testimonial-wall){:scope{position:relative;display:flex;align-items:center;justify-content:center;width:100%;height:100%;min-height:96px;padding:10px;box-sizing:border-box;overflow:hidden;background:#f8fafc;font-family:system-ui,sans-serif;color:#475569}*{box-sizing:border-box}.sf{background:#fff;border:1.5px solid #cbd5e1;border-radius:6px}.wf{border:1.5px dashed #94a3b8;border-radius:4px}.bar{height:5px;border-radius:3px;background:#cbd5e1;flex:none}.hd{height:9px;border-radius:3px;background:#94a3b8;flex:none}.img{background-color:#e2e8f0;background-image:linear-gradient(to top right,transparent calc(50% - .75px),#cbd5e1 calc(50% - .75px),#cbd5e1 calc(50% + .75px),transparent calc(50% + .75px)),linear-gradient(to top left,transparent calc(50% - .75px),#cbd5e1 calc(50% - .75px),#cbd5e1 calc(50% + .75px),transparent calc(50% + .75px));border-radius:4px}.btn{height:12px;width:34px;border-radius:999px;background:#64748b;flex:none}.btno{height:12px;width:34px;border-radius:999px;border:1.5px solid #64748b;flex:none}.ac{background:#6366f1}.acb{border-color:#6366f1}.row{display:flex;gap:6px;align-items:center}.col{display:flex;flex-direction:column;gap:5px}.f1{flex:1;min-width:0}.c{align-items:center;text-align:center}.lbl{font-size:9px;font-weight:600;color:#64748b;line-height:1}.tier{position:absolute;top:5px;right:5px;z-index:9;font-size:8px;font-weight:700;letter-spacing:.06em;text-transform:uppercase;color:#4f46e5;background:#eef2ff;border-radius:999px;padding:2px 6px;line-height:1}@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}}</style><span class="tier">✦ Designed</span><div style="columns:4;column-gap:6px;width:100%"><div class="sf col" style="padding:5px;margin-bottom:6px;break-inside:avoid"><div class="bar" style="width:100%"></div><div class="bar" style="width:100%"></div><div class="bar" style="width:60%"></div><div class="row" style="gap:4px;margin-top:2px"><div style="width:10px;height:10px;border-radius:50%;background:#94a3b8"></div><div class="bar" style="width:40%;background:#94a3b8"></div></div></div><div class="sf col" style="padding:5px;margin-bottom:6px;break-inside:avoid"><div class="bar" style="width:100%"></div><div class="bar" style="width:60%"></div><div class="row" style="gap:4px;margin-top:2px"><div style="width:10px;height:10px;border-radius:50%;background:#94a3b8"></div><div class="bar" style="width:40%;background:#94a3b8"></div></div></div><div class="sf col" style="padding:5px;margin-bottom:6px;break-inside:avoid"><div class="bar" style="width:100%"></div><div class="bar" style="width:100%"></div><div class="bar" style="width:100%"></div><div class="bar" style="width:60%"></div><div class="row" style="gap:4px;margin-top:2px"><div style="width:10px;height:10px;border-radius:50%;background:#94a3b8"></div><div class="bar" style="width:40%;background:#94a3b8"></div></div></div><div class="sf col" style="padding:5px;margin-bottom:6px;break-inside:avoid"><div class="bar" style="width:100%"></div><div class="bar" style="width:60%"></div><div class="row" style="gap:4px;margin-top:2px"><div style="width:10px;height:10px;border-radius:50%;background:#94a3b8"></div><div class="bar" style="width:40%;background:#94a3b8"></div></div></div><div class="sf col" style="padding:5px;margin-bottom:6px;break-inside:avoid"><div class="bar" style="width:100%"></div><div class="bar" style="width:100%"></div><div class="bar" style="width:60%"></div><div class="row" style="gap:4px;margin-top:2px"><div style="width:10px;height:10px;border-radius:50%;background:#94a3b8"></div><div class="bar" style="width:40%;background:#94a3b8"></div></div></div><div class="sf col" style="padding:5px;margin-bottom:6px;break-inside:avoid"><div class="bar" style="width:100%"></div><div class="bar" style="width:60%"></div><div class="row" style="gap:4px;margin-top:2px"><div style="width:10px;height:10px;border-radius:50%;background:#94a3b8"></div><div class="bar" style="width:40%;background:#94a3b8"></div></div></div><div class="sf col" style="padding:5px;margin-bottom:6px;break-inside:avoid"><div class="bar" style="width:100%"></div><div class="bar" style="width:100%"></div><div class="bar" style="width:60%"></div><div class="row" style="gap:4px;margin-top:2px"><div style="width:10px;height:10px;border-radius:50%;background:#94a3b8"></div><div class="bar" style="width:40%;background:#94a3b8"></div></div></div><div class="sf col" style="padding:5px;margin-bottom:6px;break-inside:avoid"><div class="bar" style="width:100%"></div><div class="bar" style="width:100%"></div><div class="bar" style="width:100%"></div><div class="bar" style="width:60%"></div><div class="row" style="gap:4px;margin-top:2px"><div style="width:10px;height:10px;border-radius:50%;background:#94a3b8"></div><div class="bar" style="width:40%;background:#94a3b8"></div></div></div></div></div>'
+    browse:
+      size: large
+  - id: jay-layout:editorial
+    title: Editorial / magazine
+    category: Layouts
+    subCategory: Sections
+    pluginName: aiditor-layouts
+    packageName: "@jay-framework/aiditor-layouts"
+    interaction:
+      mode: stage-place
+      stagePromptTemplate: |
+        Add an "Editorial / magazine" section at this marker location, adapted to the site's design system.
+    prompt: |
+      Add an "Editorial / magazine" section at the marker location on the page.
+      Tier: Designed — the preview is an inspiration, not a spec.
+      What it is: A magazine-style story block: large lead image and headline, a narrow side column of secondary stories and a pull quote.
+      Structure: Grid 2fr 1fr: left = lead image, kicker, large headline, standfirst; right = 3 small stories (thumb + title) separated by rules; a pull quote spans below. Single column on mobile.
+      Adapt to this site: the Add Menu preview is a wireframe — do not copy its grey boxes, colors, sizes or fonts. Style it with the tokens in the nearest DESIGN.md (colors, typography, spacing, rounded, animations, breakpoints) and reuse components from agent-kit/design-system-index.yaml (buttons, cards, inputs, icons) where they fit. With no DESIGN.md, match the surrounding sections of the page. Use real-sounding content that fits the page. Keep the rest of the page unchanged.
+      Read agent-kit/aiditor/skills/aiditor-layouts/guide.md for the full Layouts rules.
+    presentation:
+      type: html-fragment
+      html: '<div class="am-preview am-preview--aiditor-layouts-editorial"><style>@scope (.am-preview--aiditor-layouts-editorial){:scope{position:relative;display:flex;align-items:center;justify-content:center;width:100%;height:100%;min-height:96px;padding:10px;box-sizing:border-box;overflow:hidden;background:#f8fafc;font-family:system-ui,sans-serif;color:#475569}*{box-sizing:border-box}.sf{background:#fff;border:1.5px solid #cbd5e1;border-radius:6px}.wf{border:1.5px dashed #94a3b8;border-radius:4px}.bar{height:5px;border-radius:3px;background:#cbd5e1;flex:none}.hd{height:9px;border-radius:3px;background:#94a3b8;flex:none}.img{background-color:#e2e8f0;background-image:linear-gradient(to top right,transparent calc(50% - .75px),#cbd5e1 calc(50% - .75px),#cbd5e1 calc(50% + .75px),transparent calc(50% + .75px)),linear-gradient(to top left,transparent calc(50% - .75px),#cbd5e1 calc(50% - .75px),#cbd5e1 calc(50% + .75px),transparent calc(50% + .75px));border-radius:4px}.btn{height:12px;width:34px;border-radius:999px;background:#64748b;flex:none}.btno{height:12px;width:34px;border-radius:999px;border:1.5px solid #64748b;flex:none}.ac{background:#6366f1}.acb{border-color:#6366f1}.row{display:flex;gap:6px;align-items:center}.col{display:flex;flex-direction:column;gap:5px}.f1{flex:1;min-width:0}.c{align-items:center;text-align:center}.lbl{font-size:9px;font-weight:600;color:#64748b;line-height:1}.tier{position:absolute;top:5px;right:5px;z-index:9;font-size:8px;font-weight:700;letter-spacing:.06em;text-transform:uppercase;color:#4f46e5;background:#eef2ff;border-radius:999px;padding:2px 6px;line-height:1}@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}}</style><span class="tier">✦ Designed</span><div class="row" style="width:100%;height:100%;gap:10px;align-items:stretch"><div class="col" style="flex:2"><div class="img" style="flex:1"></div><div class="bar" style="width:15%;background:#6366f1"></div><div class="hd" style="width:90%;height:11px"></div><div class="hd" style="width:60%;height:11px"></div></div><div class="col f1" style="gap:7px"><div class="row" style="gap:5px;border-bottom:1.5px solid #e2e8f0;padding-bottom:5px"><div class="img" style="width:24px;height:20px"></div><div class="col f1"><div class="bar" style="background:#94a3b8"></div><div class="bar" style="width:60%"></div></div></div><div class="row" style="gap:5px;border-bottom:1.5px solid #e2e8f0;padding-bottom:5px"><div class="img" style="width:24px;height:20px"></div><div class="col f1"><div class="bar" style="background:#94a3b8"></div><div class="bar" style="width:60%"></div></div></div><div class="row" style="gap:5px;border-bottom:1.5px solid #e2e8f0;padding-bottom:5px"><div class="img" style="width:24px;height:20px"></div><div class="col f1"><div class="bar" style="background:#94a3b8"></div><div class="bar" style="width:60%"></div></div></div><div style="border-left:3px solid #94a3b8;padding-left:6px" class="col"><div class="bar"></div><div class="bar" style="width:70%"></div></div></div></div></div>'
+    browse:
+      size: large
+  - id: jay-layout:sticky-sidebar
+    title: Sticky sidebar
+    category: Layouts
+    subCategory: Scrolling
+    pluginName: aiditor-layouts
+    packageName: "@jay-framework/aiditor-layouts"
+    interaction:
+      mode: stage-place
+      stagePromptTemplate: |
+        Add a "Sticky sidebar" layout at this marker location, adapted to the site's design system.
+    prompt: |
+      Add a "Sticky sidebar" layout at the marker location on the page.
+      Tier: Advanced — the preview is an inspiration, not a spec.
+      What it is: A side column that stays in view while the long main column scrolls — summaries, buy boxes, tables of contents.
+      Structure: Two-column grid with align-items: start; the aside is position: sticky with top equal to the header height + a spacing token. Not sticky on mobile (stacks).
+      Adapt to this site: the Add Menu preview is a wireframe — do not copy its grey boxes, colors, sizes or fonts. Style it with the tokens in the nearest DESIGN.md (colors, typography, spacing, rounded, animations, breakpoints) and reuse components from agent-kit/design-system-index.yaml (buttons, cards, inputs, icons) where they fit. With no DESIGN.md, match the surrounding sections of the page. Use real-sounding content that fits the page. Keep the rest of the page unchanged.
+      Read agent-kit/aiditor/skills/aiditor-layouts/guide.md for the full Layouts rules.
+    presentation:
+      type: html-fragment
+      html: '<div class="am-preview am-preview--aiditor-layouts-sticky-sidebar"><style>@scope (.am-preview--aiditor-layouts-sticky-sidebar){:scope{position:relative;display:flex;align-items:center;justify-content:center;width:100%;height:100%;min-height:96px;padding:10px;box-sizing:border-box;overflow:hidden;background:#f8fafc;font-family:system-ui,sans-serif;color:#475569}*{box-sizing:border-box}.sf{background:#fff;border:1.5px solid #cbd5e1;border-radius:6px}.wf{border:1.5px dashed #94a3b8;border-radius:4px}.bar{height:5px;border-radius:3px;background:#cbd5e1;flex:none}.hd{height:9px;border-radius:3px;background:#94a3b8;flex:none}.img{background-color:#e2e8f0;background-image:linear-gradient(to top right,transparent calc(50% - .75px),#cbd5e1 calc(50% - .75px),#cbd5e1 calc(50% + .75px),transparent calc(50% + .75px)),linear-gradient(to top left,transparent calc(50% - .75px),#cbd5e1 calc(50% - .75px),#cbd5e1 calc(50% + .75px),transparent calc(50% + .75px));border-radius:4px}.btn{height:12px;width:34px;border-radius:999px;background:#64748b;flex:none}.btno{height:12px;width:34px;border-radius:999px;border:1.5px solid #64748b;flex:none}.ac{background:#6366f1}.acb{border-color:#6366f1}.row{display:flex;gap:6px;align-items:center}.col{display:flex;flex-direction:column;gap:5px}.f1{flex:1;min-width:0}.c{align-items:center;text-align:center}.lbl{font-size:9px;font-weight:600;color:#64748b;line-height:1}.tier{position:absolute;top:5px;right:5px;z-index:9;font-size:8px;font-weight:700;letter-spacing:.06em;text-transform:uppercase;color:#4f46e5;background:#eef2ff;border-radius:999px;padding:2px 6px;line-height:1}@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}}</style><span class="tier">Adv</span><div class="row" style="width:100%;height:100%;gap:8px;align-items:stretch"><div class="wf col f1" style="padding:6px;overflow:hidden"><div class="img" style="height:30px;flex:none"></div><div class="bar" style="width:100%"></div><div class="bar" style="width:90%"></div><div class="bar" style="width:95%"></div><div class="bar" style="width:70%"></div><div class="bar" style="width:100%"></div><div class="bar" style="width:85%"></div><div class="bar" style="width:60%"></div></div><div style="width:34%;position:relative"><div class="sf col acb" style="padding:6px;position:sticky;top:0"><div class="hd" style="width:70%"></div><div class="bar"></div><div class="btn ac" style="width:100%"></div></div><div class="lbl" style="position:absolute;bottom:0;color:#6366f1">sticky ↕</div></div></div></div>'
+  - id: jay-layout:horizontal-scroll-row
+    title: Horizontal scroll row
+    category: Layouts
+    subCategory: Scrolling
+    pluginName: aiditor-layouts
+    packageName: "@jay-framework/aiditor-layouts"
+    interaction:
+      mode: stage-place
+      stagePromptTemplate: |
+        Add a "Horizontal scroll row" layout at this marker location, adapted to the site's design system.
+    prompt: |
+      Add a "Horizontal scroll row" layout at the marker location on the page.
+      Tier: Advanced — the preview is an inspiration, not a spec.
+      What it is: A row of cards that overflows sideways and scrolls horizontally with snap points — good for many items on mobile.
+      Structure: Flex row with overflow-x: auto, scroll-snap-type: x mandatory; cards with fixed width and scroll-snap-align: start. The last card peeks to hint scrolling. Optional prev/next buttons.
+      Accessibility: Container is a region with aria-label; cards are focusable links or contain one.
+      If @jay-framework/ui-kit is installed, build on it: read agent-kit/designer/scroll-carousel.md. Otherwise use the native approach above.
+      Adapt to this site: the Add Menu preview is a wireframe — do not copy its grey boxes, colors, sizes or fonts. Style it with the tokens in the nearest DESIGN.md (colors, typography, spacing, rounded, animations, breakpoints) and reuse components from agent-kit/design-system-index.yaml (buttons, cards, inputs, icons) where they fit. With no DESIGN.md, match the surrounding sections of the page. Use real-sounding content that fits the page. Keep the rest of the page unchanged.
+      Read agent-kit/aiditor/skills/aiditor-layouts/guide.md for the full Layouts rules.
+    presentation:
+      type: html-fragment
+      html: '<div class="am-preview am-preview--aiditor-layouts-horizontal-scroll-row"><style>@scope (.am-preview--aiditor-layouts-horizontal-scroll-row){:scope{position:relative;display:flex;align-items:center;justify-content:center;width:100%;height:100%;min-height:96px;padding:10px;box-sizing:border-box;overflow:hidden;background:#f8fafc;font-family:system-ui,sans-serif;color:#475569}*{box-sizing:border-box}.sf{background:#fff;border:1.5px solid #cbd5e1;border-radius:6px}.wf{border:1.5px dashed #94a3b8;border-radius:4px}.bar{height:5px;border-radius:3px;background:#cbd5e1;flex:none}.hd{height:9px;border-radius:3px;background:#94a3b8;flex:none}.img{background-color:#e2e8f0;background-image:linear-gradient(to top right,transparent calc(50% - .75px),#cbd5e1 calc(50% - .75px),#cbd5e1 calc(50% + .75px),transparent calc(50% + .75px)),linear-gradient(to top left,transparent calc(50% - .75px),#cbd5e1 calc(50% - .75px),#cbd5e1 calc(50% + .75px),transparent calc(50% + .75px));border-radius:4px}.btn{height:12px;width:34px;border-radius:999px;background:#64748b;flex:none}.btno{height:12px;width:34px;border-radius:999px;border:1.5px solid #64748b;flex:none}.ac{background:#6366f1}.acb{border-color:#6366f1}.row{display:flex;gap:6px;align-items:center}.col{display:flex;flex-direction:column;gap:5px}.f1{flex:1;min-width:0}.c{align-items:center;text-align:center}.lbl{font-size:9px;font-weight:600;color:#64748b;line-height:1}.tier{position:absolute;top:5px;right:5px;z-index:9;font-size:8px;font-weight:700;letter-spacing:.06em;text-transform:uppercase;color:#4f46e5;background:#eef2ff;border-radius:999px;padding:2px 6px;line-height:1}@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}}</style><span class="tier">Adv</span><div class="col" style="width:100%;gap:6px"><div class="row" style="gap:6px;width:130%;margin-right:-30%"><div class="sf col" style="padding:5px;width:30%"><div class="img" style="height:26px"></div><div class="bar" style="width:70%"></div><div class="bar" style="width:45%"></div></div><div class="sf col" style="padding:5px;width:30%"><div class="img" style="height:26px"></div><div class="bar" style="width:70%"></div><div class="bar" style="width:45%"></div></div><div class="sf col" style="padding:5px;width:30%"><div class="img" style="height:26px"></div><div class="bar" style="width:70%"></div><div class="bar" style="width:45%"></div></div><div class="sf col" style="padding:5px;width:30%"><div class="img" style="height:26px"></div><div class="bar" style="width:70%"></div><div class="bar" style="width:45%"></div></div></div><div class="row" style="justify-content:flex-end"><div class="sf" style="width:14px;height:14px;border-radius:50%"></div><div class="sf acb" style="width:14px;height:14px;border-radius:50%"></div></div></div></div>'
+  - id: jay-layout:split-screen-sticky
+    title: Split screen sticky
+    category: Layouts
+    subCategory: Scrolling
+    pluginName: aiditor-layouts
+    packageName: "@jay-framework/aiditor-layouts"
+    interaction:
+      mode: stage-place
+      stagePromptTemplate: |
+        Add a "Split screen sticky" layout at this marker location, adapted to the site's design system.
+    prompt: |
+      Add a "Split screen sticky" layout at the marker location on the page.
+      Tier: Designed — the preview is an inspiration, not a spec.
+      What it is: A full-height split where one half (usually an image or title) stays pinned while the other half scrolls through content blocks.
+      Structure: Two halves in a grid; the pinned half is position: sticky; top: 0; height: 100svh. The scrolling half holds several blocks each ≈ one viewport tall. Optional: swap the pinned image as each block enters view (CSS scroll-driven or a small component). Stacks normally on mobile.
+      Adapt to this site: the Add Menu preview is a wireframe — do not copy its grey boxes, colors, sizes or fonts. Style it with the tokens in the nearest DESIGN.md (colors, typography, spacing, rounded, animations, breakpoints) and reuse components from agent-kit/design-system-index.yaml (buttons, cards, inputs, icons) where they fit. With no DESIGN.md, match the surrounding sections of the page. Use real-sounding content that fits the page. Keep the rest of the page unchanged.
+      Read agent-kit/aiditor/skills/aiditor-layouts/guide.md for the full Layouts rules.
+    presentation:
+      type: html-fragment
+      html: '<div class="am-preview am-preview--aiditor-layouts-split-screen-sticky"><style>@scope (.am-preview--aiditor-layouts-split-screen-sticky){:scope{position:relative;display:flex;align-items:center;justify-content:center;width:100%;height:100%;min-height:96px;padding:10px;box-sizing:border-box;overflow:hidden;background:#f8fafc;font-family:system-ui,sans-serif;color:#475569}*{box-sizing:border-box}.sf{background:#fff;border:1.5px solid #cbd5e1;border-radius:6px}.wf{border:1.5px dashed #94a3b8;border-radius:4px}.bar{height:5px;border-radius:3px;background:#cbd5e1;flex:none}.hd{height:9px;border-radius:3px;background:#94a3b8;flex:none}.img{background-color:#e2e8f0;background-image:linear-gradient(to top right,transparent calc(50% - .75px),#cbd5e1 calc(50% - .75px),#cbd5e1 calc(50% + .75px),transparent calc(50% + .75px)),linear-gradient(to top left,transparent calc(50% - .75px),#cbd5e1 calc(50% - .75px),#cbd5e1 calc(50% + .75px),transparent calc(50% + .75px));border-radius:4px}.btn{height:12px;width:34px;border-radius:999px;background:#64748b;flex:none}.btno{height:12px;width:34px;border-radius:999px;border:1.5px solid #64748b;flex:none}.ac{background:#6366f1}.acb{border-color:#6366f1}.row{display:flex;gap:6px;align-items:center}.col{display:flex;flex-direction:column;gap:5px}.f1{flex:1;min-width:0}.c{align-items:center;text-align:center}.lbl{font-size:9px;font-weight:600;color:#64748b;line-height:1}.tier{position:absolute;top:5px;right:5px;z-index:9;font-size:8px;font-weight:700;letter-spacing:.06em;text-transform:uppercase;color:#4f46e5;background:#eef2ff;border-radius:999px;padding:2px 6px;line-height:1}@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}}</style><span class="tier">✦ Designed</span><div class="row" style="width:100%;height:100%;gap:0;align-items:stretch"><div class="img f1" style="border-radius:4px 0 0 4px;position:relative"><div class="lbl" style="position:absolute;left:6px;bottom:6px;color:#6366f1">pinned</div></div><div class="col f1" style="padding:8px 12px;gap:10px;border:1.5px dashed #94a3b8;border-left:none"><div class="col"><div class="hd" style="width:55%"></div><div class="bar"></div><div class="bar" style="width:75%"></div></div><div class="col"><div class="hd" style="width:55%"></div><div class="bar"></div><div class="bar" style="width:75%"></div></div><div class="col"><div class="hd" style="width:55%"></div><div class="bar"></div><div class="bar" style="width:75%"></div></div><div class="lbl" style="color:#6366f1">scrolls ↓</div></div></div></div>'
+    browse:
+      size: large

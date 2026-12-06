@@ -1,0 +1,643 @@
+# Generated catalog — Inputs (Design Log #76). 29 items.
+items:
+  - id: jay-input:text-field
+    title: Labeled text field
+    category: Inputs
+    subCategory: Fields
+    pluginName: aiditor-inputs
+    packageName: "@jay-framework/aiditor-inputs"
+    interaction:
+      mode: stage-place
+      stagePromptTemplate: |
+        Add a "Labeled text field" input at this marker location, adapted to the site's design system.
+    prompt: |
+      Add a "Labeled text field" input at the marker location on the page.
+      Tier: Basic — the preview is an inspiration, not a spec.
+      What it is: A single-line text input with its label above — the standard field.
+      Structure: label above input; optional "(optional)" marker or required asterisk per the site convention.
+      Adapt to this site: the Add Menu preview is a skeleton — do not copy its grey boxes, colors, sizes or fonts. Style it with the tokens in the nearest DESIGN.md (colors, typography, spacing, rounded, animations, breakpoints) and reuse components from agent-kit/design-system-index.yaml (buttons, cards, inputs, icons) where they fit. With no DESIGN.md, match the surrounding sections of the page. Use real-sounding content that fits the page. Keep the rest of the page unchanged.
+      Read agent-kit/aiditor/skills/aiditor-inputs/guide.md for the full Inputs rules.
+    presentation:
+      type: html-fragment
+      html: '<div class="am-preview am-preview--aiditor-inputs-text-field"><style>@scope (.am-preview--aiditor-inputs-text-field){:scope{position:relative;display:flex;align-items:center;justify-content:center;width:100%;height:100%;min-height:96px;padding:10px;box-sizing:border-box;overflow:hidden;background:#f8fafc;font-family:system-ui,sans-serif;color:#475569}*{box-sizing:border-box}.sf{background:#fff;border:1.5px solid #cbd5e1;border-radius:6px}.wf{border:1.5px dashed #94a3b8;border-radius:4px}.bar{height:5px;border-radius:3px;background:#cbd5e1;flex:none}.hd{height:9px;border-radius:3px;background:#94a3b8;flex:none}.img{background-color:#e2e8f0;background-image:linear-gradient(to top right,transparent calc(50% - .75px),#cbd5e1 calc(50% - .75px),#cbd5e1 calc(50% + .75px),transparent calc(50% + .75px)),linear-gradient(to top left,transparent calc(50% - .75px),#cbd5e1 calc(50% - .75px),#cbd5e1 calc(50% + .75px),transparent calc(50% + .75px));border-radius:4px}.btn{height:12px;width:34px;border-radius:999px;background:#64748b;flex:none}.btno{height:12px;width:34px;border-radius:999px;border:1.5px solid #64748b;flex:none}.ac{background:#6366f1}.acb{border-color:#6366f1}.row{display:flex;gap:6px;align-items:center}.col{display:flex;flex-direction:column;gap:5px}.f1{flex:1;min-width:0}.c{align-items:center;text-align:center}.lbl{font-size:9px;font-weight:600;color:#64748b;line-height:1}.tier{position:absolute;top:5px;right:5px;z-index:9;font-size:8px;font-weight:700;letter-spacing:.06em;text-transform:uppercase;color:#4f46e5;background:#eef2ff;border-radius:999px;padding:2px 6px;line-height:1}@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}.fld{height:24px;border:1.5px solid #94a3b8;border-radius:6px;background:#fff;padding:0 8px;width:100%}.fld.on{border-color:#6366f1;box-shadow:0 0 0 3px rgba(99,102,241,.18)}.fld.err{border-color:#ef4444}.ico{width:9px;height:9px;border-radius:50%;border:1.5px solid #64748b;flex:none}.w{width:78%}}</style><div class="col w"><div class="bar" style="width:30%;background:#94a3b8;height:5px"></div><div class="fld row" style=""><div class="bar" style="width:55%"></div></div></div></div>'
+    browse:
+      size: small
+  - id: jay-input:help-and-error
+    title: Field with help & error
+    category: Inputs
+    subCategory: Fields
+    pluginName: aiditor-inputs
+    packageName: "@jay-framework/aiditor-inputs"
+    interaction:
+      mode: stage-place
+      stagePromptTemplate: |
+        Add a "Field with help & error" input at this marker location, adapted to the site's design system.
+    prompt: |
+      Add a "Field with help & error" input at the marker location on the page.
+      Tier: Basic — the preview is an inspiration, not a spec.
+      What it is: A field with help text below that turns into an error message (red border + icon + text) when validation fails.
+      Structure: label, input, help text (aria-describedby). Error state: aria-invalid, error color border, error text replaces or follows help text.
+      Behavior: Validate on blur and on submit, not on every keystroke; clear the error as soon as the value becomes valid.
+      Accessibility: Error text announced via role="alert" or aria-live; do not rely on color alone (icon + text).
+      Adapt to this site: the Add Menu preview is a skeleton — do not copy its grey boxes, colors, sizes or fonts. Style it with the tokens in the nearest DESIGN.md (colors, typography, spacing, rounded, animations, breakpoints) and reuse components from agent-kit/design-system-index.yaml (buttons, cards, inputs, icons) where they fit. With no DESIGN.md, match the surrounding sections of the page. Use real-sounding content that fits the page. Keep the rest of the page unchanged.
+      Read agent-kit/aiditor/skills/aiditor-inputs/guide.md for the full Inputs rules.
+    presentation:
+      type: html-fragment
+      html: '<div class="am-preview am-preview--aiditor-inputs-help-and-error"><style>@scope (.am-preview--aiditor-inputs-help-and-error){:scope{position:relative;display:flex;align-items:center;justify-content:center;width:100%;height:100%;min-height:96px;padding:10px;box-sizing:border-box;overflow:hidden;background:#f8fafc;font-family:system-ui,sans-serif;color:#475569}*{box-sizing:border-box}.sf{background:#fff;border:1.5px solid #cbd5e1;border-radius:6px}.wf{border:1.5px dashed #94a3b8;border-radius:4px}.bar{height:5px;border-radius:3px;background:#cbd5e1;flex:none}.hd{height:9px;border-radius:3px;background:#94a3b8;flex:none}.img{background-color:#e2e8f0;background-image:linear-gradient(to top right,transparent calc(50% - .75px),#cbd5e1 calc(50% - .75px),#cbd5e1 calc(50% + .75px),transparent calc(50% + .75px)),linear-gradient(to top left,transparent calc(50% - .75px),#cbd5e1 calc(50% - .75px),#cbd5e1 calc(50% + .75px),transparent calc(50% + .75px));border-radius:4px}.btn{height:12px;width:34px;border-radius:999px;background:#64748b;flex:none}.btno{height:12px;width:34px;border-radius:999px;border:1.5px solid #64748b;flex:none}.ac{background:#6366f1}.acb{border-color:#6366f1}.row{display:flex;gap:6px;align-items:center}.col{display:flex;flex-direction:column;gap:5px}.f1{flex:1;min-width:0}.c{align-items:center;text-align:center}.lbl{font-size:9px;font-weight:600;color:#64748b;line-height:1}.tier{position:absolute;top:5px;right:5px;z-index:9;font-size:8px;font-weight:700;letter-spacing:.06em;text-transform:uppercase;color:#4f46e5;background:#eef2ff;border-radius:999px;padding:2px 6px;line-height:1}@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}.fld{height:24px;border:1.5px solid #94a3b8;border-radius:6px;background:#fff;padding:0 8px;width:100%}.fld.on{border-color:#6366f1;box-shadow:0 0 0 3px rgba(99,102,241,.18)}.fld.err{border-color:#ef4444}.ico{width:9px;height:9px;border-radius:50%;border:1.5px solid #64748b;flex:none}.w{width:78%}}</style><div class="row" style="gap:10px;width:90%;align-items:flex-start"><div class="col f1"><div class="bar" style="width:30%;background:#94a3b8;height:5px"></div><div class="fld row" style=""><div class="bar" style="width:55%"></div></div><div class="bar" style="width:70%;height:4px"></div></div><div class="col f1"><div class="bar" style="width:30%;background:#94a3b8;height:5px"></div><div class="fld row" style="border-color:#ef4444"><div class="bar" style="width:40%"></div></div><div class="row" style="gap:3px"><div style="width:7px;height:7px;border-radius:50%;background:#ef4444"></div><div class="bar" style="width:70%;height:4px;background:#fca5a5"></div></div></div></div></div>'
+  - id: jay-input:prefix-suffix
+    title: Prefix / suffix field
+    category: Inputs
+    subCategory: Fields
+    pluginName: aiditor-inputs
+    packageName: "@jay-framework/aiditor-inputs"
+    interaction:
+      mode: stage-place
+      stagePromptTemplate: |
+        Add a "Prefix / suffix field" input at this marker location, adapted to the site's design system.
+    prompt: |
+      Add a "Prefix / suffix field" input at the marker location on the page.
+      Tier: Basic — the preview is an inspiration, not a spec.
+      What it is: A field with fixed text or an icon inside it — currency, unit, "https://", @handle, or a leading icon.
+      Structure: A wrapper styled as the field (focus-within ring) holding the prefix, the borderless input and the suffix.
+      Accessibility: Prefix/suffix that change meaning (units, currency) are part of the label or aria-describedby.
+      Adapt to this site: the Add Menu preview is a skeleton — do not copy its grey boxes, colors, sizes or fonts. Style it with the tokens in the nearest DESIGN.md (colors, typography, spacing, rounded, animations, breakpoints) and reuse components from agent-kit/design-system-index.yaml (buttons, cards, inputs, icons) where they fit. With no DESIGN.md, match the surrounding sections of the page. Use real-sounding content that fits the page. Keep the rest of the page unchanged.
+      Read agent-kit/aiditor/skills/aiditor-inputs/guide.md for the full Inputs rules.
+    presentation:
+      type: html-fragment
+      html: '<div class="am-preview am-preview--aiditor-inputs-prefix-suffix"><style>@scope (.am-preview--aiditor-inputs-prefix-suffix){:scope{position:relative;display:flex;align-items:center;justify-content:center;width:100%;height:100%;min-height:96px;padding:10px;box-sizing:border-box;overflow:hidden;background:#f8fafc;font-family:system-ui,sans-serif;color:#475569}*{box-sizing:border-box}.sf{background:#fff;border:1.5px solid #cbd5e1;border-radius:6px}.wf{border:1.5px dashed #94a3b8;border-radius:4px}.bar{height:5px;border-radius:3px;background:#cbd5e1;flex:none}.hd{height:9px;border-radius:3px;background:#94a3b8;flex:none}.img{background-color:#e2e8f0;background-image:linear-gradient(to top right,transparent calc(50% - .75px),#cbd5e1 calc(50% - .75px),#cbd5e1 calc(50% + .75px),transparent calc(50% + .75px)),linear-gradient(to top left,transparent calc(50% - .75px),#cbd5e1 calc(50% - .75px),#cbd5e1 calc(50% + .75px),transparent calc(50% + .75px));border-radius:4px}.btn{height:12px;width:34px;border-radius:999px;background:#64748b;flex:none}.btno{height:12px;width:34px;border-radius:999px;border:1.5px solid #64748b;flex:none}.ac{background:#6366f1}.acb{border-color:#6366f1}.row{display:flex;gap:6px;align-items:center}.col{display:flex;flex-direction:column;gap:5px}.f1{flex:1;min-width:0}.c{align-items:center;text-align:center}.lbl{font-size:9px;font-weight:600;color:#64748b;line-height:1}.tier{position:absolute;top:5px;right:5px;z-index:9;font-size:8px;font-weight:700;letter-spacing:.06em;text-transform:uppercase;color:#4f46e5;background:#eef2ff;border-radius:999px;padding:2px 6px;line-height:1}@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}.fld{height:24px;border:1.5px solid #94a3b8;border-radius:6px;background:#fff;padding:0 8px;width:100%}.fld.on{border-color:#6366f1;box-shadow:0 0 0 3px rgba(99,102,241,.18)}.fld.err{border-color:#ef4444}.ico{width:9px;height:9px;border-radius:50%;border:1.5px solid #64748b;flex:none}.w{width:78%}}</style><div class="col w" style="gap:8px"><div class="fld row" style="padding:0"><div style="padding:0 7px;height:100%;display:flex;align-items:center;background:#f1f5f9;border-right:1.5px solid #cbd5e1;font-size:9px;color:#64748b">https://</div><div class="bar" style="width:45%"></div></div><div class="fld row"><div class="bar f1" style="flex:1;max-width:40%"></div><div style="margin-left:auto;font-size:9px;color:#64748b">kg</div></div></div></div>'
+  - id: jay-input:search-field
+    title: Search field
+    category: Inputs
+    subCategory: Fields
+    pluginName: aiditor-inputs
+    packageName: "@jay-framework/aiditor-inputs"
+    interaction:
+      mode: stage-place
+      stagePromptTemplate: |
+        Add a "Search field" input at this marker location, adapted to the site's design system.
+    prompt: |
+      Add a "Search field" input at the marker location on the page.
+      Tier: Basic — the preview is an inspiration, not a spec.
+      What it is: A search input with a magnifier icon and a clear (×) button once text is entered.
+      Structure: input type="search" inside a role="search" form; leading icon; clear button shown when value is not empty.
+      Accessibility: Clear button has aria-label="Clear search"; Enter submits; Esc clears.
+      Adapt to this site: the Add Menu preview is a skeleton — do not copy its grey boxes, colors, sizes or fonts. Style it with the tokens in the nearest DESIGN.md (colors, typography, spacing, rounded, animations, breakpoints) and reuse components from agent-kit/design-system-index.yaml (buttons, cards, inputs, icons) where they fit. With no DESIGN.md, match the surrounding sections of the page. Use real-sounding content that fits the page. Keep the rest of the page unchanged.
+      Read agent-kit/aiditor/skills/aiditor-inputs/guide.md for the full Inputs rules.
+    presentation:
+      type: html-fragment
+      html: '<div class="am-preview am-preview--aiditor-inputs-search-field"><style>@scope (.am-preview--aiditor-inputs-search-field){:scope{position:relative;display:flex;align-items:center;justify-content:center;width:100%;height:100%;min-height:96px;padding:10px;box-sizing:border-box;overflow:hidden;background:#f8fafc;font-family:system-ui,sans-serif;color:#475569}*{box-sizing:border-box}.sf{background:#fff;border:1.5px solid #cbd5e1;border-radius:6px}.wf{border:1.5px dashed #94a3b8;border-radius:4px}.bar{height:5px;border-radius:3px;background:#cbd5e1;flex:none}.hd{height:9px;border-radius:3px;background:#94a3b8;flex:none}.img{background-color:#e2e8f0;background-image:linear-gradient(to top right,transparent calc(50% - .75px),#cbd5e1 calc(50% - .75px),#cbd5e1 calc(50% + .75px),transparent calc(50% + .75px)),linear-gradient(to top left,transparent calc(50% - .75px),#cbd5e1 calc(50% - .75px),#cbd5e1 calc(50% + .75px),transparent calc(50% + .75px));border-radius:4px}.btn{height:12px;width:34px;border-radius:999px;background:#64748b;flex:none}.btno{height:12px;width:34px;border-radius:999px;border:1.5px solid #64748b;flex:none}.ac{background:#6366f1}.acb{border-color:#6366f1}.row{display:flex;gap:6px;align-items:center}.col{display:flex;flex-direction:column;gap:5px}.f1{flex:1;min-width:0}.c{align-items:center;text-align:center}.lbl{font-size:9px;font-weight:600;color:#64748b;line-height:1}.tier{position:absolute;top:5px;right:5px;z-index:9;font-size:8px;font-weight:700;letter-spacing:.06em;text-transform:uppercase;color:#4f46e5;background:#eef2ff;border-radius:999px;padding:2px 6px;line-height:1}@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}.fld{height:24px;border:1.5px solid #94a3b8;border-radius:6px;background:#fff;padding:0 8px;width:100%}.fld.on{border-color:#6366f1;box-shadow:0 0 0 3px rgba(99,102,241,.18)}.fld.err{border-color:#ef4444}.ico{width:9px;height:9px;border-radius:50%;border:1.5px solid #64748b;flex:none}.w{width:78%}.fld{border-radius:999px}}</style><div class="fld row w" style="gap:5px"><div class="ico"></div><div class="bar" style="width:45%"></div><div style="margin-left:auto;font-size:10px;color:#64748b;line-height:1">×</div></div></div>'
+    browse:
+      size: small
+  - id: jay-input:number-stepper
+    title: Number stepper
+    category: Inputs
+    subCategory: Fields
+    pluginName: aiditor-inputs
+    packageName: "@jay-framework/aiditor-inputs"
+    interaction:
+      mode: stage-place
+      stagePromptTemplate: |
+        Add a "Number stepper" input at this marker location, adapted to the site's design system.
+    prompt: |
+      Add a "Number stepper" input at the marker location on the page.
+      Tier: Basic — the preview is an inspiration, not a spec.
+      What it is: A quantity control: − value + — for carts, guests, counts.
+      Structure: Decrement button, input type="number" (inputmode="numeric", min/max/step), increment button, grouped.
+      Behavior: Buttons disable at min/max; typing a value clamps on blur.
+      Accessibility: Buttons have aria-labels ("Decrease quantity"); input has a label (visually hidden if needed).
+      Adapt to this site: the Add Menu preview is a skeleton — do not copy its grey boxes, colors, sizes or fonts. Style it with the tokens in the nearest DESIGN.md (colors, typography, spacing, rounded, animations, breakpoints) and reuse components from agent-kit/design-system-index.yaml (buttons, cards, inputs, icons) where they fit. With no DESIGN.md, match the surrounding sections of the page. Use real-sounding content that fits the page. Keep the rest of the page unchanged.
+      Read agent-kit/aiditor/skills/aiditor-inputs/guide.md for the full Inputs rules.
+    presentation:
+      type: html-fragment
+      html: '<div class="am-preview am-preview--aiditor-inputs-number-stepper"><style>@scope (.am-preview--aiditor-inputs-number-stepper){:scope{position:relative;display:flex;align-items:center;justify-content:center;width:100%;height:100%;min-height:96px;padding:10px;box-sizing:border-box;overflow:hidden;background:#f8fafc;font-family:system-ui,sans-serif;color:#475569}*{box-sizing:border-box}.sf{background:#fff;border:1.5px solid #cbd5e1;border-radius:6px}.wf{border:1.5px dashed #94a3b8;border-radius:4px}.bar{height:5px;border-radius:3px;background:#cbd5e1;flex:none}.hd{height:9px;border-radius:3px;background:#94a3b8;flex:none}.img{background-color:#e2e8f0;background-image:linear-gradient(to top right,transparent calc(50% - .75px),#cbd5e1 calc(50% - .75px),#cbd5e1 calc(50% + .75px),transparent calc(50% + .75px)),linear-gradient(to top left,transparent calc(50% - .75px),#cbd5e1 calc(50% - .75px),#cbd5e1 calc(50% + .75px),transparent calc(50% + .75px));border-radius:4px}.btn{height:12px;width:34px;border-radius:999px;background:#64748b;flex:none}.btno{height:12px;width:34px;border-radius:999px;border:1.5px solid #64748b;flex:none}.ac{background:#6366f1}.acb{border-color:#6366f1}.row{display:flex;gap:6px;align-items:center}.col{display:flex;flex-direction:column;gap:5px}.f1{flex:1;min-width:0}.c{align-items:center;text-align:center}.lbl{font-size:9px;font-weight:600;color:#64748b;line-height:1}.tier{position:absolute;top:5px;right:5px;z-index:9;font-size:8px;font-weight:700;letter-spacing:.06em;text-transform:uppercase;color:#4f46e5;background:#eef2ff;border-radius:999px;padding:2px 6px;line-height:1}@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}.fld{height:24px;border:1.5px solid #94a3b8;border-radius:6px;background:#fff;padding:0 8px;width:100%}.fld.on{border-color:#6366f1;box-shadow:0 0 0 3px rgba(99,102,241,.18)}.fld.err{border-color:#ef4444}.ico{width:9px;height:9px;border-radius:50%;border:1.5px solid #64748b;flex:none}.w{width:78%}}</style><div class="row" style="gap:0;border:1.5px solid #94a3b8;border-radius:6px;background:#fff;height:26px"><div style="width:22px;text-align:center;font-size:12px;color:#64748b">−</div><div style="width:26px;height:100%;border-left:1.5px solid #cbd5e1;border-right:1.5px solid #cbd5e1;display:flex;align-items:center;justify-content:center"><div class="hd" style="width:8px"></div></div><div style="width:22px;text-align:center;font-size:12px;color:#64748b">+</div></div></div>'
+    browse:
+      size: small
+  - id: jay-input:floating-label
+    title: Floating label
+    category: Inputs
+    subCategory: Fields
+    pluginName: aiditor-inputs
+    packageName: "@jay-framework/aiditor-inputs"
+    interaction:
+      mode: stage-place
+      stagePromptTemplate: |
+        Add a "Floating label" input at this marker location, adapted to the site's design system.
+    prompt: |
+      Add a "Floating label" input at the marker location on the page.
+      Tier: Advanced — the preview is an inspiration, not a spec.
+      What it is: The label sits inside the empty field like a placeholder and floats up to the border when the field is focused or filled.
+      Structure: Wrapper with input (placeholder=" ") and label positioned over it; CSS :focus and :not(:placeholder-shown) move and shrink the label.
+      Accessibility: The label is a real <label for>; keep it readable at the small size (contrast).
+      Reference sketch (structure and the key technique only — style it with the site's tokens):
+      ```html
+      <div class="float"><input id="email" placeholder=" "><label for="email">Email</label></div>
+      <style>.float{position:relative}.float label{position:absolute;left:…;top:50%;translate:0 -50%;transition:…}
+      .float input:focus+label,.float input:not(:placeholder-shown)+label{top:0;scale:.8;background:var(--surface)}</style>
+      ```
+      Adapt to this site: the Add Menu preview is a skeleton — do not copy its grey boxes, colors, sizes or fonts. Style it with the tokens in the nearest DESIGN.md (colors, typography, spacing, rounded, animations, breakpoints) and reuse components from agent-kit/design-system-index.yaml (buttons, cards, inputs, icons) where they fit. With no DESIGN.md, match the surrounding sections of the page. Use real-sounding content that fits the page. Keep the rest of the page unchanged.
+      Read agent-kit/aiditor/skills/aiditor-inputs/guide.md for the full Inputs rules.
+    presentation:
+      type: html-fragment
+      html: '<div class="am-preview am-preview--aiditor-inputs-floating-label"><style>@scope (.am-preview--aiditor-inputs-floating-label){:scope{position:relative;display:flex;align-items:center;justify-content:center;width:100%;height:100%;min-height:96px;padding:10px;box-sizing:border-box;overflow:hidden;background:#f8fafc;font-family:system-ui,sans-serif;color:#475569}*{box-sizing:border-box}.sf{background:#fff;border:1.5px solid #cbd5e1;border-radius:6px}.wf{border:1.5px dashed #94a3b8;border-radius:4px}.bar{height:5px;border-radius:3px;background:#cbd5e1;flex:none}.hd{height:9px;border-radius:3px;background:#94a3b8;flex:none}.img{background-color:#e2e8f0;background-image:linear-gradient(to top right,transparent calc(50% - .75px),#cbd5e1 calc(50% - .75px),#cbd5e1 calc(50% + .75px),transparent calc(50% + .75px)),linear-gradient(to top left,transparent calc(50% - .75px),#cbd5e1 calc(50% - .75px),#cbd5e1 calc(50% + .75px),transparent calc(50% + .75px));border-radius:4px}.btn{height:12px;width:34px;border-radius:999px;background:#64748b;flex:none}.btno{height:12px;width:34px;border-radius:999px;border:1.5px solid #64748b;flex:none}.ac{background:#6366f1}.acb{border-color:#6366f1}.row{display:flex;gap:6px;align-items:center}.col{display:flex;flex-direction:column;gap:5px}.f1{flex:1;min-width:0}.c{align-items:center;text-align:center}.lbl{font-size:9px;font-weight:600;color:#64748b;line-height:1}.tier{position:absolute;top:5px;right:5px;z-index:9;font-size:8px;font-weight:700;letter-spacing:.06em;text-transform:uppercase;color:#4f46e5;background:#eef2ff;border-radius:999px;padding:2px 6px;line-height:1}@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}.fld{height:24px;border:1.5px solid #94a3b8;border-radius:6px;background:#fff;padding:0 8px;width:100%}.fld.on{border-color:#6366f1;box-shadow:0 0 0 3px rgba(99,102,241,.18)}.fld.err{border-color:#ef4444}.ico{width:9px;height:9px;border-radius:50%;border:1.5px solid #64748b;flex:none}.w{width:78%}}</style><span class="tier">Adv</span><div class="col w" style="gap:12px"><div style="position:relative"><div class="fld row" style="border-color:#6366f1;box-shadow:0 0 0 3px rgba(99,102,241,.18)"><div class="bar" style="width:50%"></div></div><div style="position:absolute;left:7px;top:-4px;padding:0 3px;background:#f8fafc"><div class="bar" style="width:24px;height:4px;background:#6366f1"></div></div></div><div class="fld row"><div class="bar" style="width:30%;background:#94a3b8"></div></div></div></div>'
+  - id: jay-input:password-toggle
+    title: Password show/hide
+    category: Inputs
+    subCategory: Fields
+    pluginName: aiditor-inputs
+    packageName: "@jay-framework/aiditor-inputs"
+    interaction:
+      mode: stage-place
+      stagePromptTemplate: |
+        Add a "Password show/hide" input at this marker location, adapted to the site's design system.
+    prompt: |
+      Add a "Password show/hide" input at the marker location on the page.
+      Tier: Advanced — the preview is an inspiration, not a spec.
+      What it is: A password field with an eye button that reveals or hides the text.
+      Structure: input type="password" with autocomplete="current-password" or "new-password"; trailing toggle button switching type between password and text. For new passwords, optional strength meter below.
+      Accessibility: Toggle is a <button type="button"> with aria-pressed and a label ("Show password").
+      Adapt to this site: the Add Menu preview is a skeleton — do not copy its grey boxes, colors, sizes or fonts. Style it with the tokens in the nearest DESIGN.md (colors, typography, spacing, rounded, animations, breakpoints) and reuse components from agent-kit/design-system-index.yaml (buttons, cards, inputs, icons) where they fit. With no DESIGN.md, match the surrounding sections of the page. Use real-sounding content that fits the page. Keep the rest of the page unchanged.
+      Read agent-kit/aiditor/skills/aiditor-inputs/guide.md for the full Inputs rules.
+    presentation:
+      type: html-fragment
+      html: '<div class="am-preview am-preview--aiditor-inputs-password-toggle"><style>@scope (.am-preview--aiditor-inputs-password-toggle){:scope{position:relative;display:flex;align-items:center;justify-content:center;width:100%;height:100%;min-height:96px;padding:10px;box-sizing:border-box;overflow:hidden;background:#f8fafc;font-family:system-ui,sans-serif;color:#475569}*{box-sizing:border-box}.sf{background:#fff;border:1.5px solid #cbd5e1;border-radius:6px}.wf{border:1.5px dashed #94a3b8;border-radius:4px}.bar{height:5px;border-radius:3px;background:#cbd5e1;flex:none}.hd{height:9px;border-radius:3px;background:#94a3b8;flex:none}.img{background-color:#e2e8f0;background-image:linear-gradient(to top right,transparent calc(50% - .75px),#cbd5e1 calc(50% - .75px),#cbd5e1 calc(50% + .75px),transparent calc(50% + .75px)),linear-gradient(to top left,transparent calc(50% - .75px),#cbd5e1 calc(50% - .75px),#cbd5e1 calc(50% + .75px),transparent calc(50% + .75px));border-radius:4px}.btn{height:12px;width:34px;border-radius:999px;background:#64748b;flex:none}.btno{height:12px;width:34px;border-radius:999px;border:1.5px solid #64748b;flex:none}.ac{background:#6366f1}.acb{border-color:#6366f1}.row{display:flex;gap:6px;align-items:center}.col{display:flex;flex-direction:column;gap:5px}.f1{flex:1;min-width:0}.c{align-items:center;text-align:center}.lbl{font-size:9px;font-weight:600;color:#64748b;line-height:1}.tier{position:absolute;top:5px;right:5px;z-index:9;font-size:8px;font-weight:700;letter-spacing:.06em;text-transform:uppercase;color:#4f46e5;background:#eef2ff;border-radius:999px;padding:2px 6px;line-height:1}@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}.fld{height:24px;border:1.5px solid #94a3b8;border-radius:6px;background:#fff;padding:0 8px;width:100%}.fld.on{border-color:#6366f1;box-shadow:0 0 0 3px rgba(99,102,241,.18)}.fld.err{border-color:#ef4444}.ico{width:9px;height:9px;border-radius:50%;border:1.5px solid #64748b;flex:none}.w{width:78%}}</style><span class="tier">Adv</span><div class="fld row w"><div class="row" style="gap:3px"><div style="width:5px;height:5px;border-radius:50%;background:#64748b"></div><div style="width:5px;height:5px;border-radius:50%;background:#64748b"></div><div style="width:5px;height:5px;border-radius:50%;background:#64748b"></div><div style="width:5px;height:5px;border-radius:50%;background:#64748b"></div><div style="width:5px;height:5px;border-radius:50%;background:#64748b"></div></div><div style="margin-left:auto;width:12px;height:7px;border:1.5px solid #64748b;border-radius:50%;position:relative"><div style="position:absolute;inset:1px 3px;border-radius:50%;background:#64748b"></div></div></div></div>'
+    browse:
+      size: small
+  - id: jay-input:textarea-counter
+    title: Textarea with counter
+    category: Inputs
+    subCategory: Fields
+    pluginName: aiditor-inputs
+    packageName: "@jay-framework/aiditor-inputs"
+    interaction:
+      mode: stage-place
+      stagePromptTemplate: |
+        Add a "Textarea with counter" input at this marker location, adapted to the site's design system.
+    prompt: |
+      Add a "Textarea with counter" input at the marker location on the page.
+      Tier: Advanced — the preview is an inspiration, not a spec.
+      What it is: A multi-line field with a live character count and limit (e.g. 42 / 280) that warns near the limit.
+      Structure: label, textarea (maxlength), counter text aligned right below. Counter turns warning color at ~90%.
+      Behavior: Needs a small component (or page component ref) to update the count on input. Optional auto-grow height (field-sizing: content where supported).
+      Accessibility: Counter linked with aria-describedby; announce only when near the limit (aria-live="polite").
+      Adapt to this site: the Add Menu preview is a skeleton — do not copy its grey boxes, colors, sizes or fonts. Style it with the tokens in the nearest DESIGN.md (colors, typography, spacing, rounded, animations, breakpoints) and reuse components from agent-kit/design-system-index.yaml (buttons, cards, inputs, icons) where they fit. With no DESIGN.md, match the surrounding sections of the page. Use real-sounding content that fits the page. Keep the rest of the page unchanged.
+      Read agent-kit/aiditor/skills/aiditor-inputs/guide.md for the full Inputs rules.
+    presentation:
+      type: html-fragment
+      html: '<div class="am-preview am-preview--aiditor-inputs-textarea-counter"><style>@scope (.am-preview--aiditor-inputs-textarea-counter){:scope{position:relative;display:flex;align-items:center;justify-content:center;width:100%;height:100%;min-height:96px;padding:10px;box-sizing:border-box;overflow:hidden;background:#f8fafc;font-family:system-ui,sans-serif;color:#475569}*{box-sizing:border-box}.sf{background:#fff;border:1.5px solid #cbd5e1;border-radius:6px}.wf{border:1.5px dashed #94a3b8;border-radius:4px}.bar{height:5px;border-radius:3px;background:#cbd5e1;flex:none}.hd{height:9px;border-radius:3px;background:#94a3b8;flex:none}.img{background-color:#e2e8f0;background-image:linear-gradient(to top right,transparent calc(50% - .75px),#cbd5e1 calc(50% - .75px),#cbd5e1 calc(50% + .75px),transparent calc(50% + .75px)),linear-gradient(to top left,transparent calc(50% - .75px),#cbd5e1 calc(50% - .75px),#cbd5e1 calc(50% + .75px),transparent calc(50% + .75px));border-radius:4px}.btn{height:12px;width:34px;border-radius:999px;background:#64748b;flex:none}.btno{height:12px;width:34px;border-radius:999px;border:1.5px solid #64748b;flex:none}.ac{background:#6366f1}.acb{border-color:#6366f1}.row{display:flex;gap:6px;align-items:center}.col{display:flex;flex-direction:column;gap:5px}.f1{flex:1;min-width:0}.c{align-items:center;text-align:center}.lbl{font-size:9px;font-weight:600;color:#64748b;line-height:1}.tier{position:absolute;top:5px;right:5px;z-index:9;font-size:8px;font-weight:700;letter-spacing:.06em;text-transform:uppercase;color:#4f46e5;background:#eef2ff;border-radius:999px;padding:2px 6px;line-height:1}@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}.fld{height:24px;border:1.5px solid #94a3b8;border-radius:6px;background:#fff;padding:0 8px;width:100%}.fld.on{border-color:#6366f1;box-shadow:0 0 0 3px rgba(99,102,241,.18)}.fld.err{border-color:#ef4444}.ico{width:9px;height:9px;border-radius:50%;border:1.5px solid #64748b;flex:none}.w{width:78%}}</style><span class="tier">Adv</span><div class="col w"><div class="bar" style="width:30%;background:#94a3b8;height:5px"></div><div class="col" style="height:52px;border:1.5px solid #94a3b8;border-radius:6px;background:#fff;padding:6px 8px"><div class="bar"></div><div class="bar" style="width:80%"></div><div class="bar" style="width:40%"></div></div><div style="align-self:flex-end;font-size:9px;color:#64748b">42 / 280</div></div></div>'
+  - id: jay-input:checkbox-list
+    title: Checkbox list
+    category: Inputs
+    subCategory: Choices
+    pluginName: aiditor-inputs
+    packageName: "@jay-framework/aiditor-inputs"
+    interaction:
+      mode: stage-place
+      stagePromptTemplate: |
+        Add a "Checkbox list" input at this marker location, adapted to the site's design system.
+    prompt: |
+      Add a "Checkbox list" input at the marker location on the page.
+      Tier: Basic — the preview is an inspiration, not a spec.
+      What it is: A group of checkboxes for picking any number of options.
+      Structure: fieldset with legend, each option a label wrapping (or for=) a checkbox.
+      Adapt to this site: the Add Menu preview is a skeleton — do not copy its grey boxes, colors, sizes or fonts. Style it with the tokens in the nearest DESIGN.md (colors, typography, spacing, rounded, animations, breakpoints) and reuse components from agent-kit/design-system-index.yaml (buttons, cards, inputs, icons) where they fit. With no DESIGN.md, match the surrounding sections of the page. Use real-sounding content that fits the page. Keep the rest of the page unchanged.
+      Read agent-kit/aiditor/skills/aiditor-inputs/guide.md for the full Inputs rules.
+    presentation:
+      type: html-fragment
+      html: '<div class="am-preview am-preview--aiditor-inputs-checkbox-list"><style>@scope (.am-preview--aiditor-inputs-checkbox-list){:scope{position:relative;display:flex;align-items:center;justify-content:center;width:100%;height:100%;min-height:96px;padding:10px;box-sizing:border-box;overflow:hidden;background:#f8fafc;font-family:system-ui,sans-serif;color:#475569}*{box-sizing:border-box}.sf{background:#fff;border:1.5px solid #cbd5e1;border-radius:6px}.wf{border:1.5px dashed #94a3b8;border-radius:4px}.bar{height:5px;border-radius:3px;background:#cbd5e1;flex:none}.hd{height:9px;border-radius:3px;background:#94a3b8;flex:none}.img{background-color:#e2e8f0;background-image:linear-gradient(to top right,transparent calc(50% - .75px),#cbd5e1 calc(50% - .75px),#cbd5e1 calc(50% + .75px),transparent calc(50% + .75px)),linear-gradient(to top left,transparent calc(50% - .75px),#cbd5e1 calc(50% - .75px),#cbd5e1 calc(50% + .75px),transparent calc(50% + .75px));border-radius:4px}.btn{height:12px;width:34px;border-radius:999px;background:#64748b;flex:none}.btno{height:12px;width:34px;border-radius:999px;border:1.5px solid #64748b;flex:none}.ac{background:#6366f1}.acb{border-color:#6366f1}.row{display:flex;gap:6px;align-items:center}.col{display:flex;flex-direction:column;gap:5px}.f1{flex:1;min-width:0}.c{align-items:center;text-align:center}.lbl{font-size:9px;font-weight:600;color:#64748b;line-height:1}.tier{position:absolute;top:5px;right:5px;z-index:9;font-size:8px;font-weight:700;letter-spacing:.06em;text-transform:uppercase;color:#4f46e5;background:#eef2ff;border-radius:999px;padding:2px 6px;line-height:1}@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}.fld{height:24px;border:1.5px solid #94a3b8;border-radius:6px;background:#fff;padding:0 8px;width:100%}.fld.on{border-color:#6366f1;box-shadow:0 0 0 3px rgba(99,102,241,.18)}.fld.err{border-color:#ef4444}.ico{width:9px;height:9px;border-radius:50%;border:1.5px solid #64748b;flex:none}.w{width:78%}}</style><div class="col" style="gap:7px;width:70%"><div class="row"><div style="width:11px;height:11px;border-radius:3px;flex:none;background:#6366f1"></div><div class="bar" style="width:60%"></div></div><div class="row"><div style="width:11px;height:11px;border-radius:3px;flex:none;border:1.5px solid #94a3b8;background:#fff"></div><div class="bar" style="width:45%"></div></div><div class="row"><div style="width:11px;height:11px;border-radius:3px;flex:none;background:#6366f1"></div><div class="bar" style="width:70%"></div></div></div></div>'
+    browse:
+      size: small
+  - id: jay-input:radio-group
+    title: Radio group
+    category: Inputs
+    subCategory: Choices
+    pluginName: aiditor-inputs
+    packageName: "@jay-framework/aiditor-inputs"
+    interaction:
+      mode: stage-place
+      stagePromptTemplate: |
+        Add a "Radio group" input at this marker location, adapted to the site's design system.
+    prompt: |
+      Add a "Radio group" input at the marker location on the page.
+      Tier: Basic — the preview is an inspiration, not a spec.
+      What it is: A group of radio buttons for picking exactly one option.
+      Structure: fieldset + legend, radios sharing a name; one preselected when there is a sensible default.
+      Accessibility: Arrow keys move between options (native behavior).
+      Adapt to this site: the Add Menu preview is a skeleton — do not copy its grey boxes, colors, sizes or fonts. Style it with the tokens in the nearest DESIGN.md (colors, typography, spacing, rounded, animations, breakpoints) and reuse components from agent-kit/design-system-index.yaml (buttons, cards, inputs, icons) where they fit. With no DESIGN.md, match the surrounding sections of the page. Use real-sounding content that fits the page. Keep the rest of the page unchanged.
+      Read agent-kit/aiditor/skills/aiditor-inputs/guide.md for the full Inputs rules.
+    presentation:
+      type: html-fragment
+      html: '<div class="am-preview am-preview--aiditor-inputs-radio-group"><style>@scope (.am-preview--aiditor-inputs-radio-group){:scope{position:relative;display:flex;align-items:center;justify-content:center;width:100%;height:100%;min-height:96px;padding:10px;box-sizing:border-box;overflow:hidden;background:#f8fafc;font-family:system-ui,sans-serif;color:#475569}*{box-sizing:border-box}.sf{background:#fff;border:1.5px solid #cbd5e1;border-radius:6px}.wf{border:1.5px dashed #94a3b8;border-radius:4px}.bar{height:5px;border-radius:3px;background:#cbd5e1;flex:none}.hd{height:9px;border-radius:3px;background:#94a3b8;flex:none}.img{background-color:#e2e8f0;background-image:linear-gradient(to top right,transparent calc(50% - .75px),#cbd5e1 calc(50% - .75px),#cbd5e1 calc(50% + .75px),transparent calc(50% + .75px)),linear-gradient(to top left,transparent calc(50% - .75px),#cbd5e1 calc(50% - .75px),#cbd5e1 calc(50% + .75px),transparent calc(50% + .75px));border-radius:4px}.btn{height:12px;width:34px;border-radius:999px;background:#64748b;flex:none}.btno{height:12px;width:34px;border-radius:999px;border:1.5px solid #64748b;flex:none}.ac{background:#6366f1}.acb{border-color:#6366f1}.row{display:flex;gap:6px;align-items:center}.col{display:flex;flex-direction:column;gap:5px}.f1{flex:1;min-width:0}.c{align-items:center;text-align:center}.lbl{font-size:9px;font-weight:600;color:#64748b;line-height:1}.tier{position:absolute;top:5px;right:5px;z-index:9;font-size:8px;font-weight:700;letter-spacing:.06em;text-transform:uppercase;color:#4f46e5;background:#eef2ff;border-radius:999px;padding:2px 6px;line-height:1}@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}.fld{height:24px;border:1.5px solid #94a3b8;border-radius:6px;background:#fff;padding:0 8px;width:100%}.fld.on{border-color:#6366f1;box-shadow:0 0 0 3px rgba(99,102,241,.18)}.fld.err{border-color:#ef4444}.ico{width:9px;height:9px;border-radius:50%;border:1.5px solid #64748b;flex:none}.w{width:78%}}</style><div class="col" style="gap:7px;width:70%"><div class="row"><div style="width:11px;height:11px;border-radius:50%;flex:none;background:#fff;border:1.5px solid #94a3b8"></div><div class="bar" style="width:55%"></div></div><div class="row"><div style="width:11px;height:11px;border-radius:50%;flex:none;background:#fff;border:3.5px solid #6366f1"></div><div class="bar" style="width:70%"></div></div><div class="row"><div style="width:11px;height:11px;border-radius:50%;flex:none;background:#fff;border:1.5px solid #94a3b8"></div><div class="bar" style="width:45%"></div></div></div></div>'
+    browse:
+      size: small
+  - id: jay-input:select
+    title: Select dropdown
+    category: Inputs
+    subCategory: Choices
+    pluginName: aiditor-inputs
+    packageName: "@jay-framework/aiditor-inputs"
+    interaction:
+      mode: stage-place
+      stagePromptTemplate: |
+        Add a "Select dropdown" input at this marker location, adapted to the site's design system.
+    prompt: |
+      Add a "Select dropdown" input at the marker location on the page.
+      Tier: Basic — the preview is an inspiration, not a spec.
+      What it is: A native dropdown for choosing one option from a list.
+      Structure: label + <select>; custom chevron via appearance: none and a background icon; keep native popup.
+      Adapt to this site: the Add Menu preview is a skeleton — do not copy its grey boxes, colors, sizes or fonts. Style it with the tokens in the nearest DESIGN.md (colors, typography, spacing, rounded, animations, breakpoints) and reuse components from agent-kit/design-system-index.yaml (buttons, cards, inputs, icons) where they fit. With no DESIGN.md, match the surrounding sections of the page. Use real-sounding content that fits the page. Keep the rest of the page unchanged.
+      Read agent-kit/aiditor/skills/aiditor-inputs/guide.md for the full Inputs rules.
+    presentation:
+      type: html-fragment
+      html: '<div class="am-preview am-preview--aiditor-inputs-select"><style>@scope (.am-preview--aiditor-inputs-select){:scope{position:relative;display:flex;align-items:center;justify-content:center;width:100%;height:100%;min-height:96px;padding:10px;box-sizing:border-box;overflow:hidden;background:#f8fafc;font-family:system-ui,sans-serif;color:#475569}*{box-sizing:border-box}.sf{background:#fff;border:1.5px solid #cbd5e1;border-radius:6px}.wf{border:1.5px dashed #94a3b8;border-radius:4px}.bar{height:5px;border-radius:3px;background:#cbd5e1;flex:none}.hd{height:9px;border-radius:3px;background:#94a3b8;flex:none}.img{background-color:#e2e8f0;background-image:linear-gradient(to top right,transparent calc(50% - .75px),#cbd5e1 calc(50% - .75px),#cbd5e1 calc(50% + .75px),transparent calc(50% + .75px)),linear-gradient(to top left,transparent calc(50% - .75px),#cbd5e1 calc(50% - .75px),#cbd5e1 calc(50% + .75px),transparent calc(50% + .75px));border-radius:4px}.btn{height:12px;width:34px;border-radius:999px;background:#64748b;flex:none}.btno{height:12px;width:34px;border-radius:999px;border:1.5px solid #64748b;flex:none}.ac{background:#6366f1}.acb{border-color:#6366f1}.row{display:flex;gap:6px;align-items:center}.col{display:flex;flex-direction:column;gap:5px}.f1{flex:1;min-width:0}.c{align-items:center;text-align:center}.lbl{font-size:9px;font-weight:600;color:#64748b;line-height:1}.tier{position:absolute;top:5px;right:5px;z-index:9;font-size:8px;font-weight:700;letter-spacing:.06em;text-transform:uppercase;color:#4f46e5;background:#eef2ff;border-radius:999px;padding:2px 6px;line-height:1}@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}.fld{height:24px;border:1.5px solid #94a3b8;border-radius:6px;background:#fff;padding:0 8px;width:100%}.fld.on{border-color:#6366f1;box-shadow:0 0 0 3px rgba(99,102,241,.18)}.fld.err{border-color:#ef4444}.ico{width:9px;height:9px;border-radius:50%;border:1.5px solid #64748b;flex:none}.w{width:78%}}</style><div class="col w"><div class="bar" style="width:30%;background:#94a3b8;height:5px"></div><div class="fld row"><div class="bar" style="width:50%"></div><div style="margin-left:auto;width:6px;height:6px;border-right:1.5px solid #64748b;border-bottom:1.5px solid #64748b;transform:rotate(45deg) translateY(-2px)"></div></div></div></div>'
+    browse:
+      size: small
+  - id: jay-input:range-slider
+    title: Range slider
+    category: Inputs
+    subCategory: Choices
+    pluginName: aiditor-inputs
+    packageName: "@jay-framework/aiditor-inputs"
+    interaction:
+      mode: stage-place
+      stagePromptTemplate: |
+        Add a "Range slider" input at this marker location, adapted to the site's design system.
+    prompt: |
+      Add a "Range slider" input at the marker location on the page.
+      Tier: Basic — the preview is an inspiration, not a spec.
+      What it is: A slider for picking a value in a range (volume, budget, size) with the current value shown.
+      Structure: label + input type="range" (min/max/step) + output showing the value; style track and thumb with accent-color or ::-webkit-slider-* / ::-moz-range-*.
+      Adapt to this site: the Add Menu preview is a skeleton — do not copy its grey boxes, colors, sizes or fonts. Style it with the tokens in the nearest DESIGN.md (colors, typography, spacing, rounded, animations, breakpoints) and reuse components from agent-kit/design-system-index.yaml (buttons, cards, inputs, icons) where they fit. With no DESIGN.md, match the surrounding sections of the page. Use real-sounding content that fits the page. Keep the rest of the page unchanged.
+      Read agent-kit/aiditor/skills/aiditor-inputs/guide.md for the full Inputs rules.
+    presentation:
+      type: html-fragment
+      html: '<div class="am-preview am-preview--aiditor-inputs-range-slider"><style>@scope (.am-preview--aiditor-inputs-range-slider){:scope{position:relative;display:flex;align-items:center;justify-content:center;width:100%;height:100%;min-height:96px;padding:10px;box-sizing:border-box;overflow:hidden;background:#f8fafc;font-family:system-ui,sans-serif;color:#475569}*{box-sizing:border-box}.sf{background:#fff;border:1.5px solid #cbd5e1;border-radius:6px}.wf{border:1.5px dashed #94a3b8;border-radius:4px}.bar{height:5px;border-radius:3px;background:#cbd5e1;flex:none}.hd{height:9px;border-radius:3px;background:#94a3b8;flex:none}.img{background-color:#e2e8f0;background-image:linear-gradient(to top right,transparent calc(50% - .75px),#cbd5e1 calc(50% - .75px),#cbd5e1 calc(50% + .75px),transparent calc(50% + .75px)),linear-gradient(to top left,transparent calc(50% - .75px),#cbd5e1 calc(50% - .75px),#cbd5e1 calc(50% + .75px),transparent calc(50% + .75px));border-radius:4px}.btn{height:12px;width:34px;border-radius:999px;background:#64748b;flex:none}.btno{height:12px;width:34px;border-radius:999px;border:1.5px solid #64748b;flex:none}.ac{background:#6366f1}.acb{border-color:#6366f1}.row{display:flex;gap:6px;align-items:center}.col{display:flex;flex-direction:column;gap:5px}.f1{flex:1;min-width:0}.c{align-items:center;text-align:center}.lbl{font-size:9px;font-weight:600;color:#64748b;line-height:1}.tier{position:absolute;top:5px;right:5px;z-index:9;font-size:8px;font-weight:700;letter-spacing:.06em;text-transform:uppercase;color:#4f46e5;background:#eef2ff;border-radius:999px;padding:2px 6px;line-height:1}@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}.fld{height:24px;border:1.5px solid #94a3b8;border-radius:6px;background:#fff;padding:0 8px;width:100%}.fld.on{border-color:#6366f1;box-shadow:0 0 0 3px rgba(99,102,241,.18)}.fld.err{border-color:#ef4444}.ico{width:9px;height:9px;border-radius:50%;border:1.5px solid #64748b;flex:none}.w{width:78%}}</style><div class="col w" style="gap:8px"><div class="row"><div class="bar" style="width:35%;background:#94a3b8;height:5px"></div><div style="margin-left:auto;font-size:9px;font-weight:600;color:#6366f1">60</div></div><div style="position:relative;height:4px;border-radius:2px;background:#cbd5e1"><div style="position:absolute;left:0;top:0;bottom:0;width:60%;border-radius:2px;background:#6366f1"></div><div style="position:absolute;left:60%;top:50%;width:12px;height:12px;border-radius:50%;background:#fff;border:2px solid #6366f1;transform:translate(-50%,-50%)"></div></div></div></div>'
+    browse:
+      size: small
+  - id: jay-input:segmented
+    title: Segmented control
+    category: Inputs
+    subCategory: Choices
+    pluginName: aiditor-inputs
+    packageName: "@jay-framework/aiditor-inputs"
+    interaction:
+      mode: stage-place
+      stagePromptTemplate: |
+        Add a "Segmented control" input at this marker location, adapted to the site's design system.
+    prompt: |
+      Add a "Segmented control" input at the marker location on the page.
+      Tier: Advanced — the preview is an inspiration, not a spec.
+      What it is: Joined buttons where one is active — switch views, periods (Monthly / Yearly) or modes.
+      Structure: A radio group styled as a pill track; the checked option gets a raised "thumb" background. Optional sliding thumb via a positioned pseudo-element.
+      Accessibility: Keep radios (keyboard arrows work); or role="tablist" if it switches panels (→ ui-kit tabs).
+      Adapt to this site: the Add Menu preview is a skeleton — do not copy its grey boxes, colors, sizes or fonts. Style it with the tokens in the nearest DESIGN.md (colors, typography, spacing, rounded, animations, breakpoints) and reuse components from agent-kit/design-system-index.yaml (buttons, cards, inputs, icons) where they fit. With no DESIGN.md, match the surrounding sections of the page. Use real-sounding content that fits the page. Keep the rest of the page unchanged.
+      Read agent-kit/aiditor/skills/aiditor-inputs/guide.md for the full Inputs rules.
+    presentation:
+      type: html-fragment
+      html: '<div class="am-preview am-preview--aiditor-inputs-segmented"><style>@scope (.am-preview--aiditor-inputs-segmented){:scope{position:relative;display:flex;align-items:center;justify-content:center;width:100%;height:100%;min-height:96px;padding:10px;box-sizing:border-box;overflow:hidden;background:#f8fafc;font-family:system-ui,sans-serif;color:#475569}*{box-sizing:border-box}.sf{background:#fff;border:1.5px solid #cbd5e1;border-radius:6px}.wf{border:1.5px dashed #94a3b8;border-radius:4px}.bar{height:5px;border-radius:3px;background:#cbd5e1;flex:none}.hd{height:9px;border-radius:3px;background:#94a3b8;flex:none}.img{background-color:#e2e8f0;background-image:linear-gradient(to top right,transparent calc(50% - .75px),#cbd5e1 calc(50% - .75px),#cbd5e1 calc(50% + .75px),transparent calc(50% + .75px)),linear-gradient(to top left,transparent calc(50% - .75px),#cbd5e1 calc(50% - .75px),#cbd5e1 calc(50% + .75px),transparent calc(50% + .75px));border-radius:4px}.btn{height:12px;width:34px;border-radius:999px;background:#64748b;flex:none}.btno{height:12px;width:34px;border-radius:999px;border:1.5px solid #64748b;flex:none}.ac{background:#6366f1}.acb{border-color:#6366f1}.row{display:flex;gap:6px;align-items:center}.col{display:flex;flex-direction:column;gap:5px}.f1{flex:1;min-width:0}.c{align-items:center;text-align:center}.lbl{font-size:9px;font-weight:600;color:#64748b;line-height:1}.tier{position:absolute;top:5px;right:5px;z-index:9;font-size:8px;font-weight:700;letter-spacing:.06em;text-transform:uppercase;color:#4f46e5;background:#eef2ff;border-radius:999px;padding:2px 6px;line-height:1}@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}.fld{height:24px;border:1.5px solid #94a3b8;border-radius:6px;background:#fff;padding:0 8px;width:100%}.fld.on{border-color:#6366f1;box-shadow:0 0 0 3px rgba(99,102,241,.18)}.fld.err{border-color:#ef4444}.ico{width:9px;height:9px;border-radius:50%;border:1.5px solid #64748b;flex:none}.w{width:78%}}</style><span class="tier">Adv</span><div class="row" style="gap:0;padding:2px;border-radius:999px;background:#e2e8f0;width:84%"><div class="f1 row" style="justify-content:center;height:18px;border-radius:999px;"><div class="bar" style="width:50%;"></div></div><div class="f1 row" style="justify-content:center;height:18px;border-radius:999px;background:#fff;box-shadow:0 1px 3px rgba(15,23,42,.18)"><div class="bar" style="width:50%;background:#6366f1"></div></div><div class="f1 row" style="justify-content:center;height:18px;border-radius:999px;"><div class="bar" style="width:50%;"></div></div></div></div>'
+    browse:
+      size: small
+  - id: jay-input:chips
+    title: Chip multi-select
+    category: Inputs
+    subCategory: Choices
+    pluginName: aiditor-inputs
+    packageName: "@jay-framework/aiditor-inputs"
+    interaction:
+      mode: stage-place
+      stagePromptTemplate: |
+        Add a "Chip multi-select" input at this marker location, adapted to the site's design system.
+    prompt: |
+      Add a "Chip multi-select" input at the marker location on the page.
+      Tier: Advanced — the preview is an inspiration, not a spec.
+      What it is: Toggleable pills for picking several tags, interests or filters at a glance.
+      Structure: fieldset of checkbox inputs, each label styled as a pill; checked = filled with a check mark.
+      Accessibility: Real checkboxes (visually hidden) keep keyboard and screen-reader support.
+      Adapt to this site: the Add Menu preview is a skeleton — do not copy its grey boxes, colors, sizes or fonts. Style it with the tokens in the nearest DESIGN.md (colors, typography, spacing, rounded, animations, breakpoints) and reuse components from agent-kit/design-system-index.yaml (buttons, cards, inputs, icons) where they fit. With no DESIGN.md, match the surrounding sections of the page. Use real-sounding content that fits the page. Keep the rest of the page unchanged.
+      Read agent-kit/aiditor/skills/aiditor-inputs/guide.md for the full Inputs rules.
+    presentation:
+      type: html-fragment
+      html: '<div class="am-preview am-preview--aiditor-inputs-chips"><style>@scope (.am-preview--aiditor-inputs-chips){:scope{position:relative;display:flex;align-items:center;justify-content:center;width:100%;height:100%;min-height:96px;padding:10px;box-sizing:border-box;overflow:hidden;background:#f8fafc;font-family:system-ui,sans-serif;color:#475569}*{box-sizing:border-box}.sf{background:#fff;border:1.5px solid #cbd5e1;border-radius:6px}.wf{border:1.5px dashed #94a3b8;border-radius:4px}.bar{height:5px;border-radius:3px;background:#cbd5e1;flex:none}.hd{height:9px;border-radius:3px;background:#94a3b8;flex:none}.img{background-color:#e2e8f0;background-image:linear-gradient(to top right,transparent calc(50% - .75px),#cbd5e1 calc(50% - .75px),#cbd5e1 calc(50% + .75px),transparent calc(50% + .75px)),linear-gradient(to top left,transparent calc(50% - .75px),#cbd5e1 calc(50% - .75px),#cbd5e1 calc(50% + .75px),transparent calc(50% + .75px));border-radius:4px}.btn{height:12px;width:34px;border-radius:999px;background:#64748b;flex:none}.btno{height:12px;width:34px;border-radius:999px;border:1.5px solid #64748b;flex:none}.ac{background:#6366f1}.acb{border-color:#6366f1}.row{display:flex;gap:6px;align-items:center}.col{display:flex;flex-direction:column;gap:5px}.f1{flex:1;min-width:0}.c{align-items:center;text-align:center}.lbl{font-size:9px;font-weight:600;color:#64748b;line-height:1}.tier{position:absolute;top:5px;right:5px;z-index:9;font-size:8px;font-weight:700;letter-spacing:.06em;text-transform:uppercase;color:#4f46e5;background:#eef2ff;border-radius:999px;padding:2px 6px;line-height:1}@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}.fld{height:24px;border:1.5px solid #94a3b8;border-radius:6px;background:#fff;padding:0 8px;width:100%}.fld.on{border-color:#6366f1;box-shadow:0 0 0 3px rgba(99,102,241,.18)}.fld.err{border-color:#ef4444}.ico{width:9px;height:9px;border-radius:50%;border:1.5px solid #64748b;flex:none}.w{width:78%}}</style><span class="tier">Adv</span><div class="row" style="flex-wrap:wrap;gap:5px;width:84%;justify-content:center"><div class="row" style="gap:3px;height:16px;padding:0 7px;border-radius:999px;background:#6366f1"><div style="font-size:8px;color:#fff;line-height:1">✓</div><div class="bar" style="width:34px;background:#c7d2fe"></div></div><div class="row" style="gap:3px;height:16px;padding:0 7px;border-radius:999px;border:1.5px solid #94a3b8;background:#fff"><div class="bar" style="width:26px;"></div></div><div class="row" style="gap:3px;height:16px;padding:0 7px;border-radius:999px;background:#6366f1"><div style="font-size:8px;color:#fff;line-height:1">✓</div><div class="bar" style="width:40px;background:#c7d2fe"></div></div><div class="row" style="gap:3px;height:16px;padding:0 7px;border-radius:999px;border:1.5px solid #94a3b8;background:#fff"><div class="bar" style="width:30px;"></div></div><div class="row" style="gap:3px;height:16px;padding:0 7px;border-radius:999px;border:1.5px solid #94a3b8;background:#fff"><div class="bar" style="width:22px;"></div></div><div class="row" style="gap:3px;height:16px;padding:0 7px;border-radius:999px;background:#6366f1"><div style="font-size:8px;color:#fff;line-height:1">✓</div><div class="bar" style="width:28px;background:#c7d2fe"></div></div></div></div>'
+  - id: jay-input:autocomplete
+    title: Autocomplete
+    category: Inputs
+    subCategory: Choices
+    pluginName: aiditor-inputs
+    packageName: "@jay-framework/aiditor-inputs"
+    interaction:
+      mode: stage-place
+      stagePromptTemplate: |
+        Add an "Autocomplete" input at this marker location, adapted to the site's design system.
+    prompt: |
+      Add an "Autocomplete" input at the marker location on the page.
+      Tier: Advanced — the preview is an inspiration, not a spec.
+      What it is: A text field that suggests matching options as you type — cities, products, people.
+      Structure: Simple: input + <datalist>. Rich (highlighting, async results): a combobox component — input role="combobox", listbox popup, aria-activedescendant.
+      Behavior: Arrow keys move through suggestions, Enter picks, Esc closes; matched text is highlighted.
+      Adapt to this site: the Add Menu preview is a skeleton — do not copy its grey boxes, colors, sizes or fonts. Style it with the tokens in the nearest DESIGN.md (colors, typography, spacing, rounded, animations, breakpoints) and reuse components from agent-kit/design-system-index.yaml (buttons, cards, inputs, icons) where they fit. With no DESIGN.md, match the surrounding sections of the page. Use real-sounding content that fits the page. Keep the rest of the page unchanged.
+      Read agent-kit/aiditor/skills/aiditor-inputs/guide.md for the full Inputs rules.
+    presentation:
+      type: html-fragment
+      html: '<div class="am-preview am-preview--aiditor-inputs-autocomplete"><style>@scope (.am-preview--aiditor-inputs-autocomplete){:scope{position:relative;display:flex;align-items:center;justify-content:center;width:100%;height:100%;min-height:96px;padding:10px;box-sizing:border-box;overflow:hidden;background:#f8fafc;font-family:system-ui,sans-serif;color:#475569}*{box-sizing:border-box}.sf{background:#fff;border:1.5px solid #cbd5e1;border-radius:6px}.wf{border:1.5px dashed #94a3b8;border-radius:4px}.bar{height:5px;border-radius:3px;background:#cbd5e1;flex:none}.hd{height:9px;border-radius:3px;background:#94a3b8;flex:none}.img{background-color:#e2e8f0;background-image:linear-gradient(to top right,transparent calc(50% - .75px),#cbd5e1 calc(50% - .75px),#cbd5e1 calc(50% + .75px),transparent calc(50% + .75px)),linear-gradient(to top left,transparent calc(50% - .75px),#cbd5e1 calc(50% - .75px),#cbd5e1 calc(50% + .75px),transparent calc(50% + .75px));border-radius:4px}.btn{height:12px;width:34px;border-radius:999px;background:#64748b;flex:none}.btno{height:12px;width:34px;border-radius:999px;border:1.5px solid #64748b;flex:none}.ac{background:#6366f1}.acb{border-color:#6366f1}.row{display:flex;gap:6px;align-items:center}.col{display:flex;flex-direction:column;gap:5px}.f1{flex:1;min-width:0}.c{align-items:center;text-align:center}.lbl{font-size:9px;font-weight:600;color:#64748b;line-height:1}.tier{position:absolute;top:5px;right:5px;z-index:9;font-size:8px;font-weight:700;letter-spacing:.06em;text-transform:uppercase;color:#4f46e5;background:#eef2ff;border-radius:999px;padding:2px 6px;line-height:1}@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}.fld{height:24px;border:1.5px solid #94a3b8;border-radius:6px;background:#fff;padding:0 8px;width:100%}.fld.on{border-color:#6366f1;box-shadow:0 0 0 3px rgba(99,102,241,.18)}.fld.err{border-color:#ef4444}.ico{width:9px;height:9px;border-radius:50%;border:1.5px solid #64748b;flex:none}.w{width:78%}}</style><span class="tier">Adv</span><div class="col w" style="gap:3px"><div class="fld row" style="border-color:#6366f1;box-shadow:0 0 0 3px rgba(99,102,241,.18)"><div class="bar" style="width:30%"></div></div><div class="sf col" style="padding:4px;gap:2px;box-shadow:0 6px 14px rgba(15,23,42,.12)"><div class="row" style="padding:3px 4px;border-radius:4px;background:#eef2ff"><div class="bar" style="width:22%;background:#6366f1"></div><div class="bar" style="width:40%"></div></div><div class="row" style="padding:3px 4px;border-radius:4px;"><div class="bar" style="width:22%;background:#6366f1"></div><div class="bar" style="width:40%"></div></div><div class="row" style="padding:3px 4px;border-radius:4px;"><div class="bar" style="width:22%;background:#6366f1"></div><div class="bar" style="width:40%"></div></div></div></div></div>'
+  - id: jay-input:star-rating
+    title: Star rating
+    category: Inputs
+    subCategory: Choices
+    pluginName: aiditor-inputs
+    packageName: "@jay-framework/aiditor-inputs"
+    interaction:
+      mode: stage-place
+      stagePromptTemplate: |
+        Add a "Star rating" input at this marker location, adapted to the site's design system.
+    prompt: |
+      Add a "Star rating" input at the marker location on the page.
+      Tier: Advanced — the preview is an inspiration, not a spec.
+      What it is: Pick a rating of 1–5 stars, with hover preview.
+      Structure: A radio group of 5 options rendered as stars (labels), reversed order + sibling selectors or a small component for hover fill.
+      Accessibility: fieldset/legend "Rating"; each radio labelled "3 stars".
+      Adapt to this site: the Add Menu preview is a skeleton — do not copy its grey boxes, colors, sizes or fonts. Style it with the tokens in the nearest DESIGN.md (colors, typography, spacing, rounded, animations, breakpoints) and reuse components from agent-kit/design-system-index.yaml (buttons, cards, inputs, icons) where they fit. With no DESIGN.md, match the surrounding sections of the page. Use real-sounding content that fits the page. Keep the rest of the page unchanged.
+      Read agent-kit/aiditor/skills/aiditor-inputs/guide.md for the full Inputs rules.
+    presentation:
+      type: html-fragment
+      html: '<div class="am-preview am-preview--aiditor-inputs-star-rating"><style>@scope (.am-preview--aiditor-inputs-star-rating){:scope{position:relative;display:flex;align-items:center;justify-content:center;width:100%;height:100%;min-height:96px;padding:10px;box-sizing:border-box;overflow:hidden;background:#f8fafc;font-family:system-ui,sans-serif;color:#475569}*{box-sizing:border-box}.sf{background:#fff;border:1.5px solid #cbd5e1;border-radius:6px}.wf{border:1.5px dashed #94a3b8;border-radius:4px}.bar{height:5px;border-radius:3px;background:#cbd5e1;flex:none}.hd{height:9px;border-radius:3px;background:#94a3b8;flex:none}.img{background-color:#e2e8f0;background-image:linear-gradient(to top right,transparent calc(50% - .75px),#cbd5e1 calc(50% - .75px),#cbd5e1 calc(50% + .75px),transparent calc(50% + .75px)),linear-gradient(to top left,transparent calc(50% - .75px),#cbd5e1 calc(50% - .75px),#cbd5e1 calc(50% + .75px),transparent calc(50% + .75px));border-radius:4px}.btn{height:12px;width:34px;border-radius:999px;background:#64748b;flex:none}.btno{height:12px;width:34px;border-radius:999px;border:1.5px solid #64748b;flex:none}.ac{background:#6366f1}.acb{border-color:#6366f1}.row{display:flex;gap:6px;align-items:center}.col{display:flex;flex-direction:column;gap:5px}.f1{flex:1;min-width:0}.c{align-items:center;text-align:center}.lbl{font-size:9px;font-weight:600;color:#64748b;line-height:1}.tier{position:absolute;top:5px;right:5px;z-index:9;font-size:8px;font-weight:700;letter-spacing:.06em;text-transform:uppercase;color:#4f46e5;background:#eef2ff;border-radius:999px;padding:2px 6px;line-height:1}@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}.fld{height:24px;border:1.5px solid #94a3b8;border-radius:6px;background:#fff;padding:0 8px;width:100%}.fld.on{border-color:#6366f1;box-shadow:0 0 0 3px rgba(99,102,241,.18)}.fld.err{border-color:#ef4444}.ico{width:9px;height:9px;border-radius:50%;border:1.5px solid #64748b;flex:none}.w{width:78%}}</style><span class="tier">Adv</span><div class="row" style="gap:2px"><div style="font-size:16px;line-height:1;color:#6366f1">★</div><div style="font-size:16px;line-height:1;color:#6366f1">★</div><div style="font-size:16px;line-height:1;color:#6366f1">★</div><div style="font-size:16px;line-height:1;color:#cbd5e1">★</div><div style="font-size:16px;line-height:1;color:#cbd5e1">★</div></div></div>'
+    browse:
+      size: small
+  - id: jay-input:dual-range
+    title: Dual-handle range
+    category: Inputs
+    subCategory: Choices
+    pluginName: aiditor-inputs
+    packageName: "@jay-framework/aiditor-inputs"
+    interaction:
+      mode: stage-place
+      stagePromptTemplate: |
+        Add a "Dual-handle range" input at this marker location, adapted to the site's design system.
+    prompt: |
+      Add a "Dual-handle range" input at the marker location on the page.
+      Tier: Advanced — the preview is an inspiration, not a spec.
+      What it is: A slider with two handles to pick a min–max range — price filters, time windows.
+      Structure: Two overlaid input type="range" on one track (pointer-events only on thumbs) plus two number fields or outputs; the fill between handles shows the range.
+      Behavior: Handles cannot cross; number fields and handles stay in sync (small component).
+      Adapt to this site: the Add Menu preview is a skeleton — do not copy its grey boxes, colors, sizes or fonts. Style it with the tokens in the nearest DESIGN.md (colors, typography, spacing, rounded, animations, breakpoints) and reuse components from agent-kit/design-system-index.yaml (buttons, cards, inputs, icons) where they fit. With no DESIGN.md, match the surrounding sections of the page. Use real-sounding content that fits the page. Keep the rest of the page unchanged.
+      Read agent-kit/aiditor/skills/aiditor-inputs/guide.md for the full Inputs rules.
+    presentation:
+      type: html-fragment
+      html: '<div class="am-preview am-preview--aiditor-inputs-dual-range"><style>@scope (.am-preview--aiditor-inputs-dual-range){:scope{position:relative;display:flex;align-items:center;justify-content:center;width:100%;height:100%;min-height:96px;padding:10px;box-sizing:border-box;overflow:hidden;background:#f8fafc;font-family:system-ui,sans-serif;color:#475569}*{box-sizing:border-box}.sf{background:#fff;border:1.5px solid #cbd5e1;border-radius:6px}.wf{border:1.5px dashed #94a3b8;border-radius:4px}.bar{height:5px;border-radius:3px;background:#cbd5e1;flex:none}.hd{height:9px;border-radius:3px;background:#94a3b8;flex:none}.img{background-color:#e2e8f0;background-image:linear-gradient(to top right,transparent calc(50% - .75px),#cbd5e1 calc(50% - .75px),#cbd5e1 calc(50% + .75px),transparent calc(50% + .75px)),linear-gradient(to top left,transparent calc(50% - .75px),#cbd5e1 calc(50% - .75px),#cbd5e1 calc(50% + .75px),transparent calc(50% + .75px));border-radius:4px}.btn{height:12px;width:34px;border-radius:999px;background:#64748b;flex:none}.btno{height:12px;width:34px;border-radius:999px;border:1.5px solid #64748b;flex:none}.ac{background:#6366f1}.acb{border-color:#6366f1}.row{display:flex;gap:6px;align-items:center}.col{display:flex;flex-direction:column;gap:5px}.f1{flex:1;min-width:0}.c{align-items:center;text-align:center}.lbl{font-size:9px;font-weight:600;color:#64748b;line-height:1}.tier{position:absolute;top:5px;right:5px;z-index:9;font-size:8px;font-weight:700;letter-spacing:.06em;text-transform:uppercase;color:#4f46e5;background:#eef2ff;border-radius:999px;padding:2px 6px;line-height:1}@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}.fld{height:24px;border:1.5px solid #94a3b8;border-radius:6px;background:#fff;padding:0 8px;width:100%}.fld.on{border-color:#6366f1;box-shadow:0 0 0 3px rgba(99,102,241,.18)}.fld.err{border-color:#ef4444}.ico{width:9px;height:9px;border-radius:50%;border:1.5px solid #64748b;flex:none}.w{width:78%}}</style><span class="tier">Adv</span><div class="col w" style="gap:9px"><div style="position:relative;height:4px;border-radius:2px;background:#cbd5e1"><div style="position:absolute;left:25%;right:30%;top:0;bottom:0;background:#6366f1"></div><div style="position:absolute;left:25%;top:50%;width:12px;height:12px;border-radius:50%;background:#fff;border:2px solid #6366f1;transform:translate(-50%,-50%)"></div><div style="position:absolute;left:70%;top:50%;width:12px;height:12px;border-radius:50%;background:#fff;border:2px solid #6366f1;transform:translate(-50%,-50%)"></div></div><div class="row" style="justify-content:space-between"><div class="fld row" style="width:40%;height:18px"><div class="bar" style="width:50%"></div></div><div class="fld row" style="width:40%;height:18px"><div class="bar" style="width:50%"></div></div></div></div></div>'
+  - id: jay-input:selectable-cards
+    title: Selectable cards
+    category: Inputs
+    subCategory: Choices
+    pluginName: aiditor-inputs
+    packageName: "@jay-framework/aiditor-inputs"
+    interaction:
+      mode: stage-place
+      stagePromptTemplate: |
+        Add a "Selectable cards" input at this marker location, adapted to the site's design system.
+    prompt: |
+      Add a "Selectable cards" input at the marker location on the page.
+      Tier: Designed — the preview is an inspiration, not a spec.
+      What it is: Large option cards (icon, title, description) where the chosen one gets an accent ring and check — plans, shipping methods, account types.
+      Structure: Radio (or checkbox) inputs visually hidden inside label cards; :has(:checked) styles the selected card; check badge in the corner.
+      Accessibility: Focus ring on the card when its input is focused (:has(:focus-visible)).
+      Adapt to this site: the Add Menu preview is a skeleton — do not copy its grey boxes, colors, sizes or fonts. Style it with the tokens in the nearest DESIGN.md (colors, typography, spacing, rounded, animations, breakpoints) and reuse components from agent-kit/design-system-index.yaml (buttons, cards, inputs, icons) where they fit. With no DESIGN.md, match the surrounding sections of the page. Use real-sounding content that fits the page. Keep the rest of the page unchanged.
+      Read agent-kit/aiditor/skills/aiditor-inputs/guide.md for the full Inputs rules.
+    presentation:
+      type: html-fragment
+      html: '<div class="am-preview am-preview--aiditor-inputs-selectable-cards"><style>@scope (.am-preview--aiditor-inputs-selectable-cards){:scope{position:relative;display:flex;align-items:center;justify-content:center;width:100%;height:100%;min-height:96px;padding:10px;box-sizing:border-box;overflow:hidden;background:#f8fafc;font-family:system-ui,sans-serif;color:#475569}*{box-sizing:border-box}.sf{background:#fff;border:1.5px solid #cbd5e1;border-radius:6px}.wf{border:1.5px dashed #94a3b8;border-radius:4px}.bar{height:5px;border-radius:3px;background:#cbd5e1;flex:none}.hd{height:9px;border-radius:3px;background:#94a3b8;flex:none}.img{background-color:#e2e8f0;background-image:linear-gradient(to top right,transparent calc(50% - .75px),#cbd5e1 calc(50% - .75px),#cbd5e1 calc(50% + .75px),transparent calc(50% + .75px)),linear-gradient(to top left,transparent calc(50% - .75px),#cbd5e1 calc(50% - .75px),#cbd5e1 calc(50% + .75px),transparent calc(50% + .75px));border-radius:4px}.btn{height:12px;width:34px;border-radius:999px;background:#64748b;flex:none}.btno{height:12px;width:34px;border-radius:999px;border:1.5px solid #64748b;flex:none}.ac{background:#6366f1}.acb{border-color:#6366f1}.row{display:flex;gap:6px;align-items:center}.col{display:flex;flex-direction:column;gap:5px}.f1{flex:1;min-width:0}.c{align-items:center;text-align:center}.lbl{font-size:9px;font-weight:600;color:#64748b;line-height:1}.tier{position:absolute;top:5px;right:5px;z-index:9;font-size:8px;font-weight:700;letter-spacing:.06em;text-transform:uppercase;color:#4f46e5;background:#eef2ff;border-radius:999px;padding:2px 6px;line-height:1}@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}.fld{height:24px;border:1.5px solid #94a3b8;border-radius:6px;background:#fff;padding:0 8px;width:100%}.fld.on{border-color:#6366f1;box-shadow:0 0 0 3px rgba(99,102,241,.18)}.fld.err{border-color:#ef4444}.ico{width:9px;height:9px;border-radius:50%;border:1.5px solid #64748b;flex:none}.w{width:78%}}</style><span class="tier">✦ Designed</span><div class="row" style="gap:6px;width:92%"><div class="sf col f1" style="padding:7px;position:relative;"><div style="width:12px;height:12px;border-radius:4px;background:#cbd5e1"></div><div class="bar" style="width:70%;background:#94a3b8"></div><div class="bar"></div><div class="bar" style="width:60%"></div></div><div class="sf col f1" style="padding:7px;position:relative;border:2px solid #6366f1;background:#eef2ff"><div style="position:absolute;top:4px;right:4px;width:10px;height:10px;border-radius:50%;background:#6366f1;color:#fff;font-size:7px;line-height:10px;text-align:center">✓</div><div style="width:12px;height:12px;border-radius:4px;background:#a5b4fc"></div><div class="bar" style="width:70%;background:#94a3b8"></div><div class="bar"></div><div class="bar" style="width:60%"></div></div><div class="sf col f1" style="padding:7px;position:relative;"><div style="width:12px;height:12px;border-radius:4px;background:#cbd5e1"></div><div class="bar" style="width:70%;background:#94a3b8"></div><div class="bar"></div><div class="bar" style="width:60%"></div></div></div></div>'
+  - id: jay-input:color-swatches
+    title: Color swatch picker
+    category: Inputs
+    subCategory: Choices
+    pluginName: aiditor-inputs
+    packageName: "@jay-framework/aiditor-inputs"
+    interaction:
+      mode: stage-place
+      stagePromptTemplate: |
+        Add a "Color swatch picker" input at this marker location, adapted to the site's design system.
+    prompt: |
+      Add a "Color swatch picker" input at the marker location on the page.
+      Tier: Designed — the preview is an inspiration, not a spec.
+      What it is: Round color swatches to pick a product variant or theme; the chosen one is ringed.
+      Structure: Radio group; each label is a swatch circle filled with the variant color; checked gets an outer ring (outline + offset). Selected color name shown next to the legend.
+      Accessibility: Each radio labelled with the color name — color alone is not a label.
+      Adapt to this site: the Add Menu preview is a skeleton — do not copy its grey boxes, colors, sizes or fonts. Style it with the tokens in the nearest DESIGN.md (colors, typography, spacing, rounded, animations, breakpoints) and reuse components from agent-kit/design-system-index.yaml (buttons, cards, inputs, icons) where they fit. With no DESIGN.md, match the surrounding sections of the page. Use real-sounding content that fits the page. Keep the rest of the page unchanged.
+      Read agent-kit/aiditor/skills/aiditor-inputs/guide.md for the full Inputs rules.
+    presentation:
+      type: html-fragment
+      html: '<div class="am-preview am-preview--aiditor-inputs-color-swatches"><style>@scope (.am-preview--aiditor-inputs-color-swatches){:scope{position:relative;display:flex;align-items:center;justify-content:center;width:100%;height:100%;min-height:96px;padding:10px;box-sizing:border-box;overflow:hidden;background:#f8fafc;font-family:system-ui,sans-serif;color:#475569}*{box-sizing:border-box}.sf{background:#fff;border:1.5px solid #cbd5e1;border-radius:6px}.wf{border:1.5px dashed #94a3b8;border-radius:4px}.bar{height:5px;border-radius:3px;background:#cbd5e1;flex:none}.hd{height:9px;border-radius:3px;background:#94a3b8;flex:none}.img{background-color:#e2e8f0;background-image:linear-gradient(to top right,transparent calc(50% - .75px),#cbd5e1 calc(50% - .75px),#cbd5e1 calc(50% + .75px),transparent calc(50% + .75px)),linear-gradient(to top left,transparent calc(50% - .75px),#cbd5e1 calc(50% - .75px),#cbd5e1 calc(50% + .75px),transparent calc(50% + .75px));border-radius:4px}.btn{height:12px;width:34px;border-radius:999px;background:#64748b;flex:none}.btno{height:12px;width:34px;border-radius:999px;border:1.5px solid #64748b;flex:none}.ac{background:#6366f1}.acb{border-color:#6366f1}.row{display:flex;gap:6px;align-items:center}.col{display:flex;flex-direction:column;gap:5px}.f1{flex:1;min-width:0}.c{align-items:center;text-align:center}.lbl{font-size:9px;font-weight:600;color:#64748b;line-height:1}.tier{position:absolute;top:5px;right:5px;z-index:9;font-size:8px;font-weight:700;letter-spacing:.06em;text-transform:uppercase;color:#4f46e5;background:#eef2ff;border-radius:999px;padding:2px 6px;line-height:1}@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}.fld{height:24px;border:1.5px solid #94a3b8;border-radius:6px;background:#fff;padding:0 8px;width:100%}.fld.on{border-color:#6366f1;box-shadow:0 0 0 3px rgba(99,102,241,.18)}.fld.err{border-color:#ef4444}.ico{width:9px;height:9px;border-radius:50%;border:1.5px solid #64748b;flex:none}.w{width:78%}}</style><span class="tier">✦ Designed</span><div class="row" style="gap:6px"><div style="width:16px;height:16px;border-radius:50%;background:#334155;"></div><div style="width:16px;height:16px;border-radius:50%;background:#6366f1;outline:2px solid #6366f1;outline-offset:2px"></div><div style="width:16px;height:16px;border-radius:50%;background:#ec4899;"></div><div style="width:16px;height:16px;border-radius:50%;background:#f59e0b;"></div></div></div>'
+    browse:
+      size: small
+  - id: jay-input:date-field
+    title: Date field
+    category: Inputs
+    subCategory: Special
+    pluginName: aiditor-inputs
+    packageName: "@jay-framework/aiditor-inputs"
+    interaction:
+      mode: stage-place
+      stagePromptTemplate: |
+        Add a "Date field" input at this marker location, adapted to the site's design system.
+    prompt: |
+      Add a "Date field" input at the marker location on the page.
+      Tier: Basic — the preview is an inspiration, not a spec.
+      What it is: A date input using the browser's native picker.
+      Structure: label + input type="date" with min/max when relevant; for ranges, two date inputs (start/end) side by side.
+      Adapt to this site: the Add Menu preview is a skeleton — do not copy its grey boxes, colors, sizes or fonts. Style it with the tokens in the nearest DESIGN.md (colors, typography, spacing, rounded, animations, breakpoints) and reuse components from agent-kit/design-system-index.yaml (buttons, cards, inputs, icons) where they fit. With no DESIGN.md, match the surrounding sections of the page. Use real-sounding content that fits the page. Keep the rest of the page unchanged.
+      Read agent-kit/aiditor/skills/aiditor-inputs/guide.md for the full Inputs rules.
+    presentation:
+      type: html-fragment
+      html: '<div class="am-preview am-preview--aiditor-inputs-date-field"><style>@scope (.am-preview--aiditor-inputs-date-field){:scope{position:relative;display:flex;align-items:center;justify-content:center;width:100%;height:100%;min-height:96px;padding:10px;box-sizing:border-box;overflow:hidden;background:#f8fafc;font-family:system-ui,sans-serif;color:#475569}*{box-sizing:border-box}.sf{background:#fff;border:1.5px solid #cbd5e1;border-radius:6px}.wf{border:1.5px dashed #94a3b8;border-radius:4px}.bar{height:5px;border-radius:3px;background:#cbd5e1;flex:none}.hd{height:9px;border-radius:3px;background:#94a3b8;flex:none}.img{background-color:#e2e8f0;background-image:linear-gradient(to top right,transparent calc(50% - .75px),#cbd5e1 calc(50% - .75px),#cbd5e1 calc(50% + .75px),transparent calc(50% + .75px)),linear-gradient(to top left,transparent calc(50% - .75px),#cbd5e1 calc(50% - .75px),#cbd5e1 calc(50% + .75px),transparent calc(50% + .75px));border-radius:4px}.btn{height:12px;width:34px;border-radius:999px;background:#64748b;flex:none}.btno{height:12px;width:34px;border-radius:999px;border:1.5px solid #64748b;flex:none}.ac{background:#6366f1}.acb{border-color:#6366f1}.row{display:flex;gap:6px;align-items:center}.col{display:flex;flex-direction:column;gap:5px}.f1{flex:1;min-width:0}.c{align-items:center;text-align:center}.lbl{font-size:9px;font-weight:600;color:#64748b;line-height:1}.tier{position:absolute;top:5px;right:5px;z-index:9;font-size:8px;font-weight:700;letter-spacing:.06em;text-transform:uppercase;color:#4f46e5;background:#eef2ff;border-radius:999px;padding:2px 6px;line-height:1}@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}.fld{height:24px;border:1.5px solid #94a3b8;border-radius:6px;background:#fff;padding:0 8px;width:100%}.fld.on{border-color:#6366f1;box-shadow:0 0 0 3px rgba(99,102,241,.18)}.fld.err{border-color:#ef4444}.ico{width:9px;height:9px;border-radius:50%;border:1.5px solid #64748b;flex:none}.w{width:78%}}</style><div class="col w"><div class="bar" style="width:30%;background:#94a3b8;height:5px"></div><div class="fld row"><div class="bar" style="width:50%"></div><div style="margin-left:auto;width:10px;height:10px;border:1.5px solid #64748b;border-radius:2px;border-top-width:3px"></div></div></div></div>'
+    browse:
+      size: small
+  - id: jay-input:file-drop
+    title: File drop zone
+    category: Inputs
+    subCategory: Special
+    pluginName: aiditor-inputs
+    packageName: "@jay-framework/aiditor-inputs"
+    interaction:
+      mode: stage-place
+      stagePromptTemplate: |
+        Add a "File drop zone" input at this marker location, adapted to the site's design system.
+    prompt: |
+      Add a "File drop zone" input at the marker location on the page.
+      Tier: Advanced — the preview is an inspiration, not a spec.
+      What it is: A dashed area to drag files onto or click to browse, listing chosen files with size and remove buttons.
+      Structure: A label wrapping a visually hidden input type="file" (accept, multiple), drop instructions and an icon; below, a list of selected files with progress/remove.
+      Behavior: Highlight on dragover; handle drop with a small component (refs on the zone and input).
+      Accessibility: The zone is keyboard-focusable via the input; announce added files.
+      Adapt to this site: the Add Menu preview is a skeleton — do not copy its grey boxes, colors, sizes or fonts. Style it with the tokens in the nearest DESIGN.md (colors, typography, spacing, rounded, animations, breakpoints) and reuse components from agent-kit/design-system-index.yaml (buttons, cards, inputs, icons) where they fit. With no DESIGN.md, match the surrounding sections of the page. Use real-sounding content that fits the page. Keep the rest of the page unchanged.
+      Read agent-kit/aiditor/skills/aiditor-inputs/guide.md for the full Inputs rules.
+    presentation:
+      type: html-fragment
+      html: '<div class="am-preview am-preview--aiditor-inputs-file-drop"><style>@scope (.am-preview--aiditor-inputs-file-drop){:scope{position:relative;display:flex;align-items:center;justify-content:center;width:100%;height:100%;min-height:96px;padding:10px;box-sizing:border-box;overflow:hidden;background:#f8fafc;font-family:system-ui,sans-serif;color:#475569}*{box-sizing:border-box}.sf{background:#fff;border:1.5px solid #cbd5e1;border-radius:6px}.wf{border:1.5px dashed #94a3b8;border-radius:4px}.bar{height:5px;border-radius:3px;background:#cbd5e1;flex:none}.hd{height:9px;border-radius:3px;background:#94a3b8;flex:none}.img{background-color:#e2e8f0;background-image:linear-gradient(to top right,transparent calc(50% - .75px),#cbd5e1 calc(50% - .75px),#cbd5e1 calc(50% + .75px),transparent calc(50% + .75px)),linear-gradient(to top left,transparent calc(50% - .75px),#cbd5e1 calc(50% - .75px),#cbd5e1 calc(50% + .75px),transparent calc(50% + .75px));border-radius:4px}.btn{height:12px;width:34px;border-radius:999px;background:#64748b;flex:none}.btno{height:12px;width:34px;border-radius:999px;border:1.5px solid #64748b;flex:none}.ac{background:#6366f1}.acb{border-color:#6366f1}.row{display:flex;gap:6px;align-items:center}.col{display:flex;flex-direction:column;gap:5px}.f1{flex:1;min-width:0}.c{align-items:center;text-align:center}.lbl{font-size:9px;font-weight:600;color:#64748b;line-height:1}.tier{position:absolute;top:5px;right:5px;z-index:9;font-size:8px;font-weight:700;letter-spacing:.06em;text-transform:uppercase;color:#4f46e5;background:#eef2ff;border-radius:999px;padding:2px 6px;line-height:1}@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}.fld{height:24px;border:1.5px solid #94a3b8;border-radius:6px;background:#fff;padding:0 8px;width:100%}.fld.on{border-color:#6366f1;box-shadow:0 0 0 3px rgba(99,102,241,.18)}.fld.err{border-color:#ef4444}.ico{width:9px;height:9px;border-radius:50%;border:1.5px solid #64748b;flex:none}.w{width:78%}}</style><span class="tier">Adv</span><div class="col" style="width:84%;gap:5px"><div class="col c" style="border:1.5px dashed #6366f1;background:#eef2ff;border-radius:8px;padding:9px;gap:4px"><div style="font-size:13px;line-height:1;color:#6366f1">↑</div><div class="bar" style="width:55%;background:#a5b4fc"></div></div><div class="sf row" style="padding:4px 6px"><div style="width:10px;height:12px;border-radius:2px;background:#94a3b8"></div><div class="bar" style="width:45%"></div><div style="margin-left:auto;font-size:9px;color:#64748b">×</div></div></div></div>'
+  - id: jay-input:otp
+    title: Verification code (OTP)
+    category: Inputs
+    subCategory: Special
+    pluginName: aiditor-inputs
+    packageName: "@jay-framework/aiditor-inputs"
+    interaction:
+      mode: stage-place
+      stagePromptTemplate: |
+        Add a "Verification code (OTP)" input at this marker location, adapted to the site's design system.
+    prompt: |
+      Add a "Verification code (OTP)" input at the marker location on the page.
+      Tier: Advanced — the preview is an inspiration, not a spec.
+      What it is: Separate boxes for a one-time code; typing moves to the next box and paste fills them all.
+      Structure: Simplest robust option: one input (autocomplete="one-time-code", inputmode="numeric", maxlength=6) styled to look like 6 boxes (letter-spacing / background segments). Multi-input version needs a component for focus moving and paste.
+      Accessibility: One label for the whole code ("Verification code"); do not label each box separately.
+      Adapt to this site: the Add Menu preview is a skeleton — do not copy its grey boxes, colors, sizes or fonts. Style it with the tokens in the nearest DESIGN.md (colors, typography, spacing, rounded, animations, breakpoints) and reuse components from agent-kit/design-system-index.yaml (buttons, cards, inputs, icons) where they fit. With no DESIGN.md, match the surrounding sections of the page. Use real-sounding content that fits the page. Keep the rest of the page unchanged.
+      Read agent-kit/aiditor/skills/aiditor-inputs/guide.md for the full Inputs rules.
+    presentation:
+      type: html-fragment
+      html: '<div class="am-preview am-preview--aiditor-inputs-otp"><style>@scope (.am-preview--aiditor-inputs-otp){:scope{position:relative;display:flex;align-items:center;justify-content:center;width:100%;height:100%;min-height:96px;padding:10px;box-sizing:border-box;overflow:hidden;background:#f8fafc;font-family:system-ui,sans-serif;color:#475569}*{box-sizing:border-box}.sf{background:#fff;border:1.5px solid #cbd5e1;border-radius:6px}.wf{border:1.5px dashed #94a3b8;border-radius:4px}.bar{height:5px;border-radius:3px;background:#cbd5e1;flex:none}.hd{height:9px;border-radius:3px;background:#94a3b8;flex:none}.img{background-color:#e2e8f0;background-image:linear-gradient(to top right,transparent calc(50% - .75px),#cbd5e1 calc(50% - .75px),#cbd5e1 calc(50% + .75px),transparent calc(50% + .75px)),linear-gradient(to top left,transparent calc(50% - .75px),#cbd5e1 calc(50% - .75px),#cbd5e1 calc(50% + .75px),transparent calc(50% + .75px));border-radius:4px}.btn{height:12px;width:34px;border-radius:999px;background:#64748b;flex:none}.btno{height:12px;width:34px;border-radius:999px;border:1.5px solid #64748b;flex:none}.ac{background:#6366f1}.acb{border-color:#6366f1}.row{display:flex;gap:6px;align-items:center}.col{display:flex;flex-direction:column;gap:5px}.f1{flex:1;min-width:0}.c{align-items:center;text-align:center}.lbl{font-size:9px;font-weight:600;color:#64748b;line-height:1}.tier{position:absolute;top:5px;right:5px;z-index:9;font-size:8px;font-weight:700;letter-spacing:.06em;text-transform:uppercase;color:#4f46e5;background:#eef2ff;border-radius:999px;padding:2px 6px;line-height:1}@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}.fld{height:24px;border:1.5px solid #94a3b8;border-radius:6px;background:#fff;padding:0 8px;width:100%}.fld.on{border-color:#6366f1;box-shadow:0 0 0 3px rgba(99,102,241,.18)}.fld.err{border-color:#ef4444}.ico{width:9px;height:9px;border-radius:50%;border:1.5px solid #64748b;flex:none}.w{width:78%}}</style><span class="tier">Adv</span><div class="row" style="gap:5px"><div style="width:20px;height:26px;border-radius:5px;background:#fff;border:1.5px solid #94a3b8;;display:flex;align-items:center;justify-content:center"><div class="hd" style="width:7px;height:9px"></div></div><div style="width:20px;height:26px;border-radius:5px;background:#fff;border:1.5px solid #94a3b8;;display:flex;align-items:center;justify-content:center"><div class="hd" style="width:7px;height:9px"></div></div><div style="width:20px;height:26px;border-radius:5px;background:#fff;border:1.5px solid #6366f1;box-shadow:0 0 0 3px rgba(99,102,241,.18);display:flex;align-items:center;justify-content:center"><div style="width:1.5px;height:11px;background:#6366f1"></div></div><div style="width:20px;height:26px;border-radius:5px;background:#fff;border:1.5px solid #94a3b8;;display:flex;align-items:center;justify-content:center"></div><div style="width:20px;height:26px;border-radius:5px;background:#fff;border:1.5px solid #94a3b8;;display:flex;align-items:center;justify-content:center"></div><div style="width:20px;height:26px;border-radius:5px;background:#fff;border:1.5px solid #94a3b8;;display:flex;align-items:center;justify-content:center"></div></div></div>'
+  - id: jay-input:tag-input
+    title: Tag input
+    category: Inputs
+    subCategory: Special
+    pluginName: aiditor-inputs
+    packageName: "@jay-framework/aiditor-inputs"
+    interaction:
+      mode: stage-place
+      stagePromptTemplate: |
+        Add a "Tag input" at this marker location, adapted to the site's design system.
+    prompt: |
+      Add a "Tag input" at the marker location on the page.
+      Tier: Advanced — the preview is an inspiration, not a spec.
+      What it is: A field where typed words become removable tags on Enter or comma — keywords, emails, skills.
+      Structure: Wrapper styled as the field holding tag chips (each with ×) and a borderless input; hidden input or array in ViewState holds the values.
+      Behavior: Enter/comma adds, Backspace on empty input removes the last tag, duplicates are ignored. Needs a small component.
+      Accessibility: Remove buttons labelled "Remove <tag>"; announce additions/removals.
+      Adapt to this site: the Add Menu preview is a skeleton — do not copy its grey boxes, colors, sizes or fonts. Style it with the tokens in the nearest DESIGN.md (colors, typography, spacing, rounded, animations, breakpoints) and reuse components from agent-kit/design-system-index.yaml (buttons, cards, inputs, icons) where they fit. With no DESIGN.md, match the surrounding sections of the page. Use real-sounding content that fits the page. Keep the rest of the page unchanged.
+      Read agent-kit/aiditor/skills/aiditor-inputs/guide.md for the full Inputs rules.
+    presentation:
+      type: html-fragment
+      html: '<div class="am-preview am-preview--aiditor-inputs-tag-input"><style>@scope (.am-preview--aiditor-inputs-tag-input){:scope{position:relative;display:flex;align-items:center;justify-content:center;width:100%;height:100%;min-height:96px;padding:10px;box-sizing:border-box;overflow:hidden;background:#f8fafc;font-family:system-ui,sans-serif;color:#475569}*{box-sizing:border-box}.sf{background:#fff;border:1.5px solid #cbd5e1;border-radius:6px}.wf{border:1.5px dashed #94a3b8;border-radius:4px}.bar{height:5px;border-radius:3px;background:#cbd5e1;flex:none}.hd{height:9px;border-radius:3px;background:#94a3b8;flex:none}.img{background-color:#e2e8f0;background-image:linear-gradient(to top right,transparent calc(50% - .75px),#cbd5e1 calc(50% - .75px),#cbd5e1 calc(50% + .75px),transparent calc(50% + .75px)),linear-gradient(to top left,transparent calc(50% - .75px),#cbd5e1 calc(50% - .75px),#cbd5e1 calc(50% + .75px),transparent calc(50% + .75px));border-radius:4px}.btn{height:12px;width:34px;border-radius:999px;background:#64748b;flex:none}.btno{height:12px;width:34px;border-radius:999px;border:1.5px solid #64748b;flex:none}.ac{background:#6366f1}.acb{border-color:#6366f1}.row{display:flex;gap:6px;align-items:center}.col{display:flex;flex-direction:column;gap:5px}.f1{flex:1;min-width:0}.c{align-items:center;text-align:center}.lbl{font-size:9px;font-weight:600;color:#64748b;line-height:1}.tier{position:absolute;top:5px;right:5px;z-index:9;font-size:8px;font-weight:700;letter-spacing:.06em;text-transform:uppercase;color:#4f46e5;background:#eef2ff;border-radius:999px;padding:2px 6px;line-height:1}@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}.fld{height:24px;border:1.5px solid #94a3b8;border-radius:6px;background:#fff;padding:0 8px;width:100%}.fld.on{border-color:#6366f1;box-shadow:0 0 0 3px rgba(99,102,241,.18)}.fld.err{border-color:#ef4444}.ico{width:9px;height:9px;border-radius:50%;border:1.5px solid #64748b;flex:none}.w{width:78%}}</style><span class="tier">Adv</span><div class="fld row w" style="height:auto;min-height:26px;flex-wrap:wrap;padding:4px 5px;gap:4px"><div class="row" style="gap:3px;height:14px;padding:0 5px;border-radius:4px;background:#e2e8f0"><div class="bar" style="width:30px;background:#94a3b8"></div><div style="font-size:8px;color:#64748b;line-height:1">×</div></div><div class="row" style="gap:3px;height:14px;padding:0 5px;border-radius:4px;background:#e2e8f0"><div class="bar" style="width:22px;background:#94a3b8"></div><div style="font-size:8px;color:#64748b;line-height:1">×</div></div><div class="row" style="gap:3px;height:14px;padding:0 5px;border-radius:4px;background:#e2e8f0"><div class="bar" style="width:36px;background:#94a3b8"></div><div style="font-size:8px;color:#64748b;line-height:1">×</div></div><div style="width:1.5px;height:11px;background:#6366f1"></div></div></div>'
+  - id: jay-input:inline-signup
+    title: Inline newsletter signup
+    category: Inputs
+    subCategory: Forms
+    pluginName: aiditor-inputs
+    packageName: "@jay-framework/aiditor-inputs"
+    interaction:
+      mode: stage-place
+      stagePromptTemplate: |
+        Add an "Inline newsletter signup" input at this marker location, adapted to the site's design system.
+    prompt: |
+      Add an "Inline newsletter signup" input at the marker location on the page.
+      Tier: Basic — the preview is an inspiration, not a spec.
+      What it is: An email field and button on one line, with a short line of reassurance below.
+      Structure: form with label (visually hidden if the heading explains it), input type="email" autocomplete="email", submit button; stacks on mobile. Success message replaces the form.
+      Adapt to this site: the Add Menu preview is a skeleton — do not copy its grey boxes, colors, sizes or fonts. Style it with the tokens in the nearest DESIGN.md (colors, typography, spacing, rounded, animations, breakpoints) and reuse components from agent-kit/design-system-index.yaml (buttons, cards, inputs, icons) where they fit. With no DESIGN.md, match the surrounding sections of the page. Use real-sounding content that fits the page. Keep the rest of the page unchanged.
+      Read agent-kit/aiditor/skills/aiditor-inputs/guide.md for the full Inputs rules.
+    presentation:
+      type: html-fragment
+      html: '<div class="am-preview am-preview--aiditor-inputs-inline-signup"><style>@scope (.am-preview--aiditor-inputs-inline-signup){:scope{position:relative;display:flex;align-items:center;justify-content:center;width:100%;height:100%;min-height:96px;padding:10px;box-sizing:border-box;overflow:hidden;background:#f8fafc;font-family:system-ui,sans-serif;color:#475569}*{box-sizing:border-box}.sf{background:#fff;border:1.5px solid #cbd5e1;border-radius:6px}.wf{border:1.5px dashed #94a3b8;border-radius:4px}.bar{height:5px;border-radius:3px;background:#cbd5e1;flex:none}.hd{height:9px;border-radius:3px;background:#94a3b8;flex:none}.img{background-color:#e2e8f0;background-image:linear-gradient(to top right,transparent calc(50% - .75px),#cbd5e1 calc(50% - .75px),#cbd5e1 calc(50% + .75px),transparent calc(50% + .75px)),linear-gradient(to top left,transparent calc(50% - .75px),#cbd5e1 calc(50% - .75px),#cbd5e1 calc(50% + .75px),transparent calc(50% + .75px));border-radius:4px}.btn{height:12px;width:34px;border-radius:999px;background:#64748b;flex:none}.btno{height:12px;width:34px;border-radius:999px;border:1.5px solid #64748b;flex:none}.ac{background:#6366f1}.acb{border-color:#6366f1}.row{display:flex;gap:6px;align-items:center}.col{display:flex;flex-direction:column;gap:5px}.f1{flex:1;min-width:0}.c{align-items:center;text-align:center}.lbl{font-size:9px;font-weight:600;color:#64748b;line-height:1}.tier{position:absolute;top:5px;right:5px;z-index:9;font-size:8px;font-weight:700;letter-spacing:.06em;text-transform:uppercase;color:#4f46e5;background:#eef2ff;border-radius:999px;padding:2px 6px;line-height:1}@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}.fld{height:24px;border:1.5px solid #94a3b8;border-radius:6px;background:#fff;padding:0 8px;width:100%}.fld.on{border-color:#6366f1;box-shadow:0 0 0 3px rgba(99,102,241,.18)}.fld.err{border-color:#ef4444}.ico{width:9px;height:9px;border-radius:50%;border:1.5px solid #64748b;flex:none}.w{width:78%}}</style><div class="col" style="width:86%;gap:6px"><div class="row"><div class="fld row" style="flex:1"><div class="bar" style="width:45%"></div></div><div class="btn ac" style="height:24px;width:54px;border-radius:6px"></div></div><div class="bar" style="width:55%;height:4px"></div></div></div>'
+  - id: jay-input:contact-form
+    title: Contact form
+    category: Inputs
+    subCategory: Forms
+    pluginName: aiditor-inputs
+    packageName: "@jay-framework/aiditor-inputs"
+    interaction:
+      mode: stage-place
+      stagePromptTemplate: |
+        Add a "Contact form" input at this marker location, adapted to the site's design system.
+    prompt: |
+      Add a "Contact form" input at the marker location on the page.
+      Tier: Basic — the preview is an inspiration, not a spec.
+      What it is: Name, email, message and send — the standard contact form.
+      Structure: Name and email side by side on desktop, message textarea full width, submit button. Required fields marked; success and error states.
+      Adapt to this site: the Add Menu preview is a skeleton — do not copy its grey boxes, colors, sizes or fonts. Style it with the tokens in the nearest DESIGN.md (colors, typography, spacing, rounded, animations, breakpoints) and reuse components from agent-kit/design-system-index.yaml (buttons, cards, inputs, icons) where they fit. With no DESIGN.md, match the surrounding sections of the page. Use real-sounding content that fits the page. Keep the rest of the page unchanged.
+      Read agent-kit/aiditor/skills/aiditor-inputs/guide.md for the full Inputs rules.
+    presentation:
+      type: html-fragment
+      html: '<div class="am-preview am-preview--aiditor-inputs-contact-form"><style>@scope (.am-preview--aiditor-inputs-contact-form){:scope{position:relative;display:flex;align-items:center;justify-content:center;width:100%;height:100%;min-height:96px;padding:10px;box-sizing:border-box;overflow:hidden;background:#f8fafc;font-family:system-ui,sans-serif;color:#475569}*{box-sizing:border-box}.sf{background:#fff;border:1.5px solid #cbd5e1;border-radius:6px}.wf{border:1.5px dashed #94a3b8;border-radius:4px}.bar{height:5px;border-radius:3px;background:#cbd5e1;flex:none}.hd{height:9px;border-radius:3px;background:#94a3b8;flex:none}.img{background-color:#e2e8f0;background-image:linear-gradient(to top right,transparent calc(50% - .75px),#cbd5e1 calc(50% - .75px),#cbd5e1 calc(50% + .75px),transparent calc(50% + .75px)),linear-gradient(to top left,transparent calc(50% - .75px),#cbd5e1 calc(50% - .75px),#cbd5e1 calc(50% + .75px),transparent calc(50% + .75px));border-radius:4px}.btn{height:12px;width:34px;border-radius:999px;background:#64748b;flex:none}.btno{height:12px;width:34px;border-radius:999px;border:1.5px solid #64748b;flex:none}.ac{background:#6366f1}.acb{border-color:#6366f1}.row{display:flex;gap:6px;align-items:center}.col{display:flex;flex-direction:column;gap:5px}.f1{flex:1;min-width:0}.c{align-items:center;text-align:center}.lbl{font-size:9px;font-weight:600;color:#64748b;line-height:1}.tier{position:absolute;top:5px;right:5px;z-index:9;font-size:8px;font-weight:700;letter-spacing:.06em;text-transform:uppercase;color:#4f46e5;background:#eef2ff;border-radius:999px;padding:2px 6px;line-height:1}@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}.fld{height:24px;border:1.5px solid #94a3b8;border-radius:6px;background:#fff;padding:0 8px;width:100%}.fld.on{border-color:#6366f1;box-shadow:0 0 0 3px rgba(99,102,241,.18)}.fld.err{border-color:#ef4444}.ico{width:9px;height:9px;border-radius:50%;border:1.5px solid #64748b;flex:none}.w{width:78%}.fld{height:18px}}</style><div class="col" style="width:86%;gap:5px"><div class="row" style="gap:6px"><div class="col f1"><div class="bar" style="width:40%;background:#94a3b8;height:5px"></div><div class="fld row" style=""><div class="bar" style="width:50%"></div></div></div><div class="col f1"><div class="bar" style="width:40%;background:#94a3b8;height:5px"></div><div class="fld row" style=""><div class="bar" style="width:60%"></div></div></div></div><div class="bar" style="width:20%;background:#94a3b8;height:5px"></div><div style="height:32px;border:1.5px solid #94a3b8;border-radius:6px;background:#fff"></div><div class="btn ac" style="width:48px;height:16px;border-radius:6px"></div></div></div>'
+  - id: jay-input:sign-in
+    title: Sign-in form
+    category: Inputs
+    subCategory: Forms
+    pluginName: aiditor-inputs
+    packageName: "@jay-framework/aiditor-inputs"
+    interaction:
+      mode: stage-place
+      stagePromptTemplate: |
+        Add a "Sign-in form" input at this marker location, adapted to the site's design system.
+    prompt: |
+      Add a "Sign-in form" input at the marker location on the page.
+      Tier: Basic — the preview is an inspiration, not a spec.
+      What it is: Email and password with remember-me, forgot-password link and a sign-in button.
+      Structure: Heading, email (autocomplete="username"), password (autocomplete="current-password"), row with remember checkbox + forgot link, full-width submit. Optional labeled divider and social buttons below.
+      Adapt to this site: the Add Menu preview is a skeleton — do not copy its grey boxes, colors, sizes or fonts. Style it with the tokens in the nearest DESIGN.md (colors, typography, spacing, rounded, animations, breakpoints) and reuse components from agent-kit/design-system-index.yaml (buttons, cards, inputs, icons) where they fit. With no DESIGN.md, match the surrounding sections of the page. Use real-sounding content that fits the page. Keep the rest of the page unchanged.
+      Read agent-kit/aiditor/skills/aiditor-inputs/guide.md for the full Inputs rules.
+    presentation:
+      type: html-fragment
+      html: '<div class="am-preview am-preview--aiditor-inputs-sign-in"><style>@scope (.am-preview--aiditor-inputs-sign-in){:scope{position:relative;display:flex;align-items:center;justify-content:center;width:100%;height:100%;min-height:96px;padding:10px;box-sizing:border-box;overflow:hidden;background:#f8fafc;font-family:system-ui,sans-serif;color:#475569}*{box-sizing:border-box}.sf{background:#fff;border:1.5px solid #cbd5e1;border-radius:6px}.wf{border:1.5px dashed #94a3b8;border-radius:4px}.bar{height:5px;border-radius:3px;background:#cbd5e1;flex:none}.hd{height:9px;border-radius:3px;background:#94a3b8;flex:none}.img{background-color:#e2e8f0;background-image:linear-gradient(to top right,transparent calc(50% - .75px),#cbd5e1 calc(50% - .75px),#cbd5e1 calc(50% + .75px),transparent calc(50% + .75px)),linear-gradient(to top left,transparent calc(50% - .75px),#cbd5e1 calc(50% - .75px),#cbd5e1 calc(50% + .75px),transparent calc(50% + .75px));border-radius:4px}.btn{height:12px;width:34px;border-radius:999px;background:#64748b;flex:none}.btno{height:12px;width:34px;border-radius:999px;border:1.5px solid #64748b;flex:none}.ac{background:#6366f1}.acb{border-color:#6366f1}.row{display:flex;gap:6px;align-items:center}.col{display:flex;flex-direction:column;gap:5px}.f1{flex:1;min-width:0}.c{align-items:center;text-align:center}.lbl{font-size:9px;font-weight:600;color:#64748b;line-height:1}.tier{position:absolute;top:5px;right:5px;z-index:9;font-size:8px;font-weight:700;letter-spacing:.06em;text-transform:uppercase;color:#4f46e5;background:#eef2ff;border-radius:999px;padding:2px 6px;line-height:1}@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}.fld{height:24px;border:1.5px solid #94a3b8;border-radius:6px;background:#fff;padding:0 8px;width:100%}.fld.on{border-color:#6366f1;box-shadow:0 0 0 3px rgba(99,102,241,.18)}.fld.err{border-color:#ef4444}.ico{width:9px;height:9px;border-radius:50%;border:1.5px solid #64748b;flex:none}.w{width:78%}.fld{height:18px}}</style><div class="sf col" style="width:62%;padding:9px;gap:5px"><div class="hd" style="width:45%"></div><div class="bar" style="width:30%;background:#94a3b8;height:5px"></div><div class="fld row" style=""><div class="bar" style="width:60%"></div></div><div class="bar" style="width:35%;background:#94a3b8;height:5px"></div><div class="fld row" style=""><div class="bar" style="width:40%"></div></div><div class="row"><div style="width:11px;height:11px;border-radius:3px;flex:none;background:#6366f1"></div><div class="bar" style="width:30%"></div><div class="bar" style="width:25%;margin-left:auto;background:#a5b4fc"></div></div><div class="btn ac" style="width:100%;height:16px;border-radius:6px"></div></div></div>'
+  - id: jay-input:inline-edit
+    title: Inline edit
+    category: Inputs
+    subCategory: Forms
+    pluginName: aiditor-inputs
+    packageName: "@jay-framework/aiditor-inputs"
+    interaction:
+      mode: stage-place
+      stagePromptTemplate: |
+        Add an "Inline edit" input at this marker location, adapted to the site's design system.
+    prompt: |
+      Add an "Inline edit" input at the marker location on the page.
+      Tier: Advanced — the preview is an inspiration, not a spec.
+      What it is: Text that turns into a field when clicked (or via an edit button), with save and cancel — profile names, titles, settings values.
+      Structure: Display mode: text + edit icon button. Edit mode: input with the value, Save and Cancel buttons. Toggle with a ViewState flag in a small component.
+      Behavior: Enter saves, Esc cancels, focus moves into the field on edit and back to the edit button after.
+      Adapt to this site: the Add Menu preview is a skeleton — do not copy its grey boxes, colors, sizes or fonts. Style it with the tokens in the nearest DESIGN.md (colors, typography, spacing, rounded, animations, breakpoints) and reuse components from agent-kit/design-system-index.yaml (buttons, cards, inputs, icons) where they fit. With no DESIGN.md, match the surrounding sections of the page. Use real-sounding content that fits the page. Keep the rest of the page unchanged.
+      Read agent-kit/aiditor/skills/aiditor-inputs/guide.md for the full Inputs rules.
+    presentation:
+      type: html-fragment
+      html: '<div class="am-preview am-preview--aiditor-inputs-inline-edit"><style>@scope (.am-preview--aiditor-inputs-inline-edit){:scope{position:relative;display:flex;align-items:center;justify-content:center;width:100%;height:100%;min-height:96px;padding:10px;box-sizing:border-box;overflow:hidden;background:#f8fafc;font-family:system-ui,sans-serif;color:#475569}*{box-sizing:border-box}.sf{background:#fff;border:1.5px solid #cbd5e1;border-radius:6px}.wf{border:1.5px dashed #94a3b8;border-radius:4px}.bar{height:5px;border-radius:3px;background:#cbd5e1;flex:none}.hd{height:9px;border-radius:3px;background:#94a3b8;flex:none}.img{background-color:#e2e8f0;background-image:linear-gradient(to top right,transparent calc(50% - .75px),#cbd5e1 calc(50% - .75px),#cbd5e1 calc(50% + .75px),transparent calc(50% + .75px)),linear-gradient(to top left,transparent calc(50% - .75px),#cbd5e1 calc(50% - .75px),#cbd5e1 calc(50% + .75px),transparent calc(50% + .75px));border-radius:4px}.btn{height:12px;width:34px;border-radius:999px;background:#64748b;flex:none}.btno{height:12px;width:34px;border-radius:999px;border:1.5px solid #64748b;flex:none}.ac{background:#6366f1}.acb{border-color:#6366f1}.row{display:flex;gap:6px;align-items:center}.col{display:flex;flex-direction:column;gap:5px}.f1{flex:1;min-width:0}.c{align-items:center;text-align:center}.lbl{font-size:9px;font-weight:600;color:#64748b;line-height:1}.tier{position:absolute;top:5px;right:5px;z-index:9;font-size:8px;font-weight:700;letter-spacing:.06em;text-transform:uppercase;color:#4f46e5;background:#eef2ff;border-radius:999px;padding:2px 6px;line-height:1}@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}.fld{height:24px;border:1.5px solid #94a3b8;border-radius:6px;background:#fff;padding:0 8px;width:100%}.fld.on{border-color:#6366f1;box-shadow:0 0 0 3px rgba(99,102,241,.18)}.fld.err{border-color:#ef4444}.ico{width:9px;height:9px;border-radius:50%;border:1.5px solid #64748b;flex:none}.w{width:78%}}</style><span class="tier">Adv</span><div class="col w" style="gap:10px"><div class="row"><div class="hd" style="width:50%"></div><div style="font-size:10px;color:#64748b">✎</div></div><div class="row"><div class="fld row" style="flex:1;border-color:#6366f1;box-shadow:0 0 0 3px rgba(99,102,241,.18)"><div class="bar" style="width:45%"></div></div><div style="width:18px;height:18px;border-radius:5px;background:#6366f1;color:#fff;font-size:9px;line-height:18px;text-align:center">✓</div><div style="width:18px;height:18px;border-radius:5px;border:1.5px solid #94a3b8;color:#64748b;font-size:9px;line-height:15px;text-align:center">×</div></div></div></div>'
+  - id: jay-input:multi-step
+    title: Multi-step form
+    category: Inputs
+    subCategory: Forms
+    pluginName: aiditor-inputs
+    packageName: "@jay-framework/aiditor-inputs"
+    interaction:
+      mode: stage-place
+      stagePromptTemplate: |
+        Add a "Multi-step form" input at this marker location, adapted to the site's design system.
+    prompt: |
+      Add a "Multi-step form" input at the marker location on the page.
+      Tier: Advanced — the preview is an inspiration, not a spec.
+      What it is: A long form split into steps with a progress indicator, Back and Next buttons, and a review step.
+      Structure: Step indicator (see Navigation → Step indicator) above one fieldset per step; only the current step is shown. Back/Next below; last step shows a summary and Submit.
+      Behavior: Validate the current step before moving on; keep values when going back; focus the step heading on change. Needs a component with a currentStep ViewState.
+      Accessibility: aria-current="step" on the active step; announce step changes.
+      Adapt to this site: the Add Menu preview is a skeleton — do not copy its grey boxes, colors, sizes or fonts. Style it with the tokens in the nearest DESIGN.md (colors, typography, spacing, rounded, animations, breakpoints) and reuse components from agent-kit/design-system-index.yaml (buttons, cards, inputs, icons) where they fit. With no DESIGN.md, match the surrounding sections of the page. Use real-sounding content that fits the page. Keep the rest of the page unchanged.
+      Read agent-kit/aiditor/skills/aiditor-inputs/guide.md for the full Inputs rules.
+    presentation:
+      type: html-fragment
+      html: '<div class="am-preview am-preview--aiditor-inputs-multi-step"><style>@scope (.am-preview--aiditor-inputs-multi-step){:scope{position:relative;display:flex;align-items:center;justify-content:center;width:100%;height:100%;min-height:96px;padding:10px;box-sizing:border-box;overflow:hidden;background:#f8fafc;font-family:system-ui,sans-serif;color:#475569}*{box-sizing:border-box}.sf{background:#fff;border:1.5px solid #cbd5e1;border-radius:6px}.wf{border:1.5px dashed #94a3b8;border-radius:4px}.bar{height:5px;border-radius:3px;background:#cbd5e1;flex:none}.hd{height:9px;border-radius:3px;background:#94a3b8;flex:none}.img{background-color:#e2e8f0;background-image:linear-gradient(to top right,transparent calc(50% - .75px),#cbd5e1 calc(50% - .75px),#cbd5e1 calc(50% + .75px),transparent calc(50% + .75px)),linear-gradient(to top left,transparent calc(50% - .75px),#cbd5e1 calc(50% - .75px),#cbd5e1 calc(50% + .75px),transparent calc(50% + .75px));border-radius:4px}.btn{height:12px;width:34px;border-radius:999px;background:#64748b;flex:none}.btno{height:12px;width:34px;border-radius:999px;border:1.5px solid #64748b;flex:none}.ac{background:#6366f1}.acb{border-color:#6366f1}.row{display:flex;gap:6px;align-items:center}.col{display:flex;flex-direction:column;gap:5px}.f1{flex:1;min-width:0}.c{align-items:center;text-align:center}.lbl{font-size:9px;font-weight:600;color:#64748b;line-height:1}.tier{position:absolute;top:5px;right:5px;z-index:9;font-size:8px;font-weight:700;letter-spacing:.06em;text-transform:uppercase;color:#4f46e5;background:#eef2ff;border-radius:999px;padding:2px 6px;line-height:1}@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}.fld{height:24px;border:1.5px solid #94a3b8;border-radius:6px;background:#fff;padding:0 8px;width:100%}.fld.on{border-color:#6366f1;box-shadow:0 0 0 3px rgba(99,102,241,.18)}.fld.err{border-color:#ef4444}.ico{width:9px;height:9px;border-radius:50%;border:1.5px solid #64748b;flex:none}.w{width:78%}.fld{height:18px}}</style><span class="tier">Adv</span><div class="col" style="width:70%;gap:9px"><div class="row" style="gap:0"><div style="width:14px;height:14px;border-radius:50%;flex:none;background:#6366f1"></div><div class="f1" style="height:2px;background:#6366f1"></div><div style="width:14px;height:14px;border-radius:50%;flex:none;border:2px solid #6366f1;background:#fff"></div><div class="f1" style="height:2px;background:#cbd5e1"></div><div style="width:14px;height:14px;border-radius:50%;flex:none;border:1.5px solid #cbd5e1;background:#fff"></div><div class="f1" style="height:2px;background:#cbd5e1"></div><div style="width:14px;height:14px;border-radius:50%;flex:none;border:1.5px solid #cbd5e1;background:#fff"></div></div><div class="row" style="gap:8px"><div class="col f1"><div class="bar" style="width:40%;background:#94a3b8;height:5px"></div><div class="fld row" style=""><div class="bar" style="width:60%"></div></div></div><div class="col f1"><div class="bar" style="width:40%;background:#94a3b8;height:5px"></div><div class="fld row" style=""><div class="bar" style="width:40%"></div></div></div></div><div class="row" style="justify-content:space-between"><div class="btno" style="width:44px;height:16px;border-radius:6px"></div><div class="btn ac" style="width:44px;height:16px;border-radius:6px"></div></div></div></div>'
+    browse:
+      size: large
+  - id: jay-input:one-question
+    title: One-question-at-a-time
+    category: Inputs
+    subCategory: Forms
+    pluginName: aiditor-inputs
+    packageName: "@jay-framework/aiditor-inputs"
+    interaction:
+      mode: stage-place
+      stagePromptTemplate: |
+        Add an "One-question-at-a-time" input at this marker location, adapted to the site's design system.
+    prompt: |
+      Add an "One-question-at-a-time" input at the marker location on the page.
+      Tier: Designed — the preview is an inspiration, not a spec.
+      What it is: A conversational form that shows one large question at a time with big answer options and a progress line — quizzes, onboarding, lead forms.
+      Structure: Full-width panel: thin progress bar on top, step number + large question, answer field or big option buttons (with keyboard hints A/B/C), OK/Enter to continue. One question per screen, smooth slide/fade between questions.
+      Behavior: Enter advances, Shift+Enter goes back; transitions respect prefers-reduced-motion. Needs a component.
+      Adapt to this site: the Add Menu preview is a skeleton — do not copy its grey boxes, colors, sizes or fonts. Style it with the tokens in the nearest DESIGN.md (colors, typography, spacing, rounded, animations, breakpoints) and reuse components from agent-kit/design-system-index.yaml (buttons, cards, inputs, icons) where they fit. With no DESIGN.md, match the surrounding sections of the page. Use real-sounding content that fits the page. Keep the rest of the page unchanged.
+      Read agent-kit/aiditor/skills/aiditor-inputs/guide.md for the full Inputs rules.
+    presentation:
+      type: html-fragment
+      html: '<div class="am-preview am-preview--aiditor-inputs-one-question"><style>@scope (.am-preview--aiditor-inputs-one-question){:scope{position:relative;display:flex;align-items:center;justify-content:center;width:100%;height:100%;min-height:96px;padding:10px;box-sizing:border-box;overflow:hidden;background:#f8fafc;font-family:system-ui,sans-serif;color:#475569}*{box-sizing:border-box}.sf{background:#fff;border:1.5px solid #cbd5e1;border-radius:6px}.wf{border:1.5px dashed #94a3b8;border-radius:4px}.bar{height:5px;border-radius:3px;background:#cbd5e1;flex:none}.hd{height:9px;border-radius:3px;background:#94a3b8;flex:none}.img{background-color:#e2e8f0;background-image:linear-gradient(to top right,transparent calc(50% - .75px),#cbd5e1 calc(50% - .75px),#cbd5e1 calc(50% + .75px),transparent calc(50% + .75px)),linear-gradient(to top left,transparent calc(50% - .75px),#cbd5e1 calc(50% - .75px),#cbd5e1 calc(50% + .75px),transparent calc(50% + .75px));border-radius:4px}.btn{height:12px;width:34px;border-radius:999px;background:#64748b;flex:none}.btno{height:12px;width:34px;border-radius:999px;border:1.5px solid #64748b;flex:none}.ac{background:#6366f1}.acb{border-color:#6366f1}.row{display:flex;gap:6px;align-items:center}.col{display:flex;flex-direction:column;gap:5px}.f1{flex:1;min-width:0}.c{align-items:center;text-align:center}.lbl{font-size:9px;font-weight:600;color:#64748b;line-height:1}.tier{position:absolute;top:5px;right:5px;z-index:9;font-size:8px;font-weight:700;letter-spacing:.06em;text-transform:uppercase;color:#4f46e5;background:#eef2ff;border-radius:999px;padding:2px 6px;line-height:1}@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}.fld{height:24px;border:1.5px solid #94a3b8;border-radius:6px;background:#fff;padding:0 8px;width:100%}.fld.on{border-color:#6366f1;box-shadow:0 0 0 3px rgba(99,102,241,.18)}.fld.err{border-color:#ef4444}.ico{width:9px;height:9px;border-radius:50%;border:1.5px solid #64748b;flex:none}.w{width:78%}}</style><span class="tier">✦ Designed</span><div style="position:absolute;left:0;top:0;height:3px;width:40%;background:#6366f1"></div><div class="col" style="width:62%;gap:8px"><div class="row"><div style="font-size:9px;font-weight:700;color:#6366f1">2 →</div><div class="hd" style="width:70%;height:12px;background:#64748b"></div></div><div class="row" style="gap:6px;height:20px;padding:0 6px;border-radius:6px;border:1.5px solid #cbd5e1;background:#fff"><div style="width:12px;height:12px;border-radius:3px;border:1.5px solid #94a3b8;font-size:7px;line-height:9px;text-align:center;color:#64748b">A</div><div class="bar" style="width:45%"></div></div><div class="row" style="gap:6px;height:20px;padding:0 6px;border-radius:6px;border:1.5px solid #6366f1;background:#eef2ff"><div style="width:12px;height:12px;border-radius:3px;border:1.5px solid #94a3b8;font-size:7px;line-height:9px;text-align:center;color:#64748b">B</div><div class="bar" style="width:60%"></div></div><div class="row" style="gap:6px;height:20px;padding:0 6px;border-radius:6px;border:1.5px solid #cbd5e1;background:#fff"><div style="width:12px;height:12px;border-radius:3px;border:1.5px solid #94a3b8;font-size:7px;line-height:9px;text-align:center;color:#64748b">C</div><div class="bar" style="width:38%"></div></div></div></div>'
+    browse:
+      size: large

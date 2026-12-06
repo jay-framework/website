@@ -46,6 +46,7 @@ There is no standalone "interactive" phase. Any tag with `type: interactive` (re
 | [design-system-guide.md](design-system-guide.md)           | Design-system elements — **create** (author template + contract, `jay-content` slots) and **use** (flatten with `template=`, drift, `override` facets, `sync`) |
 | [jay-html-styling.md](jay-html-styling.md)                 | Styling: inline, external, dynamic style bindings, class bindings                                                                                              |
 | [routing.md](routing.md)                                   | Directory-based routing: page structure, dynamic routes, route priority                                                                                        |
+| [error-pages-guide.md](error-pages-guide.md)               | Error pages: reserved `404`/`5xx` status folders, the `error` headless, bindings, exact→family resolution                                                      |
 | [navigation-patterns.md](navigation-patterns.md)           | Active menu/sidebar patterns using `jay.url.path`, `===`, and `^=` operators                                                                                   |
 | [contracts-and-plugins.md](contracts-and-plugins.md)       | Reading contracts, plugin.yaml, .jay-action files, and the materialized indexes                                                                                |
 | [Contract Authoring Guide](../contracts/GUIDE.md)          | Writing contracts: syntax, page/component/linked contracts, examples                                                                                           |
@@ -156,6 +157,11 @@ jay-stack dev
 | [tooltip.md](tooltip.md) | ui-kit | Hover tooltip showing extra info. Pure CSS using `::after` pseudo-element, no component needed. |
 | [word-split.md](word-split.md) | ui-kit | Splits dynamic text into one span per word for individual word styling. Headless component — requires import. |
 | [a11y-patterns.md](a11y-patterns.md) | a11y-validator | Common accessibility patterns and how to fix validation errors. Each section corresponds to an a11y-validator rule. |
+| [focus-and-dialogs.md](focus-and-dialogs.md) | a11y-validator | Keyboard focus, modal dialogs, popovers and scroll lock, and how to fix each a11y-validator focus warning. |
+| [forms-and-autofill.md](forms-and-autofill.md) | a11y-validator | Labels, hints, error messages, validation styling and autocomplete, and how to fix each `[a11y/…]` form finding. |
+| [swipe-gestures.md](swipe-gestures.md) | a11y-validator | Build swipeable tabs, carousels and galleries with CSS scroll snap, and how to fix each `SWIPE-…` warning. |
+| [aiditor-galleries.md](aiditor-galleries.md) | aiditor-galleries | Headless gallery engine (active item, prev/next, thumbnails, swipe, keyboard, autoplay, lightbox) and pointer tracker, driven by CSS hooks. Every visual variant — fade, slide, stack, coverflow, 3D ring, cube — is plain CSS on top of the same engine. |
 | [design-system.md](design-system.md) | design-system-validator | The project uses a `DESIGN.md` file to define design tokens — colors, typography, spacing, rounded corners, and component specs. The validator enforces these tokens across all `.jay-html` pages. |
 | [font-fallback-patterns.md](font-fallback-patterns.md) | design-system-validator | ## Why metric-matched fallbacks matter |
+| [reduced-motion.md](reduced-motion.md) | design-system-validator | Some people get dizzy or sick from motion on screen (vestibular disorders). They turn on |
 | [wix-media.md](wix-media.md) | wix-media | How to use images, video, documents, and audio from Wix Media Manager in jay-html templates. |

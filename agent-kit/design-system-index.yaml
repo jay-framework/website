@@ -69,3 +69,22 @@ components:
     source: plugin
     plugin: aiditor
     templates: []
+  - name: gallery
+    contractPath: ./node_modules/@jay-framework/aiditor-galleries/dist/gallery.jay-contract
+    description: Active-item engine for slideshows, thumbnail galleries, stacks, 3D
+      carousels and lightboxes. The items are the element children of the
+      container ref; state is exposed as ViewState and as CSS hooks (--index,
+      --count on the container; --i, --offset, --abs-offset and
+      data-gallery-state on each item).
+    source: plugin
+    plugin: aiditor-galleries
+    templates: []
+  - name: pointer-track
+    contractPath: ./node_modules/@jay-framework/aiditor-galleries/dist/pointer-track.jay-contract
+    description: Writes the pointer position as CSS variables for tilt, spotlight
+      and cursor-following previews. Surface gets --pointer-x/--pointer-y (0..1)
+      and --pointer-px/--pointer-py (px); the hovered item gets
+      --item-x/--item-y (-1..1) and data-pointer-hover.
+    source: plugin
+    plugin: aiditor-galleries
+    templates: []

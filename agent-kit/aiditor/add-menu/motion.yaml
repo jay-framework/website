@@ -1,0 +1,516 @@
+# Generated catalog — Motion (Design Log #76). 23 items.
+items:
+  - id: jay-motion:fade-in
+    title: Fade in on scroll
+    category: Motion
+    subCategory: Entrances
+    pluginName: aiditor-motion
+    packageName: "@jay-framework/aiditor-motion"
+    interaction:
+      mode: stage-place
+      stagePromptTemplate: |
+        Apply the "Fade in on scroll" motion effect to the element at this marker location, adapted to the site's design system.
+    prompt: |
+      Apply the "Fade in on scroll" motion effect to the element at the marker location on the page.
+      Tier: Basic — the preview is an inspiration, not a spec.
+      What it is: The element fades in as it scrolls into view.
+      Structure: Scroll-driven: animation: fade linear both; animation-timeline: view(); animation-range: entry 0% cover 30%. Inside @supports; reduced motion → no animation.
+      Reference sketch (structure and the key technique only — style it with the site's tokens):
+      ```html
+      <style>@supports (animation-timeline: view()){@media (prefers-reduced-motion:no-preference){
+      .reveal-fade{animation:reveal-fade linear both;animation-timeline:view();animation-range:entry 0% cover 30%}}}
+      @keyframes reveal-fade{from{opacity:0}}</style>
+      ```
+      Adapt to this site: the Add Menu preview is a looping skeleton — do not copy its grey boxes, colors, sizes or fonts. Style it with the tokens in the nearest DESIGN.md (colors, typography, spacing, rounded, animations, breakpoints) and reuse components from agent-kit/design-system-index.yaml (buttons, cards, inputs, icons) where they fit. With no DESIGN.md, match the surrounding sections of the page. Use real-sounding content that fits the page. Keep the rest of the page unchanged.
+      Read agent-kit/aiditor/skills/aiditor-motion/guide.md for the full Motion rules.
+    presentation:
+      type: html-fragment
+      html: '<div class="am-preview am-preview--aiditor-motion-fade-in"><style>@scope (.am-preview--aiditor-motion-fade-in){:scope{position:relative;display:flex;align-items:center;justify-content:center;width:100%;height:100%;min-height:96px;padding:10px;box-sizing:border-box;overflow:hidden;background:#f8fafc;font-family:system-ui,sans-serif;color:#475569}*{box-sizing:border-box}.sf{background:#fff;border:1.5px solid #cbd5e1;border-radius:6px}.wf{border:1.5px dashed #94a3b8;border-radius:4px}.bar{height:5px;border-radius:3px;background:#cbd5e1;flex:none}.hd{height:9px;border-radius:3px;background:#94a3b8;flex:none}.img{background-color:#e2e8f0;background-image:linear-gradient(to top right,transparent calc(50% - .75px),#cbd5e1 calc(50% - .75px),#cbd5e1 calc(50% + .75px),transparent calc(50% + .75px)),linear-gradient(to top left,transparent calc(50% - .75px),#cbd5e1 calc(50% - .75px),#cbd5e1 calc(50% + .75px),transparent calc(50% + .75px));border-radius:4px}.btn{height:12px;width:34px;border-radius:999px;background:#64748b;flex:none}.btno{height:12px;width:34px;border-radius:999px;border:1.5px solid #64748b;flex:none}.ac{background:#6366f1}.acb{border-color:#6366f1}.row{display:flex;gap:6px;align-items:center}.col{display:flex;flex-direction:column;gap:5px}.f1{flex:1;min-width:0}.c{align-items:center;text-align:center}.lbl{font-size:9px;font-weight:600;color:#64748b;line-height:1}.tier{position:absolute;top:5px;right:5px;z-index:9;font-size:8px;font-weight:700;letter-spacing:.06em;text-transform:uppercase;color:#4f46e5;background:#eef2ff;border-radius:999px;padding:2px 6px;line-height:1}@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}.fi{animation:aiditor-motion-fade-in-fi 2.6s ease-out infinite}@keyframes aiditor-motion-fade-in-fi{0%,15%{opacity:0}55%,100%{opacity:1}}}</style><div class="sf col fi" style="padding:5px;width:46%"><div class="img" style="height:28px"></div><div class="bar" style="width:70%"></div><div class="bar" style="width:45%"></div></div></div>'
+  - id: jay-motion:fade-up
+    title: Fade up on scroll
+    category: Motion
+    subCategory: Entrances
+    pluginName: aiditor-motion
+    packageName: "@jay-framework/aiditor-motion"
+    interaction:
+      mode: stage-place
+      stagePromptTemplate: |
+        Apply the "Fade up on scroll" motion effect to the element at this marker location, adapted to the site's design system.
+    prompt: |
+      Apply the "Fade up on scroll" motion effect to the element at the marker location on the page.
+      Tier: Basic — the preview is an inspiration, not a spec.
+      What it is: The element rises a short distance while fading in as it enters the viewport — the most common reveal.
+      Structure: Same as fade-in plus translate from ~24px (or a spacing token) below. Scroll-driven with @supports, or IntersectionObserver class toggle as fallback.
+      Adapt to this site: the Add Menu preview is a looping skeleton — do not copy its grey boxes, colors, sizes or fonts. Style it with the tokens in the nearest DESIGN.md (colors, typography, spacing, rounded, animations, breakpoints) and reuse components from agent-kit/design-system-index.yaml (buttons, cards, inputs, icons) where they fit. With no DESIGN.md, match the surrounding sections of the page. Use real-sounding content that fits the page. Keep the rest of the page unchanged.
+      Read agent-kit/aiditor/skills/aiditor-motion/guide.md for the full Motion rules.
+    presentation:
+      type: html-fragment
+      html: '<div class="am-preview am-preview--aiditor-motion-fade-up"><style>@scope (.am-preview--aiditor-motion-fade-up){:scope{position:relative;display:flex;align-items:center;justify-content:center;width:100%;height:100%;min-height:96px;padding:10px;box-sizing:border-box;overflow:hidden;background:#f8fafc;font-family:system-ui,sans-serif;color:#475569}*{box-sizing:border-box}.sf{background:#fff;border:1.5px solid #cbd5e1;border-radius:6px}.wf{border:1.5px dashed #94a3b8;border-radius:4px}.bar{height:5px;border-radius:3px;background:#cbd5e1;flex:none}.hd{height:9px;border-radius:3px;background:#94a3b8;flex:none}.img{background-color:#e2e8f0;background-image:linear-gradient(to top right,transparent calc(50% - .75px),#cbd5e1 calc(50% - .75px),#cbd5e1 calc(50% + .75px),transparent calc(50% + .75px)),linear-gradient(to top left,transparent calc(50% - .75px),#cbd5e1 calc(50% - .75px),#cbd5e1 calc(50% + .75px),transparent calc(50% + .75px));border-radius:4px}.btn{height:12px;width:34px;border-radius:999px;background:#64748b;flex:none}.btno{height:12px;width:34px;border-radius:999px;border:1.5px solid #64748b;flex:none}.ac{background:#6366f1}.acb{border-color:#6366f1}.row{display:flex;gap:6px;align-items:center}.col{display:flex;flex-direction:column;gap:5px}.f1{flex:1;min-width:0}.c{align-items:center;text-align:center}.lbl{font-size:9px;font-weight:600;color:#64748b;line-height:1}.tier{position:absolute;top:5px;right:5px;z-index:9;font-size:8px;font-weight:700;letter-spacing:.06em;text-transform:uppercase;color:#4f46e5;background:#eef2ff;border-radius:999px;padding:2px 6px;line-height:1}@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}.fu{animation:aiditor-motion-fade-up-fu 2.6s ease-out infinite}@keyframes aiditor-motion-fade-up-fu{0%,15%{opacity:0;transform:translateY(16px)}55%,100%{opacity:1;transform:none}}}</style><div class="sf col fu" style="padding:5px;width:46%"><div class="img" style="height:28px"></div><div class="bar" style="width:70%"></div><div class="bar" style="width:45%"></div></div></div>'
+  - id: jay-motion:scale-in
+    title: Scale in
+    category: Motion
+    subCategory: Entrances
+    pluginName: aiditor-motion
+    packageName: "@jay-framework/aiditor-motion"
+    interaction:
+      mode: stage-place
+      stagePromptTemplate: |
+        Apply the "Scale in" motion effect to the element at this marker location, adapted to the site's design system.
+    prompt: |
+      Apply the "Scale in" motion effect to the element at the marker location on the page.
+      Tier: Basic — the preview is an inspiration, not a spec.
+      What it is: The element grows from slightly smaller (≈ 0.92–0.96) to full size while fading in — good for cards and images.
+      Adapt to this site: the Add Menu preview is a looping skeleton — do not copy its grey boxes, colors, sizes or fonts. Style it with the tokens in the nearest DESIGN.md (colors, typography, spacing, rounded, animations, breakpoints) and reuse components from agent-kit/design-system-index.yaml (buttons, cards, inputs, icons) where they fit. With no DESIGN.md, match the surrounding sections of the page. Use real-sounding content that fits the page. Keep the rest of the page unchanged.
+      Read agent-kit/aiditor/skills/aiditor-motion/guide.md for the full Motion rules.
+    presentation:
+      type: html-fragment
+      html: '<div class="am-preview am-preview--aiditor-motion-scale-in"><style>@scope (.am-preview--aiditor-motion-scale-in){:scope{position:relative;display:flex;align-items:center;justify-content:center;width:100%;height:100%;min-height:96px;padding:10px;box-sizing:border-box;overflow:hidden;background:#f8fafc;font-family:system-ui,sans-serif;color:#475569}*{box-sizing:border-box}.sf{background:#fff;border:1.5px solid #cbd5e1;border-radius:6px}.wf{border:1.5px dashed #94a3b8;border-radius:4px}.bar{height:5px;border-radius:3px;background:#cbd5e1;flex:none}.hd{height:9px;border-radius:3px;background:#94a3b8;flex:none}.img{background-color:#e2e8f0;background-image:linear-gradient(to top right,transparent calc(50% - .75px),#cbd5e1 calc(50% - .75px),#cbd5e1 calc(50% + .75px),transparent calc(50% + .75px)),linear-gradient(to top left,transparent calc(50% - .75px),#cbd5e1 calc(50% - .75px),#cbd5e1 calc(50% + .75px),transparent calc(50% + .75px));border-radius:4px}.btn{height:12px;width:34px;border-radius:999px;background:#64748b;flex:none}.btno{height:12px;width:34px;border-radius:999px;border:1.5px solid #64748b;flex:none}.ac{background:#6366f1}.acb{border-color:#6366f1}.row{display:flex;gap:6px;align-items:center}.col{display:flex;flex-direction:column;gap:5px}.f1{flex:1;min-width:0}.c{align-items:center;text-align:center}.lbl{font-size:9px;font-weight:600;color:#64748b;line-height:1}.tier{position:absolute;top:5px;right:5px;z-index:9;font-size:8px;font-weight:700;letter-spacing:.06em;text-transform:uppercase;color:#4f46e5;background:#eef2ff;border-radius:999px;padding:2px 6px;line-height:1}@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}.si{animation:aiditor-motion-scale-in-si 2.6s ease-out infinite}@keyframes aiditor-motion-scale-in-si{0%,15%{opacity:0;transform:scale(.88)}55%,100%{opacity:1;transform:none}}}</style><div class="sf col si" style="padding:5px;width:46%"><div class="img" style="height:28px"></div><div class="bar" style="width:70%"></div><div class="bar" style="width:45%"></div></div></div>'
+  - id: jay-motion:stagger
+    title: Staggered reveal
+    category: Motion
+    subCategory: Entrances
+    pluginName: aiditor-motion
+    packageName: "@jay-framework/aiditor-motion"
+    interaction:
+      mode: stage-place
+      stagePromptTemplate: |
+        Apply the "Staggered reveal" motion effect to the element at this marker location, adapted to the site's design system.
+    prompt: |
+      Apply the "Staggered reveal" motion effect to the element at the marker location on the page.
+      Tier: Advanced — the preview is an inspiration, not a spec.
+      What it is: Items in a group (cards, list rows, logos) appear one after another instead of all at once.
+      Structure: Apply the fade-up reveal to each child with an increasing delay: a --i custom property per item (style="--i: 2") and animation-delay: calc(var(--i) * 80ms). For scroll-driven, offset animation-range per item instead.
+      Reference sketch (structure and the key technique only — style it with the site's tokens):
+      ```html
+      <ul class="stagger"><li style="--i:0">…</li><li style="--i:1">…</li><li style="--i:2">…</li></ul>
+      <style>.stagger>*{animation:fade-up .5s ease-out both;animation-delay:calc(var(--i)*80ms)}</style>
+      ```
+      Adapt to this site: the Add Menu preview is a looping skeleton — do not copy its grey boxes, colors, sizes or fonts. Style it with the tokens in the nearest DESIGN.md (colors, typography, spacing, rounded, animations, breakpoints) and reuse components from agent-kit/design-system-index.yaml (buttons, cards, inputs, icons) where they fit. With no DESIGN.md, match the surrounding sections of the page. Use real-sounding content that fits the page. Keep the rest of the page unchanged.
+      Read agent-kit/aiditor/skills/aiditor-motion/guide.md for the full Motion rules.
+    presentation:
+      type: html-fragment
+      html: '<div class="am-preview am-preview--aiditor-motion-stagger"><style>@scope (.am-preview--aiditor-motion-stagger){:scope{position:relative;display:flex;align-items:center;justify-content:center;width:100%;height:100%;min-height:96px;padding:10px;box-sizing:border-box;overflow:hidden;background:#f8fafc;font-family:system-ui,sans-serif;color:#475569}*{box-sizing:border-box}.sf{background:#fff;border:1.5px solid #cbd5e1;border-radius:6px}.wf{border:1.5px dashed #94a3b8;border-radius:4px}.bar{height:5px;border-radius:3px;background:#cbd5e1;flex:none}.hd{height:9px;border-radius:3px;background:#94a3b8;flex:none}.img{background-color:#e2e8f0;background-image:linear-gradient(to top right,transparent calc(50% - .75px),#cbd5e1 calc(50% - .75px),#cbd5e1 calc(50% + .75px),transparent calc(50% + .75px)),linear-gradient(to top left,transparent calc(50% - .75px),#cbd5e1 calc(50% - .75px),#cbd5e1 calc(50% + .75px),transparent calc(50% + .75px));border-radius:4px}.btn{height:12px;width:34px;border-radius:999px;background:#64748b;flex:none}.btno{height:12px;width:34px;border-radius:999px;border:1.5px solid #64748b;flex:none}.ac{background:#6366f1}.acb{border-color:#6366f1}.row{display:flex;gap:6px;align-items:center}.col{display:flex;flex-direction:column;gap:5px}.f1{flex:1;min-width:0}.c{align-items:center;text-align:center}.lbl{font-size:9px;font-weight:600;color:#64748b;line-height:1}.tier{position:absolute;top:5px;right:5px;z-index:9;font-size:8px;font-weight:700;letter-spacing:.06em;text-transform:uppercase;color:#4f46e5;background:#eef2ff;border-radius:999px;padding:2px 6px;line-height:1}@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}.st{animation:aiditor-motion-stagger-st 3s ease-out infinite}@keyframes aiditor-motion-stagger-st{0%,10%{opacity:0;transform:translateY(14px)}40%,100%{opacity:1;transform:none}}.d1{animation-delay:.25s}.d2{animation-delay:.5s}}</style><span class="tier">Adv</span><div class="row" style="gap:6px;width:90%"><div class="sf col st" style="padding:5px;flex:1"><div class="img" style="height:28px"></div><div class="bar" style="width:70%"></div><div class="bar" style="width:45%"></div></div><div class="sf col st d1" style="padding:5px;flex:1"><div class="img" style="height:28px"></div><div class="bar" style="width:70%"></div><div class="bar" style="width:45%"></div></div><div class="sf col st d2" style="padding:5px;flex:1"><div class="img" style="height:28px"></div><div class="bar" style="width:70%"></div><div class="bar" style="width:45%"></div></div></div></div>'
+  - id: jay-motion:wipe-reveal
+    title: Wipe reveal
+    category: Motion
+    subCategory: Entrances
+    pluginName: aiditor-motion
+    packageName: "@jay-framework/aiditor-motion"
+    interaction:
+      mode: stage-place
+      stagePromptTemplate: |
+        Apply the "Wipe reveal" motion effect to the element at this marker location, adapted to the site's design system.
+    prompt: |
+      Apply the "Wipe reveal" motion effect to the element at the marker location on the page.
+      Tier: Designed — the preview is an inspiration, not a spec.
+      What it is: An image or block is uncovered by a sweeping mask, like a curtain pulled sideways — editorial and portfolio feel.
+      Structure: Animate clip-path: inset(0 100% 0 0) → inset(0 0 0 0) as the element enters view; optional slight scale-down of the image inside for depth.
+      Adapt to this site: the Add Menu preview is a looping skeleton — do not copy its grey boxes, colors, sizes or fonts. Style it with the tokens in the nearest DESIGN.md (colors, typography, spacing, rounded, animations, breakpoints) and reuse components from agent-kit/design-system-index.yaml (buttons, cards, inputs, icons) where they fit. With no DESIGN.md, match the surrounding sections of the page. Use real-sounding content that fits the page. Keep the rest of the page unchanged.
+      Read agent-kit/aiditor/skills/aiditor-motion/guide.md for the full Motion rules.
+    presentation:
+      type: html-fragment
+      html: '<div class="am-preview am-preview--aiditor-motion-wipe-reveal"><style>@scope (.am-preview--aiditor-motion-wipe-reveal){:scope{position:relative;display:flex;align-items:center;justify-content:center;width:100%;height:100%;min-height:96px;padding:10px;box-sizing:border-box;overflow:hidden;background:#f8fafc;font-family:system-ui,sans-serif;color:#475569}*{box-sizing:border-box}.sf{background:#fff;border:1.5px solid #cbd5e1;border-radius:6px}.wf{border:1.5px dashed #94a3b8;border-radius:4px}.bar{height:5px;border-radius:3px;background:#cbd5e1;flex:none}.hd{height:9px;border-radius:3px;background:#94a3b8;flex:none}.img{background-color:#e2e8f0;background-image:linear-gradient(to top right,transparent calc(50% - .75px),#cbd5e1 calc(50% - .75px),#cbd5e1 calc(50% + .75px),transparent calc(50% + .75px)),linear-gradient(to top left,transparent calc(50% - .75px),#cbd5e1 calc(50% - .75px),#cbd5e1 calc(50% + .75px),transparent calc(50% + .75px));border-radius:4px}.btn{height:12px;width:34px;border-radius:999px;background:#64748b;flex:none}.btno{height:12px;width:34px;border-radius:999px;border:1.5px solid #64748b;flex:none}.ac{background:#6366f1}.acb{border-color:#6366f1}.row{display:flex;gap:6px;align-items:center}.col{display:flex;flex-direction:column;gap:5px}.f1{flex:1;min-width:0}.c{align-items:center;text-align:center}.lbl{font-size:9px;font-weight:600;color:#64748b;line-height:1}.tier{position:absolute;top:5px;right:5px;z-index:9;font-size:8px;font-weight:700;letter-spacing:.06em;text-transform:uppercase;color:#4f46e5;background:#eef2ff;border-radius:999px;padding:2px 6px;line-height:1}@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}.wr{animation:aiditor-motion-wipe-reveal-wr 2.8s cubic-bezier(.7,0,.2,1) infinite}@keyframes aiditor-motion-wipe-reveal-wr{0%,10%{clip-path:inset(0 100% 0 0)}55%,100%{clip-path:inset(0 0 0 0)}}}</style><span class="tier">✦ Designed</span><div class="img wr" style="width:70%;height:70%"></div></div>'
+  - id: jay-motion:blur-in
+    title: Blur in
+    category: Motion
+    subCategory: Entrances
+    pluginName: aiditor-motion
+    packageName: "@jay-framework/aiditor-motion"
+    interaction:
+      mode: stage-place
+      stagePromptTemplate: |
+        Apply the "Blur in" motion effect to the element at this marker location, adapted to the site's design system.
+    prompt: |
+      Apply the "Blur in" motion effect to the element at the marker location on the page.
+      Tier: Designed — the preview is an inspiration, not a spec.
+      What it is: The element comes into focus — from blurred and transparent to sharp — a soft, premium entrance for heroes and images.
+      Structure: Keyframes from filter: blur(12px) and opacity 0 to blur(0) and opacity 1; keep blur modest for performance.
+      Adapt to this site: the Add Menu preview is a looping skeleton — do not copy its grey boxes, colors, sizes or fonts. Style it with the tokens in the nearest DESIGN.md (colors, typography, spacing, rounded, animations, breakpoints) and reuse components from agent-kit/design-system-index.yaml (buttons, cards, inputs, icons) where they fit. With no DESIGN.md, match the surrounding sections of the page. Use real-sounding content that fits the page. Keep the rest of the page unchanged.
+      Read agent-kit/aiditor/skills/aiditor-motion/guide.md for the full Motion rules.
+    presentation:
+      type: html-fragment
+      html: '<div class="am-preview am-preview--aiditor-motion-blur-in"><style>@scope (.am-preview--aiditor-motion-blur-in){:scope{position:relative;display:flex;align-items:center;justify-content:center;width:100%;height:100%;min-height:96px;padding:10px;box-sizing:border-box;overflow:hidden;background:#f8fafc;font-family:system-ui,sans-serif;color:#475569}*{box-sizing:border-box}.sf{background:#fff;border:1.5px solid #cbd5e1;border-radius:6px}.wf{border:1.5px dashed #94a3b8;border-radius:4px}.bar{height:5px;border-radius:3px;background:#cbd5e1;flex:none}.hd{height:9px;border-radius:3px;background:#94a3b8;flex:none}.img{background-color:#e2e8f0;background-image:linear-gradient(to top right,transparent calc(50% - .75px),#cbd5e1 calc(50% - .75px),#cbd5e1 calc(50% + .75px),transparent calc(50% + .75px)),linear-gradient(to top left,transparent calc(50% - .75px),#cbd5e1 calc(50% - .75px),#cbd5e1 calc(50% + .75px),transparent calc(50% + .75px));border-radius:4px}.btn{height:12px;width:34px;border-radius:999px;background:#64748b;flex:none}.btno{height:12px;width:34px;border-radius:999px;border:1.5px solid #64748b;flex:none}.ac{background:#6366f1}.acb{border-color:#6366f1}.row{display:flex;gap:6px;align-items:center}.col{display:flex;flex-direction:column;gap:5px}.f1{flex:1;min-width:0}.c{align-items:center;text-align:center}.lbl{font-size:9px;font-weight:600;color:#64748b;line-height:1}.tier{position:absolute;top:5px;right:5px;z-index:9;font-size:8px;font-weight:700;letter-spacing:.06em;text-transform:uppercase;color:#4f46e5;background:#eef2ff;border-radius:999px;padding:2px 6px;line-height:1}@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}.bi{animation:aiditor-motion-blur-in-bi 2.6s ease-out infinite}@keyframes aiditor-motion-blur-in-bi{0%,10%{filter:blur(8px);opacity:0}55%,100%{filter:blur(0);opacity:1}}}</style><span class="tier">✦ Designed</span><div class="col bi" style="width:62%;gap:6px"><div class="hd" style="height:12px;width:85%"></div><div class="hd" style="height:12px;width:60%"></div><div class="bar" style="width:75%"></div></div></div>'
+  - id: jay-motion:progress-bar
+    title: Reading progress bar
+    category: Motion
+    subCategory: Scroll
+    pluginName: aiditor-motion
+    packageName: "@jay-framework/aiditor-motion"
+    interaction:
+      mode: stage-place
+      stagePromptTemplate: |
+        Add a "Reading progress bar" scroll indicator at this marker location, adapted to the site's design system.
+    prompt: |
+      Add a "Reading progress bar" scroll indicator at the marker location on the page.
+      Tier: Basic — the preview is an inspiration, not a spec.
+      What it is: A thin bar fixed at the top of the page that fills as the reader scrolls through the article.
+      Structure: A fixed, full-width element (accent color, 3–4px) with transform-origin: left; animation: grow linear; animation-timeline: scroll(root) scaling X from 0 to 1. Hidden where scroll timelines are unsupported (or small component fallback).
+      Accessibility: Decorative: aria-hidden="true".
+      Reference sketch (structure and the key technique only — style it with the site's tokens):
+      ```html
+      <div class="read-progress" aria-hidden="true"></div>
+      <style>.read-progress{position:fixed;inset:0 0 auto;height:4px;transform-origin:left;scale:0 1;background:var(--accent)}
+      @supports (animation-timeline: scroll()){.read-progress{animation:grow linear both;animation-timeline:scroll(root)}}
+      @keyframes grow{to{scale:1 1}}</style>
+      ```
+      Adapt to this site: the Add Menu preview is a looping skeleton — do not copy its grey boxes, colors, sizes or fonts. Style it with the tokens in the nearest DESIGN.md (colors, typography, spacing, rounded, animations, breakpoints) and reuse components from agent-kit/design-system-index.yaml (buttons, cards, inputs, icons) where they fit. With no DESIGN.md, match the surrounding sections of the page. Use real-sounding content that fits the page. Keep the rest of the page unchanged.
+      Read agent-kit/aiditor/skills/aiditor-motion/guide.md for the full Motion rules.
+    presentation:
+      type: html-fragment
+      html: '<div class="am-preview am-preview--aiditor-motion-progress-bar"><style>@scope (.am-preview--aiditor-motion-progress-bar){:scope{position:relative;display:flex;align-items:center;justify-content:center;width:100%;height:100%;min-height:96px;padding:10px;box-sizing:border-box;overflow:hidden;background:#f8fafc;font-family:system-ui,sans-serif;color:#475569}*{box-sizing:border-box}.sf{background:#fff;border:1.5px solid #cbd5e1;border-radius:6px}.wf{border:1.5px dashed #94a3b8;border-radius:4px}.bar{height:5px;border-radius:3px;background:#cbd5e1;flex:none}.hd{height:9px;border-radius:3px;background:#94a3b8;flex:none}.img{background-color:#e2e8f0;background-image:linear-gradient(to top right,transparent calc(50% - .75px),#cbd5e1 calc(50% - .75px),#cbd5e1 calc(50% + .75px),transparent calc(50% + .75px)),linear-gradient(to top left,transparent calc(50% - .75px),#cbd5e1 calc(50% - .75px),#cbd5e1 calc(50% + .75px),transparent calc(50% + .75px));border-radius:4px}.btn{height:12px;width:34px;border-radius:999px;background:#64748b;flex:none}.btno{height:12px;width:34px;border-radius:999px;border:1.5px solid #64748b;flex:none}.ac{background:#6366f1}.acb{border-color:#6366f1}.row{display:flex;gap:6px;align-items:center}.col{display:flex;flex-direction:column;gap:5px}.f1{flex:1;min-width:0}.c{align-items:center;text-align:center}.lbl{font-size:9px;font-weight:600;color:#64748b;line-height:1}.tier{position:absolute;top:5px;right:5px;z-index:9;font-size:8px;font-weight:700;letter-spacing:.06em;text-transform:uppercase;color:#4f46e5;background:#eef2ff;border-radius:999px;padding:2px 6px;line-height:1}@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}.pb{animation:aiditor-motion-progress-bar-pb 3s linear infinite}@keyframes aiditor-motion-progress-bar-pb{0%{transform:scaleX(0)}90%,100%{transform:scaleX(1)}}}</style><div class="sf col" style="width:74%;height:82%;padding:0;overflow:hidden"><div class="ac pb" style="height:4px;transform-origin:left"></div><div class="col" style="padding:8px"><div class="hd" style="width:60%"></div><div class="bar"></div><div class="bar" style="width:85%"></div><div class="bar"></div><div class="bar" style="width:70%"></div></div></div></div>'
+  - id: jay-motion:parallax
+    title: Parallax layers
+    category: Motion
+    subCategory: Scroll
+    pluginName: aiditor-motion
+    packageName: "@jay-framework/aiditor-motion"
+    interaction:
+      mode: stage-place
+      stagePromptTemplate: |
+        Apply the "Parallax layers" motion effect to the element at this marker location, adapted to the site's design system.
+    prompt: |
+      Apply the "Parallax layers" motion effect to the element at the marker location on the page.
+      Tier: Advanced — the preview is an inspiration, not a spec.
+      What it is: Background and foreground layers move at different speeds while scrolling, adding depth to a hero or image band.
+      Structure: Layers inside an overflow-hidden section; each layer translates on Y via a view() timeline with a different distance (background slow, foreground faster). Keep distances small (≤ 15% of height).
+      Adapt to this site: the Add Menu preview is a looping skeleton — do not copy its grey boxes, colors, sizes or fonts. Style it with the tokens in the nearest DESIGN.md (colors, typography, spacing, rounded, animations, breakpoints) and reuse components from agent-kit/design-system-index.yaml (buttons, cards, inputs, icons) where they fit. With no DESIGN.md, match the surrounding sections of the page. Use real-sounding content that fits the page. Keep the rest of the page unchanged.
+      Read agent-kit/aiditor/skills/aiditor-motion/guide.md for the full Motion rules.
+    presentation:
+      type: html-fragment
+      html: '<div class="am-preview am-preview--aiditor-motion-parallax"><style>@scope (.am-preview--aiditor-motion-parallax){:scope{position:relative;display:flex;align-items:center;justify-content:center;width:100%;height:100%;min-height:96px;padding:10px;box-sizing:border-box;overflow:hidden;background:#f8fafc;font-family:system-ui,sans-serif;color:#475569}*{box-sizing:border-box}.sf{background:#fff;border:1.5px solid #cbd5e1;border-radius:6px}.wf{border:1.5px dashed #94a3b8;border-radius:4px}.bar{height:5px;border-radius:3px;background:#cbd5e1;flex:none}.hd{height:9px;border-radius:3px;background:#94a3b8;flex:none}.img{background-color:#e2e8f0;background-image:linear-gradient(to top right,transparent calc(50% - .75px),#cbd5e1 calc(50% - .75px),#cbd5e1 calc(50% + .75px),transparent calc(50% + .75px)),linear-gradient(to top left,transparent calc(50% - .75px),#cbd5e1 calc(50% - .75px),#cbd5e1 calc(50% + .75px),transparent calc(50% + .75px));border-radius:4px}.btn{height:12px;width:34px;border-radius:999px;background:#64748b;flex:none}.btno{height:12px;width:34px;border-radius:999px;border:1.5px solid #64748b;flex:none}.ac{background:#6366f1}.acb{border-color:#6366f1}.row{display:flex;gap:6px;align-items:center}.col{display:flex;flex-direction:column;gap:5px}.f1{flex:1;min-width:0}.c{align-items:center;text-align:center}.lbl{font-size:9px;font-weight:600;color:#64748b;line-height:1}.tier{position:absolute;top:5px;right:5px;z-index:9;font-size:8px;font-weight:700;letter-spacing:.06em;text-transform:uppercase;color:#4f46e5;background:#eef2ff;border-radius:999px;padding:2px 6px;line-height:1}@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}.pl1{animation:aiditor-motion-parallax-pl1 3s ease-in-out infinite}@keyframes aiditor-motion-parallax-pl1{0%,100%{transform:translateY(8px)}50%{transform:translateY(-8px)}}.pl2{animation:aiditor-motion-parallax-pl2 3s ease-in-out infinite}@keyframes aiditor-motion-parallax-pl2{0%,100%{transform:translateY(-14px)}50%{transform:translateY(14px)}}}</style><span class="tier">Adv</span><div style="position:relative;width:78%;height:78%;overflow:hidden;border-radius:6px;background:#e2e8f0"><div class="pl1" style="position:absolute;left:-5%;right:-5%;bottom:18%;height:45%;background:#cbd5e1;clip-path:polygon(0 100%,25% 30%,45% 70%,70% 10%,100% 80%,100% 100%)"></div><div class="pl2 col" style="position:absolute;left:12%;top:28%;width:45%"><div class="hd" style="height:11px;background:#64748b"></div><div class="bar" style="width:70%;background:#94a3b8"></div></div></div></div>'
+  - id: jay-motion:image-zoom-scroll
+    title: Image zoom on scroll
+    category: Motion
+    subCategory: Scroll
+    pluginName: aiditor-motion
+    packageName: "@jay-framework/aiditor-motion"
+    interaction:
+      mode: stage-place
+      stagePromptTemplate: |
+        Apply the "Image zoom on scroll" motion effect to the element at this marker location, adapted to the site's design system.
+    prompt: |
+      Apply the "Image zoom on scroll" motion effect to the element at the marker location on the page.
+      Tier: Advanced — the preview is an inspiration, not a spec.
+      What it is: A large image slowly scales up (or down) as it passes through the viewport, inside a fixed frame.
+      Structure: Frame with overflow: hidden; the img animates scale 1 → 1.15 with animation-timeline: view(); animation-range: cover.
+      Adapt to this site: the Add Menu preview is a looping skeleton — do not copy its grey boxes, colors, sizes or fonts. Style it with the tokens in the nearest DESIGN.md (colors, typography, spacing, rounded, animations, breakpoints) and reuse components from agent-kit/design-system-index.yaml (buttons, cards, inputs, icons) where they fit. With no DESIGN.md, match the surrounding sections of the page. Use real-sounding content that fits the page. Keep the rest of the page unchanged.
+      Read agent-kit/aiditor/skills/aiditor-motion/guide.md for the full Motion rules.
+    presentation:
+      type: html-fragment
+      html: '<div class="am-preview am-preview--aiditor-motion-image-zoom-scroll"><style>@scope (.am-preview--aiditor-motion-image-zoom-scroll){:scope{position:relative;display:flex;align-items:center;justify-content:center;width:100%;height:100%;min-height:96px;padding:10px;box-sizing:border-box;overflow:hidden;background:#f8fafc;font-family:system-ui,sans-serif;color:#475569}*{box-sizing:border-box}.sf{background:#fff;border:1.5px solid #cbd5e1;border-radius:6px}.wf{border:1.5px dashed #94a3b8;border-radius:4px}.bar{height:5px;border-radius:3px;background:#cbd5e1;flex:none}.hd{height:9px;border-radius:3px;background:#94a3b8;flex:none}.img{background-color:#e2e8f0;background-image:linear-gradient(to top right,transparent calc(50% - .75px),#cbd5e1 calc(50% - .75px),#cbd5e1 calc(50% + .75px),transparent calc(50% + .75px)),linear-gradient(to top left,transparent calc(50% - .75px),#cbd5e1 calc(50% - .75px),#cbd5e1 calc(50% + .75px),transparent calc(50% + .75px));border-radius:4px}.btn{height:12px;width:34px;border-radius:999px;background:#64748b;flex:none}.btno{height:12px;width:34px;border-radius:999px;border:1.5px solid #64748b;flex:none}.ac{background:#6366f1}.acb{border-color:#6366f1}.row{display:flex;gap:6px;align-items:center}.col{display:flex;flex-direction:column;gap:5px}.f1{flex:1;min-width:0}.c{align-items:center;text-align:center}.lbl{font-size:9px;font-weight:600;color:#64748b;line-height:1}.tier{position:absolute;top:5px;right:5px;z-index:9;font-size:8px;font-weight:700;letter-spacing:.06em;text-transform:uppercase;color:#4f46e5;background:#eef2ff;border-radius:999px;padding:2px 6px;line-height:1}@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}.zs{animation:aiditor-motion-image-zoom-scroll-zs 3.2s ease-in-out infinite}@keyframes aiditor-motion-image-zoom-scroll-zs{0%,100%{transform:scale(1)}50%{transform:scale(1.2)}}}</style><span class="tier">Adv</span><div style="width:70%;height:72%;overflow:hidden;border-radius:6px;border:1.5px solid #cbd5e1"><div class="img zs" style="width:100%;height:100%;border-radius:0"></div></div></div>'
+  - id: jay-motion:stacking-cards
+    title: Stacking cards
+    category: Motion
+    subCategory: Scroll
+    pluginName: aiditor-motion
+    packageName: "@jay-framework/aiditor-motion"
+    interaction:
+      mode: stage-place
+      stagePromptTemplate: |
+        Apply the "Stacking cards" motion effect to the element at this marker location, adapted to the site's design system.
+    prompt: |
+      Apply the "Stacking cards" motion effect to the element at the marker location on the page.
+      Tier: Designed — the preview is an inspiration, not a spec.
+      What it is: Cards pin to the top one after another as you scroll, stacking on top of each other while the ones underneath shrink slightly.
+      Structure: A list where each card is position: sticky with an increasing top offset (calc(header + var(--i) * 12px)); cards underneath scale down slightly via a view() timeline. Plain list on mobile or without support.
+      Adapt to this site: the Add Menu preview is a looping skeleton — do not copy its grey boxes, colors, sizes or fonts. Style it with the tokens in the nearest DESIGN.md (colors, typography, spacing, rounded, animations, breakpoints) and reuse components from agent-kit/design-system-index.yaml (buttons, cards, inputs, icons) where they fit. With no DESIGN.md, match the surrounding sections of the page. Use real-sounding content that fits the page. Keep the rest of the page unchanged.
+      Read agent-kit/aiditor/skills/aiditor-motion/guide.md for the full Motion rules.
+    presentation:
+      type: html-fragment
+      html: '<div class="am-preview am-preview--aiditor-motion-stacking-cards"><style>@scope (.am-preview--aiditor-motion-stacking-cards){:scope{position:relative;display:flex;align-items:center;justify-content:center;width:100%;height:100%;min-height:96px;padding:10px;box-sizing:border-box;overflow:hidden;background:#f8fafc;font-family:system-ui,sans-serif;color:#475569}*{box-sizing:border-box}.sf{background:#fff;border:1.5px solid #cbd5e1;border-radius:6px}.wf{border:1.5px dashed #94a3b8;border-radius:4px}.bar{height:5px;border-radius:3px;background:#cbd5e1;flex:none}.hd{height:9px;border-radius:3px;background:#94a3b8;flex:none}.img{background-color:#e2e8f0;background-image:linear-gradient(to top right,transparent calc(50% - .75px),#cbd5e1 calc(50% - .75px),#cbd5e1 calc(50% + .75px),transparent calc(50% + .75px)),linear-gradient(to top left,transparent calc(50% - .75px),#cbd5e1 calc(50% - .75px),#cbd5e1 calc(50% + .75px),transparent calc(50% + .75px));border-radius:4px}.btn{height:12px;width:34px;border-radius:999px;background:#64748b;flex:none}.btno{height:12px;width:34px;border-radius:999px;border:1.5px solid #64748b;flex:none}.ac{background:#6366f1}.acb{border-color:#6366f1}.row{display:flex;gap:6px;align-items:center}.col{display:flex;flex-direction:column;gap:5px}.f1{flex:1;min-width:0}.c{align-items:center;text-align:center}.lbl{font-size:9px;font-weight:600;color:#64748b;line-height:1}.tier{position:absolute;top:5px;right:5px;z-index:9;font-size:8px;font-weight:700;letter-spacing:.06em;text-transform:uppercase;color:#4f46e5;background:#eef2ff;border-radius:999px;padding:2px 6px;line-height:1}@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}.sc2{animation:aiditor-motion-stacking-cards-sc2 3.6s cubic-bezier(.3,0,.2,1) infinite}@keyframes aiditor-motion-stacking-cards-sc2{0%,25%{transform:translateY(46px)}55%,100%{transform:none}}.sc3{animation:aiditor-motion-stacking-cards-sc3 3.6s cubic-bezier(.3,0,.2,1) infinite}@keyframes aiditor-motion-stacking-cards-sc3{0%,50%{transform:translateY(52px)}85%,100%{transform:none}}.sk{position:absolute;left:0;right:0;height:84px;padding:8px}}</style><span class="tier">✦ Designed</span><div style="position:relative;width:44%;height:118px"><div class="sf sk row " style="top:0px;transform:scale(0.92);gap:8px;align-items:stretch;box-shadow:0 -2px 8px rgba(15,23,42,.08)"><div class="img" style="width:40%"></div><div class="col f1"><div class="hd" style="width:70%"></div><div class="bar"></div><div class="bar" style="width:60%"></div></div></div><div class="sf sk row sc2" style="top:12px;transform:scale(0.96);gap:8px;align-items:stretch;box-shadow:0 -2px 8px rgba(15,23,42,.08)"><div class="img" style="width:40%"></div><div class="col f1"><div class="hd" style="width:70%"></div><div class="bar"></div><div class="bar" style="width:60%"></div></div></div><div class="sf sk row sc3" style="top:24px;;gap:8px;align-items:stretch;box-shadow:0 -2px 8px rgba(15,23,42,.08)"><div class="img" style="width:40%"></div><div class="col f1"><div class="hd" style="width:70%"></div><div class="bar"></div><div class="bar" style="width:60%"></div></div></div></div></div>'
+    browse:
+      size: large
+  - id: jay-motion:hover-lift
+    title: Lift on hover
+    category: Motion
+    subCategory: Hover
+    pluginName: aiditor-motion
+    packageName: "@jay-framework/aiditor-motion"
+    interaction:
+      mode: stage-place
+      stagePromptTemplate: |
+        Apply the "Lift on hover" motion effect to the element at this marker location, adapted to the site's design system.
+    prompt: |
+      Apply the "Lift on hover" motion effect to the element at the marker location on the page.
+      Tier: Basic — the preview is an inspiration, not a spec.
+      What it is: Interactive cards rise slightly and their shadow deepens on hover and keyboard focus.
+      Structure: transition on transform and box-shadow; :hover and :focus-within → translateY(-4px) and the next elevation level.
+      Adapt to this site: the Add Menu preview is a looping skeleton — do not copy its grey boxes, colors, sizes or fonts. Style it with the tokens in the nearest DESIGN.md (colors, typography, spacing, rounded, animations, breakpoints) and reuse components from agent-kit/design-system-index.yaml (buttons, cards, inputs, icons) where they fit. With no DESIGN.md, match the surrounding sections of the page. Use real-sounding content that fits the page. Keep the rest of the page unchanged.
+      Read agent-kit/aiditor/skills/aiditor-motion/guide.md for the full Motion rules.
+    presentation:
+      type: html-fragment
+      html: '<div class="am-preview am-preview--aiditor-motion-hover-lift"><style>@scope (.am-preview--aiditor-motion-hover-lift){:scope{position:relative;display:flex;align-items:center;justify-content:center;width:100%;height:100%;min-height:96px;padding:10px;box-sizing:border-box;overflow:hidden;background:#f8fafc;font-family:system-ui,sans-serif;color:#475569}*{box-sizing:border-box}.sf{background:#fff;border:1.5px solid #cbd5e1;border-radius:6px}.wf{border:1.5px dashed #94a3b8;border-radius:4px}.bar{height:5px;border-radius:3px;background:#cbd5e1;flex:none}.hd{height:9px;border-radius:3px;background:#94a3b8;flex:none}.img{background-color:#e2e8f0;background-image:linear-gradient(to top right,transparent calc(50% - .75px),#cbd5e1 calc(50% - .75px),#cbd5e1 calc(50% + .75px),transparent calc(50% + .75px)),linear-gradient(to top left,transparent calc(50% - .75px),#cbd5e1 calc(50% - .75px),#cbd5e1 calc(50% + .75px),transparent calc(50% + .75px));border-radius:4px}.btn{height:12px;width:34px;border-radius:999px;background:#64748b;flex:none}.btno{height:12px;width:34px;border-radius:999px;border:1.5px solid #64748b;flex:none}.ac{background:#6366f1}.acb{border-color:#6366f1}.row{display:flex;gap:6px;align-items:center}.col{display:flex;flex-direction:column;gap:5px}.f1{flex:1;min-width:0}.c{align-items:center;text-align:center}.lbl{font-size:9px;font-weight:600;color:#64748b;line-height:1}.tier{position:absolute;top:5px;right:5px;z-index:9;font-size:8px;font-weight:700;letter-spacing:.06em;text-transform:uppercase;color:#4f46e5;background:#eef2ff;border-radius:999px;padding:2px 6px;line-height:1}@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}.lf{animation:aiditor-motion-hover-lift-lf 2.6s ease infinite}@keyframes aiditor-motion-hover-lift-lf{0%,30%,100%{transform:none;box-shadow:0 1px 2px rgba(15,23,42,.08)}50%,80%{transform:translateY(-6px);box-shadow:0 12px 22px rgba(15,23,42,.16)}}}</style><div class="sf col lf" style="padding:5px;width:44%"><div class="img" style="height:28px"></div><div class="bar" style="width:70%"></div><div class="bar" style="width:45%"></div></div></div>'
+  - id: jay-motion:underline-grow
+    title: Underline grow
+    category: Motion
+    subCategory: Hover
+    pluginName: aiditor-motion
+    packageName: "@jay-framework/aiditor-motion"
+    interaction:
+      mode: stage-place
+      stagePromptTemplate: |
+        Apply the "Underline grow" motion effect to the element at this marker location, adapted to the site's design system.
+    prompt: |
+      Apply the "Underline grow" motion effect to the element at the marker location on the page.
+      Tier: Basic — the preview is an inspiration, not a spec.
+      What it is: A link's underline draws in from left to right on hover/focus.
+      Structure: No text-decoration; background-image: linear-gradient(currentColor, currentColor) with background-size 0% 2px → 100% 2px, background-position: 0 100%, transition on background-size.
+      Adapt to this site: the Add Menu preview is a looping skeleton — do not copy its grey boxes, colors, sizes or fonts. Style it with the tokens in the nearest DESIGN.md (colors, typography, spacing, rounded, animations, breakpoints) and reuse components from agent-kit/design-system-index.yaml (buttons, cards, inputs, icons) where they fit. With no DESIGN.md, match the surrounding sections of the page. Use real-sounding content that fits the page. Keep the rest of the page unchanged.
+      Read agent-kit/aiditor/skills/aiditor-motion/guide.md for the full Motion rules.
+    presentation:
+      type: html-fragment
+      html: '<div class="am-preview am-preview--aiditor-motion-underline-grow"><style>@scope (.am-preview--aiditor-motion-underline-grow){:scope{position:relative;display:flex;align-items:center;justify-content:center;width:100%;height:100%;min-height:96px;padding:10px;box-sizing:border-box;overflow:hidden;background:#f8fafc;font-family:system-ui,sans-serif;color:#475569}*{box-sizing:border-box}.sf{background:#fff;border:1.5px solid #cbd5e1;border-radius:6px}.wf{border:1.5px dashed #94a3b8;border-radius:4px}.bar{height:5px;border-radius:3px;background:#cbd5e1;flex:none}.hd{height:9px;border-radius:3px;background:#94a3b8;flex:none}.img{background-color:#e2e8f0;background-image:linear-gradient(to top right,transparent calc(50% - .75px),#cbd5e1 calc(50% - .75px),#cbd5e1 calc(50% + .75px),transparent calc(50% + .75px)),linear-gradient(to top left,transparent calc(50% - .75px),#cbd5e1 calc(50% - .75px),#cbd5e1 calc(50% + .75px),transparent calc(50% + .75px));border-radius:4px}.btn{height:12px;width:34px;border-radius:999px;background:#64748b;flex:none}.btno{height:12px;width:34px;border-radius:999px;border:1.5px solid #64748b;flex:none}.ac{background:#6366f1}.acb{border-color:#6366f1}.row{display:flex;gap:6px;align-items:center}.col{display:flex;flex-direction:column;gap:5px}.f1{flex:1;min-width:0}.c{align-items:center;text-align:center}.lbl{font-size:9px;font-weight:600;color:#64748b;line-height:1}.tier{position:absolute;top:5px;right:5px;z-index:9;font-size:8px;font-weight:700;letter-spacing:.06em;text-transform:uppercase;color:#4f46e5;background:#eef2ff;border-radius:999px;padding:2px 6px;line-height:1}@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}.ug{animation:aiditor-motion-underline-grow-ug 2.6s ease infinite}@keyframes aiditor-motion-underline-grow-ug{0%,20%{background-size:0% 2px}55%,85%{background-size:100% 2px}100%{background-size:0% 2px}}.ug{background:linear-gradient(#6366f1,#6366f1) 0 100%/0% 2px no-repeat;padding-bottom:5px}}</style><div class="row" style="gap:12px"><div class="bar" style="width:34px"></div><div class="ug"><div class="bar" style="width:46px;background:#6366f1"></div></div><div class="bar" style="width:34px"></div></div></div>'
+  - id: jay-motion:image-zoom-hover
+    title: Image zoom in frame
+    category: Motion
+    subCategory: Hover
+    pluginName: aiditor-motion
+    packageName: "@jay-framework/aiditor-motion"
+    interaction:
+      mode: stage-place
+      stagePromptTemplate: |
+        Apply the "Image zoom in frame" motion effect to the element at this marker location, adapted to the site's design system.
+    prompt: |
+      Apply the "Image zoom in frame" motion effect to the element at the marker location on the page.
+      Tier: Basic — the preview is an inspiration, not a spec.
+      What it is: On hover, the image inside a card scales up while its frame stays the same size.
+      Structure: Image wrapper with overflow: hidden and the radius; img transition: scale .4s; card:hover img → scale(1.06).
+      Adapt to this site: the Add Menu preview is a looping skeleton — do not copy its grey boxes, colors, sizes or fonts. Style it with the tokens in the nearest DESIGN.md (colors, typography, spacing, rounded, animations, breakpoints) and reuse components from agent-kit/design-system-index.yaml (buttons, cards, inputs, icons) where they fit. With no DESIGN.md, match the surrounding sections of the page. Use real-sounding content that fits the page. Keep the rest of the page unchanged.
+      Read agent-kit/aiditor/skills/aiditor-motion/guide.md for the full Motion rules.
+    presentation:
+      type: html-fragment
+      html: '<div class="am-preview am-preview--aiditor-motion-image-zoom-hover"><style>@scope (.am-preview--aiditor-motion-image-zoom-hover){:scope{position:relative;display:flex;align-items:center;justify-content:center;width:100%;height:100%;min-height:96px;padding:10px;box-sizing:border-box;overflow:hidden;background:#f8fafc;font-family:system-ui,sans-serif;color:#475569}*{box-sizing:border-box}.sf{background:#fff;border:1.5px solid #cbd5e1;border-radius:6px}.wf{border:1.5px dashed #94a3b8;border-radius:4px}.bar{height:5px;border-radius:3px;background:#cbd5e1;flex:none}.hd{height:9px;border-radius:3px;background:#94a3b8;flex:none}.img{background-color:#e2e8f0;background-image:linear-gradient(to top right,transparent calc(50% - .75px),#cbd5e1 calc(50% - .75px),#cbd5e1 calc(50% + .75px),transparent calc(50% + .75px)),linear-gradient(to top left,transparent calc(50% - .75px),#cbd5e1 calc(50% - .75px),#cbd5e1 calc(50% + .75px),transparent calc(50% + .75px));border-radius:4px}.btn{height:12px;width:34px;border-radius:999px;background:#64748b;flex:none}.btno{height:12px;width:34px;border-radius:999px;border:1.5px solid #64748b;flex:none}.ac{background:#6366f1}.acb{border-color:#6366f1}.row{display:flex;gap:6px;align-items:center}.col{display:flex;flex-direction:column;gap:5px}.f1{flex:1;min-width:0}.c{align-items:center;text-align:center}.lbl{font-size:9px;font-weight:600;color:#64748b;line-height:1}.tier{position:absolute;top:5px;right:5px;z-index:9;font-size:8px;font-weight:700;letter-spacing:.06em;text-transform:uppercase;color:#4f46e5;background:#eef2ff;border-radius:999px;padding:2px 6px;line-height:1}@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}.zh{animation:aiditor-motion-image-zoom-hover-zh 2.6s ease infinite}@keyframes aiditor-motion-image-zoom-hover-zh{0%,30%,100%{transform:scale(1)}50%,80%{transform:scale(1.18)}}}</style><div class="sf col" style="width:46%;padding:5px"><div style="height:56px;overflow:hidden;border-radius:4px"><div class="img zh" style="height:100%"></div></div><div class="bar" style="width:70%"></div></div></div>'
+  - id: jay-motion:shine-sweep
+    title: Shine sweep
+    category: Motion
+    subCategory: Hover
+    pluginName: aiditor-motion
+    packageName: "@jay-framework/aiditor-motion"
+    interaction:
+      mode: stage-place
+      stagePromptTemplate: |
+        Apply the "Shine sweep" motion effect to the element at this marker location, adapted to the site's design system.
+    prompt: |
+      Apply the "Shine sweep" motion effect to the element at the marker location on the page.
+      Tier: Designed — the preview is an inspiration, not a spec.
+      What it is: A diagonal streak of light glides across a button or card on hover — a glossy, premium touch for primary CTAs.
+      Structure: overflow: hidden on the element; a ::after with a translucent white linear-gradient, skewed, translating from -100% to 200% on hover.
+      Adapt to this site: the Add Menu preview is a looping skeleton — do not copy its grey boxes, colors, sizes or fonts. Style it with the tokens in the nearest DESIGN.md (colors, typography, spacing, rounded, animations, breakpoints) and reuse components from agent-kit/design-system-index.yaml (buttons, cards, inputs, icons) where they fit. With no DESIGN.md, match the surrounding sections of the page. Use real-sounding content that fits the page. Keep the rest of the page unchanged.
+      Read agent-kit/aiditor/skills/aiditor-motion/guide.md for the full Motion rules.
+    presentation:
+      type: html-fragment
+      html: '<div class="am-preview am-preview--aiditor-motion-shine-sweep"><style>@scope (.am-preview--aiditor-motion-shine-sweep){:scope{position:relative;display:flex;align-items:center;justify-content:center;width:100%;height:100%;min-height:96px;padding:10px;box-sizing:border-box;overflow:hidden;background:#f8fafc;font-family:system-ui,sans-serif;color:#475569}*{box-sizing:border-box}.sf{background:#fff;border:1.5px solid #cbd5e1;border-radius:6px}.wf{border:1.5px dashed #94a3b8;border-radius:4px}.bar{height:5px;border-radius:3px;background:#cbd5e1;flex:none}.hd{height:9px;border-radius:3px;background:#94a3b8;flex:none}.img{background-color:#e2e8f0;background-image:linear-gradient(to top right,transparent calc(50% - .75px),#cbd5e1 calc(50% - .75px),#cbd5e1 calc(50% + .75px),transparent calc(50% + .75px)),linear-gradient(to top left,transparent calc(50% - .75px),#cbd5e1 calc(50% - .75px),#cbd5e1 calc(50% + .75px),transparent calc(50% + .75px));border-radius:4px}.btn{height:12px;width:34px;border-radius:999px;background:#64748b;flex:none}.btno{height:12px;width:34px;border-radius:999px;border:1.5px solid #64748b;flex:none}.ac{background:#6366f1}.acb{border-color:#6366f1}.row{display:flex;gap:6px;align-items:center}.col{display:flex;flex-direction:column;gap:5px}.f1{flex:1;min-width:0}.c{align-items:center;text-align:center}.lbl{font-size:9px;font-weight:600;color:#64748b;line-height:1}.tier{position:absolute;top:5px;right:5px;z-index:9;font-size:8px;font-weight:700;letter-spacing:.06em;text-transform:uppercase;color:#4f46e5;background:#eef2ff;border-radius:999px;padding:2px 6px;line-height:1}@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}.sh{position:relative;overflow:hidden}.sh::after{content:"";position:absolute;top:0;bottom:0;width:40%;left:-60%;background:linear-gradient(90deg,transparent,rgba(255,255,255,.75),transparent);transform:skewX(-20deg);animation:aiditor-motion-shine-sweep-shine 2.4s ease-in-out infinite}@keyframes aiditor-motion-shine-sweep-shine{0%,30%{left:-60%}70%,100%{left:130%}}}</style><span class="tier">✦ Designed</span><div class="sh ac row" style="height:26px;width:70%;border-radius:8px;justify-content:center"><div class="bar" style="width:50%;background:#c7d2fe"></div></div></div>'
+    browse:
+      size: small
+  - id: jay-motion:tilt-card
+    title: 3D tilt card
+    category: Motion
+    subCategory: Hover
+    pluginName: aiditor-motion
+    packageName: "@jay-framework/aiditor-motion"
+    interaction:
+      mode: stage-place
+      stagePromptTemplate: |
+        Apply the "3D tilt card" motion effect to the element at this marker location, adapted to the site's design system.
+    prompt: |
+      Apply the "3D tilt card" motion effect to the element at the marker location on the page.
+      Tier: Designed — the preview is an inspiration, not a spec.
+      What it is: The card tilts toward the pointer in 3D with a moving highlight, then settles back when the pointer leaves.
+      Structure: Parent with perspective; card with transform: rotateX(var(--rx)) rotateY(var(--ry)) and a radial highlight at var(--mx) var(--my). A small component sets the variables from pointermove (refs on the card), throttled with requestAnimationFrame.
+      Behavior: Max tilt ≈ 8–10°; resets on pointerleave; disabled on touch and reduced motion.
+      Adapt to this site: the Add Menu preview is a looping skeleton — do not copy its grey boxes, colors, sizes or fonts. Style it with the tokens in the nearest DESIGN.md (colors, typography, spacing, rounded, animations, breakpoints) and reuse components from agent-kit/design-system-index.yaml (buttons, cards, inputs, icons) where they fit. With no DESIGN.md, match the surrounding sections of the page. Use real-sounding content that fits the page. Keep the rest of the page unchanged.
+      Read agent-kit/aiditor/skills/aiditor-motion/guide.md for the full Motion rules.
+    presentation:
+      type: html-fragment
+      html: '<div class="am-preview am-preview--aiditor-motion-tilt-card"><style>@scope (.am-preview--aiditor-motion-tilt-card){:scope{position:relative;display:flex;align-items:center;justify-content:center;width:100%;height:100%;min-height:96px;padding:10px;box-sizing:border-box;overflow:hidden;background:#f8fafc;font-family:system-ui,sans-serif;color:#475569}*{box-sizing:border-box}.sf{background:#fff;border:1.5px solid #cbd5e1;border-radius:6px}.wf{border:1.5px dashed #94a3b8;border-radius:4px}.bar{height:5px;border-radius:3px;background:#cbd5e1;flex:none}.hd{height:9px;border-radius:3px;background:#94a3b8;flex:none}.img{background-color:#e2e8f0;background-image:linear-gradient(to top right,transparent calc(50% - .75px),#cbd5e1 calc(50% - .75px),#cbd5e1 calc(50% + .75px),transparent calc(50% + .75px)),linear-gradient(to top left,transparent calc(50% - .75px),#cbd5e1 calc(50% - .75px),#cbd5e1 calc(50% + .75px),transparent calc(50% + .75px));border-radius:4px}.btn{height:12px;width:34px;border-radius:999px;background:#64748b;flex:none}.btno{height:12px;width:34px;border-radius:999px;border:1.5px solid #64748b;flex:none}.ac{background:#6366f1}.acb{border-color:#6366f1}.row{display:flex;gap:6px;align-items:center}.col{display:flex;flex-direction:column;gap:5px}.f1{flex:1;min-width:0}.c{align-items:center;text-align:center}.lbl{font-size:9px;font-weight:600;color:#64748b;line-height:1}.tier{position:absolute;top:5px;right:5px;z-index:9;font-size:8px;font-weight:700;letter-spacing:.06em;text-transform:uppercase;color:#4f46e5;background:#eef2ff;border-radius:999px;padding:2px 6px;line-height:1}@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}.tl{animation:aiditor-motion-tilt-card-tilt 3.2s ease-in-out infinite}@keyframes aiditor-motion-tilt-card-tilt{0%,100%{transform:perspective(500px)}25%{transform:perspective(500px) rotateX(8deg) rotateY(-12deg)}75%{transform:perspective(500px) rotateX(-6deg) rotateY(12deg)}}}</style><span class="tier">✦ Designed</span><div class="sf col tl" style="padding:5px;width:44%;box-shadow:0 10px 20px rgba(15,23,42,.14)"><div class="img" style="height:28px"></div><div class="bar" style="width:70%"></div><div class="bar" style="width:45%"></div></div></div>'
+  - id: jay-motion:skeleton-shimmer
+    title: Loading skeleton shimmer
+    category: Motion
+    subCategory: Ambient
+    pluginName: aiditor-motion
+    packageName: "@jay-framework/aiditor-motion"
+    interaction:
+      mode: stage-place
+      stagePromptTemplate: |
+        Add a "Loading skeleton shimmer" loading state at this marker location, adapted to the site's design system.
+    prompt: |
+      Add a "Loading skeleton shimmer" loading state at the marker location on the page.
+      Tier: Basic — the preview is an inspiration, not a spec.
+      What it is: Grey placeholder shapes with a moving shimmer shown while content loads.
+      Structure: Placeholder blocks matching the final layout; a linear-gradient background (base → highlight → base) at 200% size animating background-position. Swap to real content when loaded.
+      Accessibility: Container aria-busy="true" while loading; placeholders aria-hidden.
+      Adapt to this site: the Add Menu preview is a looping skeleton — do not copy its grey boxes, colors, sizes or fonts. Style it with the tokens in the nearest DESIGN.md (colors, typography, spacing, rounded, animations, breakpoints) and reuse components from agent-kit/design-system-index.yaml (buttons, cards, inputs, icons) where they fit. With no DESIGN.md, match the surrounding sections of the page. Use real-sounding content that fits the page. Keep the rest of the page unchanged.
+      Read agent-kit/aiditor/skills/aiditor-motion/guide.md for the full Motion rules.
+    presentation:
+      type: html-fragment
+      html: '<div class="am-preview am-preview--aiditor-motion-skeleton-shimmer"><style>@scope (.am-preview--aiditor-motion-skeleton-shimmer){:scope{position:relative;display:flex;align-items:center;justify-content:center;width:100%;height:100%;min-height:96px;padding:10px;box-sizing:border-box;overflow:hidden;background:#f8fafc;font-family:system-ui,sans-serif;color:#475569}*{box-sizing:border-box}.sf{background:#fff;border:1.5px solid #cbd5e1;border-radius:6px}.wf{border:1.5px dashed #94a3b8;border-radius:4px}.bar{height:5px;border-radius:3px;background:#cbd5e1;flex:none}.hd{height:9px;border-radius:3px;background:#94a3b8;flex:none}.img{background-color:#e2e8f0;background-image:linear-gradient(to top right,transparent calc(50% - .75px),#cbd5e1 calc(50% - .75px),#cbd5e1 calc(50% + .75px),transparent calc(50% + .75px)),linear-gradient(to top left,transparent calc(50% - .75px),#cbd5e1 calc(50% - .75px),#cbd5e1 calc(50% + .75px),transparent calc(50% + .75px));border-radius:4px}.btn{height:12px;width:34px;border-radius:999px;background:#64748b;flex:none}.btno{height:12px;width:34px;border-radius:999px;border:1.5px solid #64748b;flex:none}.ac{background:#6366f1}.acb{border-color:#6366f1}.row{display:flex;gap:6px;align-items:center}.col{display:flex;flex-direction:column;gap:5px}.f1{flex:1;min-width:0}.c{align-items:center;text-align:center}.lbl{font-size:9px;font-weight:600;color:#64748b;line-height:1}.tier{position:absolute;top:5px;right:5px;z-index:9;font-size:8px;font-weight:700;letter-spacing:.06em;text-transform:uppercase;color:#4f46e5;background:#eef2ff;border-radius:999px;padding:2px 6px;line-height:1}@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}.sm{background:linear-gradient(90deg,#e2e8f0 25%,#f1f5f9 50%,#e2e8f0 75%) 0 0/200% 100%;animation:aiditor-motion-skeleton-shimmer-shim 1.4s linear infinite}@keyframes aiditor-motion-skeleton-shimmer-shim{to{background-position:-200% 0}}}</style><div class="row" style="width:76%;gap:8px"><div class="sm" style="width:34px;height:34px;border-radius:50%;flex:none"></div><div class="col f1" style="gap:6px"><div class="sm" style="height:9px;width:70%;border-radius:3px"></div><div class="sm" style="height:6px;border-radius:3px"></div><div class="sm" style="height:6px;width:85%;border-radius:3px"></div></div></div></div>'
+  - id: jay-motion:spinner
+    title: Spinner
+    category: Motion
+    subCategory: Ambient
+    pluginName: aiditor-motion
+    packageName: "@jay-framework/aiditor-motion"
+    interaction:
+      mode: stage-place
+      stagePromptTemplate: |
+        Add a "Spinner" loading indicator at this marker location, adapted to the site's design system.
+    prompt: |
+      Add a "Spinner" loading indicator at the marker location on the page.
+      Tier: Basic — the preview is an inspiration, not a spec.
+      What it is: A small rotating ring for short waits — inside buttons, panels or page loads.
+      Structure: A circle with a border in the muted color and one side in the accent color, rotating linearly. Sizes: inline (1em) and block.
+      Accessibility: role="status" with visually hidden "Loading…" text.
+      Adapt to this site: the Add Menu preview is a looping skeleton — do not copy its grey boxes, colors, sizes or fonts. Style it with the tokens in the nearest DESIGN.md (colors, typography, spacing, rounded, animations, breakpoints) and reuse components from agent-kit/design-system-index.yaml (buttons, cards, inputs, icons) where they fit. With no DESIGN.md, match the surrounding sections of the page. Use real-sounding content that fits the page. Keep the rest of the page unchanged.
+      Read agent-kit/aiditor/skills/aiditor-motion/guide.md for the full Motion rules.
+    presentation:
+      type: html-fragment
+      html: '<div class="am-preview am-preview--aiditor-motion-spinner"><style>@scope (.am-preview--aiditor-motion-spinner){:scope{position:relative;display:flex;align-items:center;justify-content:center;width:100%;height:100%;min-height:96px;padding:10px;box-sizing:border-box;overflow:hidden;background:#f8fafc;font-family:system-ui,sans-serif;color:#475569}*{box-sizing:border-box}.sf{background:#fff;border:1.5px solid #cbd5e1;border-radius:6px}.wf{border:1.5px dashed #94a3b8;border-radius:4px}.bar{height:5px;border-radius:3px;background:#cbd5e1;flex:none}.hd{height:9px;border-radius:3px;background:#94a3b8;flex:none}.img{background-color:#e2e8f0;background-image:linear-gradient(to top right,transparent calc(50% - .75px),#cbd5e1 calc(50% - .75px),#cbd5e1 calc(50% + .75px),transparent calc(50% + .75px)),linear-gradient(to top left,transparent calc(50% - .75px),#cbd5e1 calc(50% - .75px),#cbd5e1 calc(50% + .75px),transparent calc(50% + .75px));border-radius:4px}.btn{height:12px;width:34px;border-radius:999px;background:#64748b;flex:none}.btno{height:12px;width:34px;border-radius:999px;border:1.5px solid #64748b;flex:none}.ac{background:#6366f1}.acb{border-color:#6366f1}.row{display:flex;gap:6px;align-items:center}.col{display:flex;flex-direction:column;gap:5px}.f1{flex:1;min-width:0}.c{align-items:center;text-align:center}.lbl{font-size:9px;font-weight:600;color:#64748b;line-height:1}.tier{position:absolute;top:5px;right:5px;z-index:9;font-size:8px;font-weight:700;letter-spacing:.06em;text-transform:uppercase;color:#4f46e5;background:#eef2ff;border-radius:999px;padding:2px 6px;line-height:1}@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}.spn{width:26px;height:26px;border-radius:50%;border:3px solid #cbd5e1;border-top-color:#6366f1;animation:aiditor-motion-spinner-spin .9s linear infinite}@keyframes aiditor-motion-spinner-spin{to{transform:rotate(1turn)}}}</style><div class="spn"></div></div>'
+    browse:
+      size: small
+  - id: jay-motion:pulse-dot
+    title: Live pulse dot
+    category: Motion
+    subCategory: Ambient
+    pluginName: aiditor-motion
+    packageName: "@jay-framework/aiditor-motion"
+    interaction:
+      mode: stage-place
+      stagePromptTemplate: |
+        Add a "Live pulse dot" status indicator at this marker location, adapted to the site's design system.
+    prompt: |
+      Add a "Live pulse dot" status indicator at the marker location on the page.
+      Tier: Basic — the preview is an inspiration, not a spec.
+      What it is: A small dot with an expanding ring that pulses — "live", "online", "new" indicators.
+      Structure: Dot + ::after ring animating scale 1 → 2.4 and opacity 0.6 → 0; place next to a label ("Live").
+      Adapt to this site: the Add Menu preview is a looping skeleton — do not copy its grey boxes, colors, sizes or fonts. Style it with the tokens in the nearest DESIGN.md (colors, typography, spacing, rounded, animations, breakpoints) and reuse components from agent-kit/design-system-index.yaml (buttons, cards, inputs, icons) where they fit. With no DESIGN.md, match the surrounding sections of the page. Use real-sounding content that fits the page. Keep the rest of the page unchanged.
+      Read agent-kit/aiditor/skills/aiditor-motion/guide.md for the full Motion rules.
+    presentation:
+      type: html-fragment
+      html: '<div class="am-preview am-preview--aiditor-motion-pulse-dot"><style>@scope (.am-preview--aiditor-motion-pulse-dot){:scope{position:relative;display:flex;align-items:center;justify-content:center;width:100%;height:100%;min-height:96px;padding:10px;box-sizing:border-box;overflow:hidden;background:#f8fafc;font-family:system-ui,sans-serif;color:#475569}*{box-sizing:border-box}.sf{background:#fff;border:1.5px solid #cbd5e1;border-radius:6px}.wf{border:1.5px dashed #94a3b8;border-radius:4px}.bar{height:5px;border-radius:3px;background:#cbd5e1;flex:none}.hd{height:9px;border-radius:3px;background:#94a3b8;flex:none}.img{background-color:#e2e8f0;background-image:linear-gradient(to top right,transparent calc(50% - .75px),#cbd5e1 calc(50% - .75px),#cbd5e1 calc(50% + .75px),transparent calc(50% + .75px)),linear-gradient(to top left,transparent calc(50% - .75px),#cbd5e1 calc(50% - .75px),#cbd5e1 calc(50% + .75px),transparent calc(50% + .75px));border-radius:4px}.btn{height:12px;width:34px;border-radius:999px;background:#64748b;flex:none}.btno{height:12px;width:34px;border-radius:999px;border:1.5px solid #64748b;flex:none}.ac{background:#6366f1}.acb{border-color:#6366f1}.row{display:flex;gap:6px;align-items:center}.col{display:flex;flex-direction:column;gap:5px}.f1{flex:1;min-width:0}.c{align-items:center;text-align:center}.lbl{font-size:9px;font-weight:600;color:#64748b;line-height:1}.tier{position:absolute;top:5px;right:5px;z-index:9;font-size:8px;font-weight:700;letter-spacing:.06em;text-transform:uppercase;color:#4f46e5;background:#eef2ff;border-radius:999px;padding:2px 6px;line-height:1}@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}.pd{position:relative;width:10px;height:10px;border-radius:50%;background:#22c55e}.pd::after{content:"";position:absolute;inset:0;border-radius:50%;background:#22c55e;animation:aiditor-motion-pulse-dot-pulse 1.6s ease-out infinite}@keyframes aiditor-motion-pulse-dot-pulse{from{transform:scale(1);opacity:.6}to{transform:scale(2.8);opacity:0}}}</style><div class="row" style="gap:7px"><div class="pd"></div><div class="bar" style="width:30px;background:#94a3b8"></div></div></div>'
+    browse:
+      size: small
+  - id: jay-motion:marquee
+    title: Infinite marquee
+    category: Motion
+    subCategory: Ambient
+    pluginName: aiditor-motion
+    packageName: "@jay-framework/aiditor-motion"
+    interaction:
+      mode: stage-place
+      stagePromptTemplate: |
+        Add an "Infinite marquee" at this marker location, adapted to the site's design system.
+    prompt: |
+      Add an "Infinite marquee" at the marker location on the page.
+      Tier: Advanced — the preview is an inspiration, not a spec.
+      What it is: A row of logos, words or images that scrolls sideways endlessly.
+      Structure: Overflow-hidden track containing the item list twice; animate translateX(0 → -50%) linearly. Fade edges with mask-image: linear-gradient(90deg, transparent, #000 10%, #000 90%, transparent).
+      Behavior: Pauses on hover and focus-within; static, wrapped row under reduced motion.
+      Accessibility: The duplicated list is aria-hidden="true"; links stay reachable once.
+      Reference sketch (structure and the key technique only — style it with the site's tokens):
+      ```html
+      <div class="marquee"><ul class="marquee-track"><li>…</li>…</ul><ul class="marquee-track" aria-hidden="true">…</ul></div>
+      <style>.marquee{display:flex;overflow:hidden;mask-image:linear-gradient(90deg,transparent,#000 10%,#000 90%,transparent)}
+      .marquee-track{display:flex;flex:none;gap:var(--gap);padding-inline-end:var(--gap);animation:marquee 30s linear infinite}
+      .marquee:hover .marquee-track{animation-play-state:paused}@keyframes marquee{to{transform:translateX(-100%)}}</style>
+      ```
+      Adapt to this site: the Add Menu preview is a looping skeleton — do not copy its grey boxes, colors, sizes or fonts. Style it with the tokens in the nearest DESIGN.md (colors, typography, spacing, rounded, animations, breakpoints) and reuse components from agent-kit/design-system-index.yaml (buttons, cards, inputs, icons) where they fit. With no DESIGN.md, match the surrounding sections of the page. Use real-sounding content that fits the page. Keep the rest of the page unchanged.
+      Read agent-kit/aiditor/skills/aiditor-motion/guide.md for the full Motion rules.
+    presentation:
+      type: html-fragment
+      html: '<div class="am-preview am-preview--aiditor-motion-marquee"><style>@scope (.am-preview--aiditor-motion-marquee){:scope{position:relative;display:flex;align-items:center;justify-content:center;width:100%;height:100%;min-height:96px;padding:10px;box-sizing:border-box;overflow:hidden;background:#f8fafc;font-family:system-ui,sans-serif;color:#475569}*{box-sizing:border-box}.sf{background:#fff;border:1.5px solid #cbd5e1;border-radius:6px}.wf{border:1.5px dashed #94a3b8;border-radius:4px}.bar{height:5px;border-radius:3px;background:#cbd5e1;flex:none}.hd{height:9px;border-radius:3px;background:#94a3b8;flex:none}.img{background-color:#e2e8f0;background-image:linear-gradient(to top right,transparent calc(50% - .75px),#cbd5e1 calc(50% - .75px),#cbd5e1 calc(50% + .75px),transparent calc(50% + .75px)),linear-gradient(to top left,transparent calc(50% - .75px),#cbd5e1 calc(50% - .75px),#cbd5e1 calc(50% + .75px),transparent calc(50% + .75px));border-radius:4px}.btn{height:12px;width:34px;border-radius:999px;background:#64748b;flex:none}.btno{height:12px;width:34px;border-radius:999px;border:1.5px solid #64748b;flex:none}.ac{background:#6366f1}.acb{border-color:#6366f1}.row{display:flex;gap:6px;align-items:center}.col{display:flex;flex-direction:column;gap:5px}.f1{flex:1;min-width:0}.c{align-items:center;text-align:center}.lbl{font-size:9px;font-weight:600;color:#64748b;line-height:1}.tier{position:absolute;top:5px;right:5px;z-index:9;font-size:8px;font-weight:700;letter-spacing:.06em;text-transform:uppercase;color:#4f46e5;background:#eef2ff;border-radius:999px;padding:2px 6px;line-height:1}@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}.mq{display:flex;width:100%;overflow:hidden;mask-image:linear-gradient(90deg,transparent,#000 12%,#000 88%,transparent)}.mt{display:flex;flex:none;gap:18px;padding-right:18px;animation:aiditor-motion-marquee-mq 6s linear infinite}@keyframes aiditor-motion-marquee-mq{to{transform:translateX(-100%)}}}</style><span class="tier">Adv</span><div class="mq"><div class="mt"><div class="img" style="width:46px;height:18px"></div><div class="img" style="width:34px;height:18px"></div><div class="img" style="width:52px;height:18px"></div><div class="img" style="width:40px;height:18px"></div><div class="img" style="width:44px;height:18px"></div><div class="img" style="width:36px;height:18px"></div></div><div class="mt"><div class="img" style="width:46px;height:18px"></div><div class="img" style="width:34px;height:18px"></div><div class="img" style="width:52px;height:18px"></div><div class="img" style="width:40px;height:18px"></div><div class="img" style="width:44px;height:18px"></div><div class="img" style="width:36px;height:18px"></div></div></div></div>'
+    browse:
+      size: large
+  - id: jay-motion:count-up
+    title: Count-up number
+    category: Motion
+    subCategory: Ambient
+    pluginName: aiditor-motion
+    packageName: "@jay-framework/aiditor-motion"
+    interaction:
+      mode: stage-place
+      stagePromptTemplate: |
+        Add a "Count-up number" animated stat at this marker location, adapted to the site's design system.
+    prompt: |
+      Add a "Count-up number" animated stat at the marker location on the page.
+      Tier: Advanced — the preview is an inspiration, not a spec.
+      What it is: Big statistic numbers count up from 0 to their value when they scroll into view.
+      Structure: Each number is rendered with its final value in the HTML (for SEO/no-JS); a small component with an IntersectionObserver animates the displayed value once using requestAnimationFrame and an ease-out curve, formatted with Intl.NumberFormat.
+      Accessibility: Screen readers get the final value (aria-label or visually hidden text); reduced motion → show final value immediately.
+      Adapt to this site: the Add Menu preview is a looping skeleton — do not copy its grey boxes, colors, sizes or fonts. Style it with the tokens in the nearest DESIGN.md (colors, typography, spacing, rounded, animations, breakpoints) and reuse components from agent-kit/design-system-index.yaml (buttons, cards, inputs, icons) where they fit. With no DESIGN.md, match the surrounding sections of the page. Use real-sounding content that fits the page. Keep the rest of the page unchanged.
+      Read agent-kit/aiditor/skills/aiditor-motion/guide.md for the full Motion rules.
+    presentation:
+      type: html-fragment
+      html: '<div class="am-preview am-preview--aiditor-motion-count-up"><style>@scope (.am-preview--aiditor-motion-count-up){:scope{position:relative;display:flex;align-items:center;justify-content:center;width:100%;height:100%;min-height:96px;padding:10px;box-sizing:border-box;overflow:hidden;background:#f8fafc;font-family:system-ui,sans-serif;color:#475569}*{box-sizing:border-box}.sf{background:#fff;border:1.5px solid #cbd5e1;border-radius:6px}.wf{border:1.5px dashed #94a3b8;border-radius:4px}.bar{height:5px;border-radius:3px;background:#cbd5e1;flex:none}.hd{height:9px;border-radius:3px;background:#94a3b8;flex:none}.img{background-color:#e2e8f0;background-image:linear-gradient(to top right,transparent calc(50% - .75px),#cbd5e1 calc(50% - .75px),#cbd5e1 calc(50% + .75px),transparent calc(50% + .75px)),linear-gradient(to top left,transparent calc(50% - .75px),#cbd5e1 calc(50% - .75px),#cbd5e1 calc(50% + .75px),transparent calc(50% + .75px));border-radius:4px}.btn{height:12px;width:34px;border-radius:999px;background:#64748b;flex:none}.btno{height:12px;width:34px;border-radius:999px;border:1.5px solid #64748b;flex:none}.ac{background:#6366f1}.acb{border-color:#6366f1}.row{display:flex;gap:6px;align-items:center}.col{display:flex;flex-direction:column;gap:5px}.f1{flex:1;min-width:0}.c{align-items:center;text-align:center}.lbl{font-size:9px;font-weight:600;color:#64748b;line-height:1}.tier{position:absolute;top:5px;right:5px;z-index:9;font-size:8px;font-weight:700;letter-spacing:.06em;text-transform:uppercase;color:#4f46e5;background:#eef2ff;border-radius:999px;padding:2px 6px;line-height:1}@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}.cu{font-size:22px;font-weight:800;color:#64748b;font-variant-numeric:tabular-nums}.cu::after{content:"1,250";animation:aiditor-motion-count-up-cu 3s steps(1) infinite}@keyframes aiditor-motion-count-up-cu{0%{content:"0"}10%{content:"180"}20%{content:"420"}30%{content:"760"}40%{content:"1,040"}50%,100%{content:"1,250"}}}</style><span class="tier">Adv</span><div class="col c" style="gap:5px"><div class="cu"></div><div class="bar" style="width:52px"></div></div></div>'
+  - id: jay-motion:gradient-blobs
+    title: Gradient blob background
+    category: Motion
+    subCategory: Ambient
+    pluginName: aiditor-motion
+    packageName: "@jay-framework/aiditor-motion"
+    interaction:
+      mode: stage-place
+      stagePromptTemplate: |
+        Add a "Gradient blob background" at this marker location, adapted to the site's design system.
+    prompt: |
+      Add a "Gradient blob background" at the marker location on the page.
+      Tier: Designed — the preview is an inspiration, not a spec.
+      What it is: Large, softly blurred color blobs drift slowly behind a hero or section — an ambient, modern backdrop.
+      Structure: An absolutely positioned, aria-hidden layer behind the content (z-index -1, overflow hidden) with 2–4 blurred circles in brand colors, each on a slow (15–30s) alternate translate/scale loop with different durations.
+      Accessibility: Keep text contrast AA over the brightest blob; static under reduced motion.
+      Adapt to this site: the Add Menu preview is a looping skeleton — do not copy its grey boxes, colors, sizes or fonts. Style it with the tokens in the nearest DESIGN.md (colors, typography, spacing, rounded, animations, breakpoints) and reuse components from agent-kit/design-system-index.yaml (buttons, cards, inputs, icons) where they fit. With no DESIGN.md, match the surrounding sections of the page. Use real-sounding content that fits the page. Keep the rest of the page unchanged.
+      Read agent-kit/aiditor/skills/aiditor-motion/guide.md for the full Motion rules.
+    presentation:
+      type: html-fragment
+      html: '<div class="am-preview am-preview--aiditor-motion-gradient-blobs"><style>@scope (.am-preview--aiditor-motion-gradient-blobs){:scope{position:relative;display:flex;align-items:center;justify-content:center;width:100%;height:100%;min-height:96px;padding:10px;box-sizing:border-box;overflow:hidden;background:#f8fafc;font-family:system-ui,sans-serif;color:#475569}*{box-sizing:border-box}.sf{background:#fff;border:1.5px solid #cbd5e1;border-radius:6px}.wf{border:1.5px dashed #94a3b8;border-radius:4px}.bar{height:5px;border-radius:3px;background:#cbd5e1;flex:none}.hd{height:9px;border-radius:3px;background:#94a3b8;flex:none}.img{background-color:#e2e8f0;background-image:linear-gradient(to top right,transparent calc(50% - .75px),#cbd5e1 calc(50% - .75px),#cbd5e1 calc(50% + .75px),transparent calc(50% + .75px)),linear-gradient(to top left,transparent calc(50% - .75px),#cbd5e1 calc(50% - .75px),#cbd5e1 calc(50% + .75px),transparent calc(50% + .75px));border-radius:4px}.btn{height:12px;width:34px;border-radius:999px;background:#64748b;flex:none}.btno{height:12px;width:34px;border-radius:999px;border:1.5px solid #64748b;flex:none}.ac{background:#6366f1}.acb{border-color:#6366f1}.row{display:flex;gap:6px;align-items:center}.col{display:flex;flex-direction:column;gap:5px}.f1{flex:1;min-width:0}.c{align-items:center;text-align:center}.lbl{font-size:9px;font-weight:600;color:#64748b;line-height:1}.tier{position:absolute;top:5px;right:5px;z-index:9;font-size:8px;font-weight:700;letter-spacing:.06em;text-transform:uppercase;color:#4f46e5;background:#eef2ff;border-radius:999px;padding:2px 6px;line-height:1}@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}.bl{position:absolute;border-radius:50%;filter:blur(18px);opacity:.75}.b1{width:120px;height:120px;background:#a5b4fc;left:12%;top:-10%;animation:aiditor-motion-gradient-blobs-b1 6s ease-in-out infinite alternate}.b2{width:110px;height:110px;background:#f9a8d4;right:16%;bottom:-20%;animation:aiditor-motion-gradient-blobs-b2 7s ease-in-out infinite alternate}.b3{width:80px;height:80px;background:#fcd34d;left:48%;top:30%;animation:aiditor-motion-gradient-blobs-b1 5s ease-in-out infinite alternate-reverse}@keyframes aiditor-motion-gradient-blobs-b1{to{transform:translate(60px,30px) scale(1.2)}}@keyframes aiditor-motion-gradient-blobs-b2{to{transform:translate(-70px,-20px) scale(.85)}}}</style><span class="tier">✦ Designed</span><div class="bl b1"></div><div class="bl b2"></div><div class="bl b3"></div><div class="col c" style="position:relative;width:46%;gap:6px"><div class="hd" style="height:12px;width:90%;background:#475569"></div><div class="bar" style="width:70%;background:#64748b"></div><div class="btn" style="background:#334155"></div></div></div>'
+    browse:
+      size: large
+  - id: jay-motion:page-transition
+    title: Page view transition
+    category: Motion
+    subCategory: Transitions
+    pluginName: aiditor-motion
+    packageName: "@jay-framework/aiditor-motion"
+    interaction:
+      mode: stage-place
+      stagePromptTemplate: |
+        Apply the "Page view transition" to the element at this marker location, adapted to the site's design system.
+    prompt: |
+      Apply the "Page view transition" to the element at the marker location on the page.
+      Tier: Advanced — the preview is an inspiration, not a spec.
+      What it is: A smooth cross-fade (or slide) between pages when navigating within the site, instead of a hard cut.
+      Structure: Opt in with CSS @view-transition { navigation: auto; } in the shared/global styles; customise ::view-transition-old(root) / ::view-transition-new(root) animations. Give the header a view-transition-name so it stays put.
+      Accessibility: Disable custom transition animations under prefers-reduced-motion.
+      Reference sketch (structure and the key technique only — style it with the site's tokens):
+      ```html
+      <style>@view-transition{navigation:auto}
+      @media (prefers-reduced-motion:no-preference){::view-transition-old(root){animation:fade-out .2s ease-in}::view-transition-new(root){animation:fade-in .3s ease-out}}
+      .site-header{view-transition-name:site-header}</style>
+      ```
+      Adapt to this site: the Add Menu preview is a looping skeleton — do not copy its grey boxes, colors, sizes or fonts. Style it with the tokens in the nearest DESIGN.md (colors, typography, spacing, rounded, animations, breakpoints) and reuse components from agent-kit/design-system-index.yaml (buttons, cards, inputs, icons) where they fit. With no DESIGN.md, match the surrounding sections of the page. Use real-sounding content that fits the page. Keep the rest of the page unchanged.
+      Read agent-kit/aiditor/skills/aiditor-motion/guide.md for the full Motion rules.
+    presentation:
+      type: html-fragment
+      html: '<div class="am-preview am-preview--aiditor-motion-page-transition"><style>@scope (.am-preview--aiditor-motion-page-transition){:scope{position:relative;display:flex;align-items:center;justify-content:center;width:100%;height:100%;min-height:96px;padding:10px;box-sizing:border-box;overflow:hidden;background:#f8fafc;font-family:system-ui,sans-serif;color:#475569}*{box-sizing:border-box}.sf{background:#fff;border:1.5px solid #cbd5e1;border-radius:6px}.wf{border:1.5px dashed #94a3b8;border-radius:4px}.bar{height:5px;border-radius:3px;background:#cbd5e1;flex:none}.hd{height:9px;border-radius:3px;background:#94a3b8;flex:none}.img{background-color:#e2e8f0;background-image:linear-gradient(to top right,transparent calc(50% - .75px),#cbd5e1 calc(50% - .75px),#cbd5e1 calc(50% + .75px),transparent calc(50% + .75px)),linear-gradient(to top left,transparent calc(50% - .75px),#cbd5e1 calc(50% - .75px),#cbd5e1 calc(50% + .75px),transparent calc(50% + .75px));border-radius:4px}.btn{height:12px;width:34px;border-radius:999px;background:#64748b;flex:none}.btno{height:12px;width:34px;border-radius:999px;border:1.5px solid #64748b;flex:none}.ac{background:#6366f1}.acb{border-color:#6366f1}.row{display:flex;gap:6px;align-items:center}.col{display:flex;flex-direction:column;gap:5px}.f1{flex:1;min-width:0}.c{align-items:center;text-align:center}.lbl{font-size:9px;font-weight:600;color:#64748b;line-height:1}.tier{position:absolute;top:5px;right:5px;z-index:9;font-size:8px;font-weight:700;letter-spacing:.06em;text-transform:uppercase;color:#4f46e5;background:#eef2ff;border-radius:999px;padding:2px 6px;line-height:1}@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}.p1{animation:aiditor-motion-page-transition-p1 3s ease infinite}@keyframes aiditor-motion-page-transition-p1{0%,35%{opacity:1}55%,100%{opacity:0}}.p2{animation:aiditor-motion-page-transition-p2 3s ease infinite}@keyframes aiditor-motion-page-transition-p2{0%,35%{opacity:0}55%,100%{opacity:1}}}</style><span class="tier">Adv</span><div class="sf" style="position:relative;width:62%;height:80%;overflow:hidden"><div class="row" style="height:14px;padding:0 6px;border-bottom:1.5px solid #e2e8f0"><div class="hd" style="width:22px;height:6px"></div></div><div class="col p1" style="position:absolute;inset:20px 8px 8px"><div class="img" style="height:34px"></div><div class="bar"></div><div class="bar" style="width:70%"></div></div><div class="row p2" style="position:absolute;inset:20px 8px 8px;align-items:flex-start;gap:6px"><div class="col f1"><div class="hd" style="width:70%"></div><div class="bar"></div><div class="bar"></div></div><div class="img" style="width:40%;height:40px"></div></div></div></div>'
+  - id: jay-motion:card-expand
+    title: Card expands to detail
+    category: Motion
+    subCategory: Transitions
+    pluginName: aiditor-motion
+    packageName: "@jay-framework/aiditor-motion"
+    interaction:
+      mode: stage-place
+      stagePromptTemplate: |
+        Apply the "Card expands to detail" shared-element transition to the element at this marker location, adapted to the site's design system.
+    prompt: |
+      Apply the "Card expands to detail" shared-element transition to the element at the marker location on the page.
+      Tier: Designed — the preview is an inspiration, not a spec.
+      What it is: Clicking a card smoothly grows it into the detail view (image and title morph into place) — app-like continuity between list and detail.
+      Structure: Give the card image and title unique view-transition-name values matching the detail page/panel elements; trigger with cross-document view transitions (@view-transition) or document.startViewTransition() in a small component for in-page detail panels.
+      Accessibility: Focus moves to the detail heading; reduced motion → instant swap.
+      Adapt to this site: the Add Menu preview is a looping skeleton — do not copy its grey boxes, colors, sizes or fonts. Style it with the tokens in the nearest DESIGN.md (colors, typography, spacing, rounded, animations, breakpoints) and reuse components from agent-kit/design-system-index.yaml (buttons, cards, inputs, icons) where they fit. With no DESIGN.md, match the surrounding sections of the page. Use real-sounding content that fits the page. Keep the rest of the page unchanged.
+      Read agent-kit/aiditor/skills/aiditor-motion/guide.md for the full Motion rules.
+    presentation:
+      type: html-fragment
+      html: '<div class="am-preview am-preview--aiditor-motion-card-expand"><style>@scope (.am-preview--aiditor-motion-card-expand){:scope{position:relative;display:flex;align-items:center;justify-content:center;width:100%;height:100%;min-height:96px;padding:10px;box-sizing:border-box;overflow:hidden;background:#f8fafc;font-family:system-ui,sans-serif;color:#475569}*{box-sizing:border-box}.sf{background:#fff;border:1.5px solid #cbd5e1;border-radius:6px}.wf{border:1.5px dashed #94a3b8;border-radius:4px}.bar{height:5px;border-radius:3px;background:#cbd5e1;flex:none}.hd{height:9px;border-radius:3px;background:#94a3b8;flex:none}.img{background-color:#e2e8f0;background-image:linear-gradient(to top right,transparent calc(50% - .75px),#cbd5e1 calc(50% - .75px),#cbd5e1 calc(50% + .75px),transparent calc(50% + .75px)),linear-gradient(to top left,transparent calc(50% - .75px),#cbd5e1 calc(50% - .75px),#cbd5e1 calc(50% + .75px),transparent calc(50% + .75px));border-radius:4px}.btn{height:12px;width:34px;border-radius:999px;background:#64748b;flex:none}.btno{height:12px;width:34px;border-radius:999px;border:1.5px solid #64748b;flex:none}.ac{background:#6366f1}.acb{border-color:#6366f1}.row{display:flex;gap:6px;align-items:center}.col{display:flex;flex-direction:column;gap:5px}.f1{flex:1;min-width:0}.c{align-items:center;text-align:center}.lbl{font-size:9px;font-weight:600;color:#64748b;line-height:1}.tier{position:absolute;top:5px;right:5px;z-index:9;font-size:8px;font-weight:700;letter-spacing:.06em;text-transform:uppercase;color:#4f46e5;background:#eef2ff;border-radius:999px;padding:2px 6px;line-height:1}@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}.ce{animation:aiditor-motion-card-expand-ce 3.6s cubic-bezier(.4,0,.2,1) infinite}@keyframes aiditor-motion-card-expand-ce{0%,25%{left:8%;top:22%;width:22%;height:56%}55%,85%{left:30%;top:6%;width:62%;height:88%}100%{left:8%;top:22%;width:22%;height:56%}}}</style><span class="tier">✦ Designed</span><div style="position:relative;width:100%;height:100%"><div class="row" style="position:absolute;left:8%;top:22%;width:84%;height:56%;gap:8px"><div class="sf col" style="flex:1;height:100%;padding:4px;opacity:0"><div class="img" style="flex:1"></div><div class="bar" style="width:60%"></div></div><div class="sf col" style="flex:1;height:100%;padding:4px;"><div class="img" style="flex:1"></div><div class="bar" style="width:60%"></div></div><div class="sf col" style="flex:1;height:100%;padding:4px;"><div class="img" style="flex:1"></div><div class="bar" style="width:60%"></div></div></div><div class="sf col ce" style="position:absolute;left:8%;top:22%;width:22%;height:56%;padding:5px;z-index:2;box-shadow:0 10px 24px rgba(15,23,42,.18)"><div class="img" style="flex:1"></div><div class="hd" style="width:50%"></div><div class="bar" style="width:70%"></div></div></div></div>'
+    browse:
+      size: large
