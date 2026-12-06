@@ -1,0 +1,13 @@
+{
+  "linkset": [
+    {
+      "anchor": "/",
+      "agent-skills": [
+        {
+          "href": "/.well-known/agent-skills/index.json",
+          "type": "application/json"
+        }
+      ]
+    }
+  ]
+}

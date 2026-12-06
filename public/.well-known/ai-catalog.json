@@ -1,0 +1,133 @@
+{
+  "entries": [
+    {
+      "identifier": "urn:air:jay-framework:skills:jay",
+      "displayName": "Jay agent skill: create a Jay Stack project",
+      "type": "application/json",
+      "url": "https://jay-framework.dev/.well-known/agent-skills/index.json",
+      "representativeQueries": [
+        "create a new Jay Stack project",
+        "scaffold a Jay Framework site",
+        "install the jay agent skill"
+      ],
+      "description": "Agent Skills discovery index for the `jay` skill: the preconditions to check and the non-interactive scaffolding command that generates a working Jay Stack project, then hands off to the in-project CLAUDE.md and agent-kit.",
+      "tags": ["agent-skill", "scaffolding", "jay-stack"]
+    },
+    {
+      "identifier": "urn:air:jay-framework:docs:get-started",
+      "displayName": "Jay Framework: Get Started",
+      "type": "text/html",
+      "url": "https://jay-framework.dev/get-started",
+      "representativeQueries": [
+        "how do I start a Jay project",
+        "npm create jay non-interactive flags",
+        "Jay project structure"
+      ],
+      "description": "Getting-started guide, including a For AI Agents section: run `npm create jay@latest -- --name <name> --plugins \"...\"` with all options as flags to scaffold without prompts.",
+      "tags": ["getting-started", "cli", "jay-stack"]
+    },
+    {
+      "identifier": "urn:air:jay-framework:docs:index",
+      "displayName": "Jay Agent Kit documentation",
+      "type": "text/html",
+      "url": "https://jay-framework.dev/docs",
+      "representativeQueries": [
+        "Jay Framework documentation",
+        "Jay agent-kit guides",
+        "how do agents build with Jay"
+      ],
+      "description": "Index of the agent-kit documentation that every Jay Stack project generates for AI agents, organized by role: designer, developer, plugin developer, devops, and contracts.",
+      "tags": ["documentation", "agent-kit"]
+    },
+    {
+      "identifier": "urn:air:jay-framework:docs:designer",
+      "displayName": "Jay designer guide",
+      "type": "text/html",
+      "url": "https://jay-framework.dev/docs/designer/instructions",
+      "representativeQueries": [
+        "write a jay-html page template",
+        "Jay design system components",
+        "fix jay-stack validate warnings"
+      ],
+      "description": "Role guide for agents designing pages: jay-html templates, routing, design-system elements, styling, and validation.",
+      "tags": ["documentation", "designer", "jay-html"]
+    },
+    {
+      "identifier": "urn:air:jay-framework:docs:developer",
+      "displayName": "Jay developer guide",
+      "type": "text/html",
+      "url": "https://jay-framework.dev/docs/developer/instructions",
+      "representativeQueries": [
+        "write a Jay page component page.ts",
+        "Jay rendering phases slow fast interactive",
+        "Jay component refs and state"
+      ],
+      "description": "Role guide for agents writing page and component logic: makeJayStackComponent, rendering phases, refs, state, SEO head tags, and CLI commands.",
+      "tags": ["documentation", "developer", "typescript"]
+    },
+    {
+      "identifier": "urn:air:jay-framework:docs:plugin",
+      "displayName": "Jay plugin developer guide",
+      "type": "text/html",
+      "url": "https://jay-framework.dev/docs/plugin/instructions",
+      "representativeQueries": [
+        "build a Jay Stack plugin",
+        "Jay headless component contract",
+        "Jay plugin actions and routes"
+      ],
+      "description": "Role guide for agents building Jay plugins: headless components, contracts, actions, plugin routes, and agent-kit contributions.",
+      "tags": ["documentation", "plugin"]
+    },
+    {
+      "identifier": "urn:air:jay-framework:docs:devops",
+      "displayName": "Jay devops guide",
+      "type": "text/html",
+      "url": "https://jay-framework.dev/docs/devops/instructions",
+      "representativeQueries": [
+        "build and deploy a Jay Stack site",
+        "Jay production build output",
+        "serve Jay from a CDN or fetch handler"
+      ],
+      "description": "Role guide for agents running Jay Stack in production: plugin setup, the production build, and serving modes (self-hosted, CDN, BaaS fetch handler).",
+      "tags": ["documentation", "devops", "deployment"]
+    },
+    {
+      "identifier": "urn:air:jay-framework:docs:contracts",
+      "displayName": "Jay contract authoring guide",
+      "type": "text/html",
+      "url": "https://jay-framework.dev/docs/contracts/guide",
+      "representativeQueries": [
+        "write a jay-contract file",
+        "Jay page contract syntax",
+        "Jay ViewState and phase annotations"
+      ],
+      "description": "How to write Jay contracts: page, component, and linked contracts, tag types, and phase annotations.",
+      "tags": ["documentation", "contracts"]
+    },
+    {
+      "identifier": "urn:air:jay-framework:site:llms-txt",
+      "displayName": "Jay Framework llms.txt",
+      "type": "text/markdown",
+      "url": "https://jay-framework.dev/llms.txt",
+      "representativeQueries": [
+        "list all Jay Framework docs pages",
+        "Jay Framework site index for LLMs"
+      ],
+      "description": "Markdown index of every page on the site, with titles and descriptions, for LLMs.",
+      "tags": ["index", "llms-txt"]
+    },
+    {
+      "identifier": "urn:air:jay-framework:docs:design-log",
+      "displayName": "Jay design log",
+      "type": "text/html",
+      "url": "https://jay-framework.dev/design-log",
+      "representativeQueries": [
+        "why does Jay work this way",
+        "Jay Framework architecture decisions",
+        "Jay design log entry"
+      ],
+      "description": "The framework's design log: numbered entries recording architecture decisions, rationale, and trade-offs. It is the source of truth for Jay's design.",
+      "tags": ["design-log", "architecture"]
+    }
+  ]
+}

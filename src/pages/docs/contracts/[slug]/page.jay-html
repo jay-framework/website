@@ -17,6 +17,11 @@
   <script type="application/jay-data" contract="./page.jay-contract"></script>
   <script type="application/jay-headless" plugin="@jay-framework/markdown" contract="markdown-pages"
     key="post">contentDir: content/docs/contracts</script>
+  <script type="application/jay-validations">
+jay-stack:
+  allow-html-string:
+    - post.content # rendered by @jay-framework/markdown from our own synced repos (jay design log, agent-kit docs)
+  </script>
   <script type="application/jay-headless" src="../../../../components/site-header/site-header"
     contract="../../../../components/site-header/site-header.jay-contract"
     template="../../../../components/site-header/site-header.jay-html"></script>

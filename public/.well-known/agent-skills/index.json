@@ -1,0 +1,12 @@
+{
+  "$schema": "https://schemas.agentskills.io/discovery/0.2.0/schema.json",
+  "skills": [
+    {
+      "name": "jay",
+      "type": "archive",
+      "description": "Create a new Jay Stack project from scratch — the preconditions to check first and the scaffolding command that generates a working project. Hands off to the in-project CLAUDE.md and agent-kit for actually building pages, components, and plugins.",
+      "url": "/.well-known/agent-skills/jay/jay.tar.gz",
+      "digest": "sha256:1783dcc63ecbdbc354bf0af434bf8d54bb63daa15ce677d8ae58498ebe1c5450"
+    }
+  ]
+}

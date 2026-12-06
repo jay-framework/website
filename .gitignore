@@ -9,5 +9,6 @@ content/design-log
 content/home
 content/docs
 src/skills
-public
+public/*
+!public/.well-known/
 .aiditor
