@@ -330,9 +330,9 @@
     "description": "Abstract artifact storage with ArtifactStore interface. Decouple serve pipeline from filesystem to enable BaaS deployment with pluggable custom stores."
   },
   "design-log/jay/144-per-route-server-elements": {
-    "hash": "d2180985bf09a1ce",
-    "title": "Per-Route Shared Artifacts",
-    "description": "Eliminate redundant artifacts by compiling server elements once per route. Reduce build bloat, enable browser caching, and speed up rebuilds."
+    "hash": "d5297ba04f983e3b",
+    "title": "Per-Route Server Elements",
+    "description": "Eliminate per-instance artifact duplication with per-route compilation. Reduces build bloat, BaaS cold starts, and enables persistent browser caching."
   },
   "design-log/jay/145-pluggable-jay-html-validation": {
     "hash": "c4b50b9c631f289b",
@@ -640,9 +640,9 @@
     "description": "Explore component compiler transformations in Jay: secure event extraction, JSX compilation, Astro-style syntax, and client-server code splitting…"
   },
   "design-log/jay/200-prefer-design-system-elements-validation": {
-    "hash": "b7ca53a2a73eb8c6",
-    "title": "Design-System Elements Validation",
-    "description": "Master the four core validation rules for design-system elements: template linking, component requirements, override handling, and project-level analysis."
+    "hash": "4ee15e72f6ed95f8",
+    "title": "Prefer Design-System Elements Validation",
+    "description": "Validation rules for design-system elements: templates, components, overrides. Suppressible warnings ensure consistent, managed component authoring."
   },
   "design-log/jay/201-region-system-follow-ups": {
     "hash": "9f215aa6df2a1904",
@@ -695,14 +695,14 @@
     "description": "Discover prop cascading as an alternative to React Context API that prevents property drilling while keeping component dependencies explicit."
   },
   "design-log/jay/210-broken-internal-link-validation": {
-    "hash": "2a3c533ed13ad120",
+    "hash": "30e9ea4ca1b1cdbe",
     "title": "Broken Internal Link Validation",
-    "description": "Specification for validating internal links at build/validate time to catch broken links and prevent 404 errors in production."
+    "description": "Two-stage link validation design. Static route and asset checks at build catch broken links; dynamic patterns defer to prevent 404s before shipping."
   },
   "design-log/jay/211-build-output-validation": {
-    "hash": "ec00b52e381e9847",
+    "hash": "3735e845af376695",
     "title": "Build-Output Validation",
-    "description": "Opt-in validation tier that checks enumerated URLs, rendered-content links, and per-instance SEO metadata against materialized build artifacts."
+    "description": "Pre-deploy validation of build artifacts: check enumerated URLs, rendered content links, and per-instance SEO metadata resolution."
   },
   "design-log/jay/212-agent-readability-of-generated-sites": {
     "hash": "953adda3e44de958",
@@ -740,29 +740,209 @@
     "description": "Build custom error pages for 4xx/5xx responses. Learn resolution precedence, error contracts, and how to pass error details to your page templates."
   },
   "design-log/jay/219-source-editing": {
-    "hash": "a34f07e6df0e67b6",
-    "title": "Source Editing for Contract-Bound Data",
-    "description": "Design guide for source editing of contract-bound data. Covers binding inspectors, plugin actions, write paths, and how agents edit data at its source."
+    "hash": "163083452e9df8a3",
+    "title": "Editing Contract-Bound Sources",
+    "description": "Edit contract-bound page content at the source. The dev-mode inspector maps elements to bindings, enabling direct edits through plugin guides."
   },
   "design-log/jay/22-serialized-mutable": {
     "hash": "6d7f28a0e736e7ed",
     "title": "Serializing Mutable State",
     "description": "Learn how to serialize mutable state across contexts while maintaining object identity, handling proxies, and managing revisions effectively."
   },
+  "design-log/jay/220-dev-server-allowed-hosts": {
+    "hash": "30af6de1fcfdd9e0",
+    "title": "Dev-Server Allowed Hosts",
+    "description": "Configure allowed hosts for Vite dev-server. Enable cloud preview proxies like Base44, Codespaces, Gitpod via .jay config or environment variables."
+  },
+  "design-log/jay/221-per-route-loadparams-cache-key": {
+    "hash": "a023a84095329ac9",
+    "title": "Per-Route LoadParams Cache Key",
+    "description": "Implement per-route cache keys for loadParams to prevent page-level params from sharing cache across item routes, eliminating duplicate items and 404…"
+  },
+  "design-log/jay/223-html-tag-component-name-collision": {
+    "hash": "b13b8daaa4551cb6",
+    "title": "HTML Tag Component Name Collision",
+    "description": "Learn how to fix HTML tag collisions with imported components using htmlElementTagNameMap guard. Prevents <section> and <button> from miscompiling."
+  },
+  "design-log/jay/224-dev-server-ssr-perf-exported-types-cache": {
+    "hash": "77fd1d731318a73a",
+    "title": "Dev-Server SSR Perf: Cache Exported Types",
+    "description": "Speed up SSR by caching TypeScript type analysis. Cut render time from 400–800ms to 2ms. Learn memoization, cache invalidation, and optimization roadmap."
+  },
+  "design-log/jay/225-threaded-shared-type-analysis-program": {
+    "hash": "327848c704510443",
+    "title": "Threaded Shared Type-Analysis Program",
+    "description": "Design per-scope type analysis without singletons. Create isolated contexts with persistent TypeScript programs for dev servers, builds, and tests."
+  },
+  "design-log/jay/226-interactive-ref-const-name-collides-across-sibling-sub-contracts": {
+    "hash": "ac0661aa0885390f",
+    "title": "Fixing Sibling Ref Const Collisions",
+    "description": "Fixes duplicate ref const name generation when sibling sub-contracts expose interactive tags with identical names. Generates unique ref consts per path."
+  },
+  "design-log/jay/226-stale-while-revalidate-slow-render-in-production": {
+    "hash": "4beba606161e0a1e",
+    "title": "Stale-While-Revalidate Caching",
+    "description": "Implement stale-while-revalidate caching for slow renders with configurable TTL. Manage freshness states, control cache headers, reduce latency."
+  },
+  "design-log/jay/227-new-items-in-production-render-on-miss-and-instance-index": {
+    "hash": "1c02bd1ae4ff7098",
+    "title": "Render-on-Miss & Instance Index Design",
+    "description": "Design guide for render-on-miss behavior and instance indexing. Learn cache strategy, instance identity, negative caching, and Wix deployment patterns."
+  },
+  "design-log/jay/228-create-jay-and-fresh-project-onboarding-findings": {
+    "hash": "57a4d52398b72d1d",
+    "title": "Create-Jay Onboarding: Findings & Fixes",
+    "description": "Findings and fixes from create-jay scaffolding runs. Validation failures, builder types, plugin matching, setup initialization, and reload issues."
+  },
+  "design-log/jay/229-dev-server-debug-filename-enametoolong-on-long-query": {
+    "hash": "2c6da941cad085b9",
+    "title": "Fix Debug Filename ENAMETOOLONG Errors",
+    "description": "Fix ENAMETOOLONG 500 errors in dev-server debug filenames caused by long query strings. Filenames now derived from pathname only for filesystem…"
+  },
   "design-log/jay/23-json-compare-and-patch": {
     "hash": "138970f1ae14bb83",
     "title": "JSON Compare And Patch",
     "description": "Compare JSON patching algorithms. Review implementations, performance characteristics, and technical trade-offs to select the best approach for your needs."
+  },
+  "design-log/jay/230-request-cookies-for-server-actions": {
+    "hash": "af9e0541cb48bd26",
+    "title": "Request Cookies For Server Actions",
+    "description": "Read and set cookies in server actions. Learn the .withRequest() builder API, security defaults, caching rules, and CSRF protection for credentials."
+  },
+  "design-log/jay/231-editing-policy-plugin": {
+    "hash": "1152190ae9db6f8b",
+    "title": "Editing Policy Plugin",
+    "description": "Editing policy plugin for Jay. Design specification covering change validation, baseline-candidate comparison, and role-based enforcement."
+  },
+  "design-log/jay/232-project-level-validators-for-plugins": {
+    "hash": "b3b196b1f7f71a23",
+    "title": "Project-Level Validators For Plugins",
+    "description": "Design project-level validators for plugins to decouple framework checks. Move SEO, policy, and discovery validation into configurable, versioned plugins."
+  },
+  "design-log/jay/233-semantic-rule-verification": {
+    "hash": "b1b7225db39779d9",
+    "title": "Semantic Rule Verification",
+    "description": "Implementation guide for semantic rule verification covering designSystemOnly, from-template, and sync rule types in policy enforcement."
+  },
+  "design-log/jay/234-action-runtime-security-hardening": {
+    "hash": "9aa48ba07b243704",
+    "title": "Action Runtime Security Hardening",
+    "description": "Secure action runtime against cross-origin requests, validate GET with cookies, enforce body size limits, and handle errors safely in production."
+  },
+  "design-log/jay/235-boolean-attributes-and-fresh-project-validation": {
+    "hash": "d84eb350c2c4b680",
+    "title": "Boolean Attributes on Headless Data",
+    "description": "QA fixes for boolean attributes on headless data. Details checked property implementation, SSR rendering behavior, and fresh-project validation issues."
+  },
+  "design-log/jay/236-page-contract-freezes-keyed-headless-text-and-if-bindings": {
+    "hash": "91180078a8c31c8b",
+    "title": "Page Contracts Freeze Keyed Headless",
+    "description": "Page contracts with interactive tags freeze keyed headless text and conditional bindings. Debug this phase-aware hydration issue and understand the fix."
+  },
+  "design-log/jay/237-share-plugin": {
+    "hash": "833e178f408d0b53",
+    "title": "Sharing Jay Plugins via Git",
+    "description": "Share Jay plugins through Git repositories with the Share framework. Learn how to link, publish, pull, restore, and manage plugin versions."
+  },
+  "design-log/jay/238-plugin-theme-travels-with-its-components": {
+    "hash": "1d8c1a0d1e1d82dc",
+    "title": "Plugin Theme Travels With Components",
+    "description": "Master plugin styling: automatically include component stylesheets via plugin.yaml. Covers CSS pipeline transport, deduplication, and load ordering."
+  },
+  "design-log/jay/239-deferred-action-results-for-gateway-timeouts": {
+    "hash": "2d4fafa81fb786a3",
+    "title": "Deferred action results for gateways",
+    "description": "Long-request polling for actions exceeding gateway timeouts. Server tickets with HMAC signatures ensure single execution even across client retries."
   },
   "design-log/jay/24-refactor-refs": {
     "hash": "13c5772ffd9a7aca",
     "title": "Refactor Refs: New Pattern",
     "description": "Learn to refactor refs by creating them before rendering. Eliminate circular dependencies and API inconsistencies with the new architecture pattern."
   },
+  "design-log/jay/240-unified-config-env-overrides": {
+    "hash": "6086f30409452ff2",
+    "title": "Unified Config with Env Overrides",
+    "description": "Override configuration with environment variables. Unified registry-based mechanism with explicit precedence rules and deployment-environment support."
+  },
+  "design-log/jay/241-dev-only-project-pages": {
+    "hash": "862e1793c63e1eb7",
+    "title": "Dev-Only Project Pages",
+    "description": "Mark pages as dev-only in Jay to prevent production leaks. Covers meta tag implementation, route scanning, build exclusion, and validation checks."
+  },
+  "design-log/jay/241-parent-binding-across-a-region-boundary": {
+    "hash": "9462ba1348694a47",
+    "title": "Parent Binding Across Region Boundaries",
+    "description": "$parent binding enables region bodies to access enclosing scope. Design log with implementation details, technical decisions, and specifications."
+  },
+  "design-log/jay/242-html-string-xss-sanitization": {
+    "hash": "51955df68aba9d9a",
+    "title": "Html-String XSS Sanitization",
+    "description": "Prevent XSS vulnerabilities in html-string bindings with validation rules, escape mechanisms, and server-side sanitization strategies."
+  },
+  "design-log/jay/242-hydrate-dynamic-element-child-alignment": {
+    "hash": "610c7daa4903841a",
+    "title": "Hydrate Dynamic Element Child Alignment",
+    "description": "Fixing adoptDynamicElement hydration: aligns children with DOM using two-pass claiming. Properly handles dynamic conditionals, forEach, and text nodes."
+  },
+  "design-log/jay/243-ssr-placeholder-per-child": {
+    "hash": "4c63ba28d9a53ae9",
+    "title": "Coordinates for Absent Children",
+    "description": "Design approach using coordinate comments to handle absent children and dynamic text in SSR, preventing text node merging during client hydration."
+  },
+  "design-log/jay/244-hydration-follow-ups": {
+    "hash": "72ae9605bf6d901f",
+    "title": "Hydration: Text Binding & Async Groups",
+    "description": "Classify text bindings by expression grammar, implement async group handling, and validate loose body text to ensure proper hydration synchronization."
+  },
+  "design-log/jay/244-keyboard-focus-inert-and-dialogs": {
+    "hash": "fa9cadfa283c4959",
+    "title": "Keyboard Focus, Inert & Dialogs",
+    "description": "Master keyboard focus, inert, and modal dialogs. Learn focus trapping, scroll locking, and accessibility validation best practices for web developers."
+  },
+  "design-log/jay/245-form-hints-autocomplete-and-validation-styling-rules": {
+    "hash": "f73dc7ba6498ba1b",
+    "title": "Form Validation & Autocomplete Rules",
+    "description": "11 validation rules for accessible forms covering hints, autocomplete, validation styling, and CSS. Prevents common AI mistakes in form development."
+  },
+  "design-log/jay/248-swipe-and-touch-gesture-validations": {
+    "hash": "d778dc3b3d7ce37d",
+    "title": "Swipe And Touch Gesture Validations",
+    "description": "Discover validation rules for swipe and touch gestures, including scroll-snap, keyboard-accessible carousels, and proper touch event listener patterns."
+  },
+  "design-log/jay/249-inp-responsiveness-validations": {
+    "hash": "90e22ef26b6528ad",
+    "title": "INP Responsiveness Validations",
+    "description": "INP validation rules detect blocking dialogs, setTimeout(0), inline handlers, and CSS issues. Includes TypeScript scanning, guides, and suppression syntax."
+  },
   "design-log/jay/25-building-the-compiler": {
     "hash": "1c674773471f12a9",
     "title": "Building a Code Splitting Compiler",
     "description": "Discover code splitting compiler development with TypeScript transformers, pattern matching, function extraction, and transformation strategies."
+  },
+  "design-log/jay/250-compiler-string-literal-escaping": {
+    "hash": "17de1113a389e220",
+    "title": "Compiler String Literal Escaping",
+    "description": "String literal escaping in compilers. Defines helper functions and rules for safely handling special characters in HTML, CSS, React, and SSR targets."
+  },
+  "design-log/jay/251-dev-server-stale-page-after-delete-and-recreate": {
+    "hash": "a2ce220ce6eb5425",
+    "title": "Dev Server Stale Cache After Delete",
+    "description": "Fix for dev server serving stale pre-rendered pages after file delete and recreate. Extends cache invalidation to file add and unlink events."
+  },
+  "design-log/jay/252-reduced-motion-validation": {
+    "hash": "35eeee2010540b60",
+    "title": "Reduced Motion Validation",
+    "description": "Learn reduced-motion validation rules for CSS and JS that prevent accessibility issues. Implement six CSS and one JS rule that safely respect user motion…"
+  },
+  "design-log/jay/253-server-target-invalid-binding-validations": {
+    "hash": "e519122b3325adc8",
+    "title": "Server Target Binding Validations",
+    "description": "Learn how the Jay HTML compiler's server target converts invalid binding expressions to validation errors instead of TypeErrors for better handling."
+  },
+  "design-log/jay/255-reactive-flush-warns-on-dropped-backward-writes": {
+    "hash": "8a8c9396c28bbb91",
+    "title": "Reactive Flush Backward Write Warnings",
+    "description": "Design log implementing visible warnings for silent backward write drops in reactive flush. Implementation approach, decisions, and dedup mechanics."
   },
   "design-log/jay/26-jay-start-compiling-sandbox-application": {
     "hash": "d7926b1ae2d11386",
@@ -1165,9 +1345,9 @@
     "description": "Hydration coordinate alignment bugs: forEach child prefixes, conditional ref counters, and container coordinates. Root cause analysis and design fixes."
   },
   "design-log/jay/index": {
-    "hash": "1b76be38dbd83c3c",
+    "hash": "cd0c11173009f55d",
     "title": "Design Log Index",
-    "description": "Index of Jay design logs organized by topic. Quickly find design decisions, implementation status, and architectural patterns."
+    "description": "Quick reference for Jay design logs. Find architecture, template, and rendering decisions organized by topic with implementation status tags."
   },
   "design-log/website/01-design-log-import": {
     "hash": "4cca3a0a5010cc46",
@@ -1225,9 +1405,9 @@
     "description": "Design guide for enhancing product price filters with predefined ranges, dual sliders, and dynamic bounds computed from Wix API aggregations."
   },
   "design-log/wix/05-wix-data-plugin": {
-    "hash": "721a73321e566ec4",
-    "title": "Wix Data Plugin Design",
-    "description": "Build headless CMS components from Wix Data collections using dynamic contracts. Understand configuration, schema discovery, and component patterns."
+    "hash": "1ebe5f13c370deb1",
+    "title": "Wix Data Plugin for Jay Framework",
+    "description": "Design guide for Wix Data plugin architecture. Learn schema discovery, dynamic contracts, component generation, and configuration strategy."
   },
   "design-log/wix/06-wix-stores-v1-package": {
     "hash": "689e4d46e6cfa638",
@@ -1290,9 +1470,9 @@
     "description": "Create a related-products component that displays products from the same category with product cards and quick-add functionality for e-commerce sites."
   },
   "design-log/wix/18-wix-members-package": {
-    "hash": "884bd473b71a868d",
-    "title": "Wix Members Package Design",
-    "description": "Implement Wix member authentication with OAuthStrategy. Covers login, registration, email verification, CAPTCHA, token storage, and password recovery."
+    "hash": "a15fd8c0966f371b",
+    "title": "Wix Members Authentication",
+    "description": "Wix member authentication guide. Learn OAuthStrategy, login/registration flows, state machines, token storage, password recovery, and CAPTCHA integration."
   },
   "design-log/wix/19-wix-media-plugin": {
     "hash": "d5fdb7c2737eef1a",
@@ -1350,9 +1530,9 @@
     "description": "Prevent broken images on Wix CDN by validating static filenames. Catch spaces before deployment—CDN converts them to hyphens, breaking references."
   },
   "design-log/wix/29-app-strategy-support": {
-    "hash": "11a23ce8221e4840",
-    "title": "Configure App Strategy",
-    "description": "Configure AppStrategy for wix-server-client server authentication. Site-level access with automated credential retrieval, eliminating manual setup prompts."
+    "hash": "71249250a43a8008",
+    "title": "App Strategy Support",
+    "description": "Add AppStrategy to wix-server-client for site-level authentication using appId and appSecret. Automate credential setup via Dev Center."
   },
   "design-log/wix/30-baas-deploy-operations": {
     "hash": "9dbf456b94817d35",
@@ -1374,10 +1554,145 @@
     "title": "Wix Pro Gallery Component Design",
     "description": "Headless Wix Pro Gallery component design for Jay sites featuring live item loading, slideshow navigation controls, and template-driven layout options."
   },
+  "design-log/wix/34-direct-member-login": {
+    "hash": "c291d8a0fc315481",
+    "title": "Direct Member Login",
+    "description": "Create on-page member login and signup with OAuth tokens, email verification, password recovery, and persistent session management."
+  },
+  "design-log/wix/35-wix-bookings-browser-context": {
+    "hash": "58b7faf63cc900d6",
+    "title": "Wix Bookings Browser Implementation",
+    "description": "Implement Wix bookings in the browser for OAuth-authenticated users. Covers service discovery, slot availability, booking creation, and order management."
+  },
+  "design-log/wix/36-slow-render-swr-and-render-on-miss-on-wix": {
+    "hash": "d7e529522b69338e",
+    "title": "SWR and Render-on-Miss on Wix",
+    "description": "Design log on stale-while-revalidate and render-on-miss patterns for Wix deployments, including artifact storage and per-instance indexing strategies."
+  },
+  "design-log/wix/37-baas-entry-project-action-registration": {
+    "hash": "f7db230741673d69",
+    "title": "BaaS Project Action Registration",
+    "description": "Design guide for registering project actions in BaaS entry. Addresses the 404 ACTION_NOT_FOUND bug and provides minimal implementation details."
+  },
+  "design-log/wix/38-dashboard-urls-for-plugin-content": {
+    "hash": "dccdb6863007acd7",
+    "title": "Dashboard URLs for Plugin Content",
+    "description": "Dashboard URL guide for Jay plugins. Implement getDashboardUrl, manage plugin contracts, and follow best practices for editing bound plugin content."
+  },
+  "design-log/wix/39-materialized-contract-editing-guides": {
+    "hash": "7d7e04a5f8fe3f02",
+    "title": "Materialized Contract Editing Guides",
+    "description": "Machine-readable editing guides for wix-data contracts. Agents resolve collections, access dashboard procedures, and safely edit bound CMS content."
+  },
+  "design-log/wix/40-per-form-contracts-for-wix-forms": {
+    "hash": "8bad78262dbe7716",
+    "title": "Per-Form Contracts for Wix Forms",
+    "description": "Generate dynamic per-form contracts for Wix Forms. Discover how to move from generic to form-specific contracts with automatic schema generation."
+  },
+  "design-log/wix/41-general-forms-infrastructure": {
+    "hash": "3209925e0f81489a",
+    "title": "General Forms Infrastructure",
+    "description": "Build production forms with prefill, live validation, state management, hidden values, and custom UI patterns using reusable forms infrastructure."
+  },
+  "design-log/wix/42-server-side-submission-hook-for-wix-forms": {
+    "hash": "0cd2a9276ef15bf5",
+    "title": "Server-Side Form Submission Hooks",
+    "description": "Build server-side form submission hooks with session authentication, Wix API client integration, and error handling for wix-forms."
+  },
+  "design-log/wix/43-act-as-the-caller": {
+    "hash": "81bf0a41b4c414d6",
+    "title": "Caller Authentication Implementation",
+    "description": "Implement caller authentication for forms and data operations, ensuring the correct user submits requests and preventing anonymous fallback."
+  },
+  "design-log/wix/44-checkbox-group-multiselect-and-native-submit-guard": {
+    "hash": "6bab3b178c7154b1",
+    "title": "Checkbox Multiselect & Form Submit Guard",
+    "description": "Checkbox multiselect and native form submit guard implementation. Technical guide for option refs, toggle handlers, and form state management."
+  },
+  "design-log/wix/45-locale-neutral-submit-outcome-for-wix-forms": {
+    "hash": "eba79e545b9957b6",
+    "title": "Locale-Neutral Submit Outcome",
+    "description": "Enum variants for form submission states and failures in wix-forms, enabling locale-neutral outcomes and custom messaging without matching English text."
+  },
+  "design-log/wix/46-locale-neutral-outcomes-for-wix-bookings": {
+    "hash": "c1c2e6511500cbbb",
+    "title": "Locale-Neutral Booking Outcomes",
+    "description": "Implement enum-based booking outcomes to decouple hardcoded English. Define error codes and states for multi-language support and flexible UX."
+  },
+  "design-log/wix/47-wix-forms-release-security-gate": {
+    "hash": "563cca55357908da",
+    "title": "Release Security Gate",
+    "description": "Security gate: maps findings to implementation logs, defines shared decisions, and documents accepted risks for secure releases."
+  },
+  "design-log/wix/48-wix-server-client-session-cookie-hardening": {
+    "hash": "c003fd5cfb38771b",
+    "title": "Secure Session Cookie Hardening",
+    "description": "Harden session cookies with access-token-only storage, enforce HTTPS, limit size to 3KB, and migrate from legacy two-token format."
+  },
+  "design-log/wix/49-wix-api-path-safety": {
+    "hash": "4fa83084b4e976fe",
+    "title": "Preventing API Path Injection",
+    "description": "Prevent API path injection attacks with path guards and form ID validation. Technical implementation guide for securing Wix API endpoints."
+  },
+  "design-log/wix/50-wix-forms-submit-access-policy": {
+    "hash": "ffdce0093150a8de",
+    "title": "Form Submit Access Policy",
+    "description": "Secure form submissions with allowlisting and session validation. Guide for wix-forms access policy, hooks, and permission enforcement decisions."
+  },
+  "design-log/wix/51-address-and-composite-form-fields": {
+    "hash": "8cd65c00aa8d9474",
+    "title": "Address And Composite Form Fields",
+    "description": "Guide for implementing address and composite form fields. Covers classification, validation, and integration with Wix Forms and Bookings services."
+  },
+  "design-log/wix/52-address-fields-in-wix-forms-and-wix-bookings": {
+    "hash": "4b228098d59d2075",
+    "title": "Address Fields in Wix Forms & Bookings",
+    "description": "Technical guide for implementing address fields in Wix Forms and Bookings. Covers API integration, layout management, validation, and caching."
+  },
+  "design-log/wix/53-page-owned-validation-hook-outcomes-and-fresh-control-values-for-wix-forms": {
+    "hash": "0369027a48479dd2",
+    "title": "Form Validation & Hook Outcomes",
+    "description": "Form validation with late-complain timing, hook outcomes, and control refresh. Includes accessibility features, blur/submit behavior, and server honeypot."
+  },
+  "design-log/wix/54-site-scoped-app-strategy": {
+    "hash": "a7c5527ac4851a26",
+    "title": "Site-Scoped App Strategy",
+    "description": "Configure site-scoped app authentication for Wix SDK using appId, appSecret, siteId, and instanceId for secure, app-only site access."
+  },
+  "design-log/wix/55-wix-validation-parity-for-wix-forms": {
+    "hash": "eb3a1d58ea7a544d",
+    "title": "Wix Forms Validation Parity",
+    "description": "Implement validation parity between wix-forms and Wix. Covers format rules, server error mapping, and phone normalization for consistent field validation."
+  },
+  "design-log/wix/56-user-token-contributor-auth-strategy-poc": {
+    "hash": "b21ec371b76d8772",
+    "title": "User Token Authentication Strategy",
+    "description": "Proof of concept for Wix user-token authentication. Explores least-privilege contributor identity and verifies data plane compatibility."
+  },
+  "design-log/wix/57-trimmed-echo-hook-field-errors-and-submit-start-for-wix-forms": {
+    "hash": "0ff67aec27d5e7ef",
+    "title": "Trimmed Values, Hook Field Errors & Submit",
+    "description": "Implementation guide for form value trimming, hook field errors, and form submit start lifecycle in wix-forms plugin development."
+  },
+  "design-log/wix/58-e-164-participant-phones-for-wix-bookings": {
+    "hash": "338148b63028a655",
+    "title": "E.164 Participant Phones For Wix-Bookings",
+    "description": "Learn how participant phones are normalized to E.164 format in Wix-Bookings forms. Covers validation, error handling, and implementation details."
+  },
+  "design-log/wix/59-blur-found-field-errors-announced-through-statusmessage": {
+    "hash": "758a8ee7a718eeea",
+    "title": "Announcing Blur Field Errors",
+    "description": "Accessible form error announcements triggered on field blur. Covers statusMessage implementation, VoiceOver testing, and createBlurAnnouncer API."
+  },
+  "design-log/wix/60-participant-form-service-visibility-and-errors": {
+    "hash": "9913906fa240c2fa",
+    "title": "Participant Form Service Visibility",
+    "description": "Guide to participant form service visibility and error handling. Covers visibility rules, ID validation, error responses, and API specifications."
+  },
   "design-log/wix/readme": {
-    "hash": "25c5a1b5a72ac819",
+    "hash": "daf86c9ebea7ff7f",
     "title": "Wix Monorepo Design Log",
-    "description": "Design documentation for Jay Framework's Wix integration, covering e-commerce, data management, and deployment across 33 specifications."
+    "description": "Design guide for Wix integration packages. Covers product pages, shopping cart, checkout, plugins, and deployment with 40+ technical specifications."
   },
   "docs/contracts/component-contracts": {
     "hash": "c72cd8e8ff4c262f",
@@ -1400,19 +1715,24 @@
     "description": "Page contracts define type-safe page-level data for routes. Learn when to use them, file structure, dynamic route parameters, and plugin integration."
   },
   "docs/contracts/syntax": {
-    "hash": "b5bbb81036e55fdf",
+    "hash": "7899627dbc252432",
     "title": "Contract Syntax Reference",
-    "description": "Complete YAML syntax reference for contracts. Learn tag types, rendering phases, props, params, sub-contracts, and validation rules."
+    "description": "Define AI agent contracts in YAML: learn tag types, rendering phases, props, params, nested objects, arrays, and async data handling."
   },
   "docs/designer/a11y-patterns": {
-    "hash": "4c8a05a85793a14d",
+    "hash": "1081dd2b031241f6",
     "title": "Accessible Patterns for Jay-HTML",
-    "description": "Essential accessibility patterns for Jay-HTML: fix validation errors in images, forms, buttons, nested elements, IDs, and media with best practices."
+    "description": "Learn accessible HTML patterns and validation fixes. Master images, forms, buttons, ARIA, labels, and nested interactive elements."
   },
   "docs/designer/accordion": {
     "hash": "84abd4c906220e4b",
     "title": "Native HTML Accordion",
     "description": "Build collapsible accordion sections using native HTML `<details>` and `<summary>`. Fully accessible, SEO-friendly, and requires no component library."
+  },
+  "docs/designer/aiditor-galleries": {
+    "hash": "0a3d6c5cfb7c92f1",
+    "title": "Headless Gallery Engine & Pointer Tracker",
+    "description": "Create responsive galleries with swipe, keyboard, autoplay, and lightbox. CSS variants include fade, slide, coverflow, 3D ring, and cube effects."
   },
   "docs/designer/cli-commands": {
     "hash": "e802e8417796d021",
@@ -1420,9 +1740,9 @@
     "description": "Complete reference for jay-stack CLI commands including setup, validation, agent-kit generation, and design-system syncing for the Designer Agent Kit."
   },
   "docs/designer/click-popover": {
-    "hash": "6eb2d1c51f30b762",
-    "title": "Click Popover: Light Dismiss Dialog",
-    "description": "Create button-triggered popovers with native HTML Popover API. Features light-dismiss on outside click and native accessibility with keyboard support."
+    "hash": "fd963abe55b1f224",
+    "title": "Click Popover",
+    "description": "Implement click-triggered popovers using the Popover API. Pure HTML, CSS transitions, and built-in accessibility—no component needed."
   },
   "docs/designer/clipboard-copy": {
     "hash": "a4c20aa84f689540",
@@ -1430,9 +1750,9 @@
     "description": "Headless copy-to-clipboard component with automatic 'Copied!' feedback. Features aria-live accessibility support and ViewState integration."
   },
   "docs/designer/contracts-and-plugins": {
-    "hash": "42c9486b201e9d17",
-    "title": "Contracts and Plugins",
-    "description": "Learn contracts and plugins in Designer Agent Kit. Discover design-system indices, learn plugin schemas, and master component integration patterns."
+    "hash": "75be5ed280cdf333",
+    "title": "Understanding Contracts & Plugins",
+    "description": "Discover and implement design system components using plugin contracts. Master plugins-index.yaml, plugin.yaml, and component discovery effectively."
   },
   "docs/designer/data-files-usage": {
     "hash": "6382eab31ad90371",
@@ -1440,34 +1760,49 @@
     "description": "Render structured data from CSV, YAML, JSON, and JSONL files as lists, item pages, or single items. Define schemas and contracts for static datasets."
   },
   "docs/designer/design-system": {
-    "hash": "6f82fba43127f67a",
-    "title": "DESIGN.md Documentation",
-    "description": "Create design systems using DESIGN.md files. Define tokens for colors, typography, spacing, and components with built-in validation and inheritance rules."
+    "hash": "343716f750d3c533",
+    "title": "Design Tokens Reference",
+    "description": "Define design tokens in DESIGN.md to manage colors, typography, spacing, breakpoints, and components. Enforce design consistency with built-in validation."
   },
   "docs/designer/design-system-guide": {
-    "hash": "5c0e8d4157cc9f84",
-    "title": "Design-System Elements: Create, Validate, Sync",
-    "description": "Build reusable components with design-system elements. Learn templating, flattening, validation, and syncing to manage instances and control drift."
+    "hash": "9f93dd85e1400465",
+    "title": "Design-System Elements",
+    "description": "Create and use reusable design-system elements. Learn how to flatten components, detect drift from source, and sync changes while preserving your edits."
+  },
+  "docs/designer/error-pages-guide": {
+    "hash": "cdda8561652963f2",
+    "title": "Create Error Pages",
+    "description": "Learn to create custom error pages for HTTP status codes like 404 and 5xx. Understand status tokens, resolution order, and how to bind error data in pages."
+  },
+  "docs/designer/focus-and-dialogs": {
+    "hash": "ebe58a61c7272108",
+    "title": "Focus and Dialogs in Jay-HTML",
+    "description": "Keyboard focus and dialogs in Jay-HTML. Learn modal patterns, popovers, focus management, scroll locks, and a11y best practices for accessible components."
   },
   "docs/designer/font-fallback-patterns": {
     "hash": "8ba60cf6c174e97d",
     "title": "Metric-Matched Font Fallbacks",
     "description": "Create metric-matched font fallback CSS rules to prevent layout shift and FOUT. Learn CSS patterns, use automated tools, and explore common font pairs."
   },
+  "docs/designer/forms-and-autofill": {
+    "hash": "ac8be63b41dd1be5",
+    "title": "Form Accessibility & Autofill",
+    "description": "Master form accessibility with proper labels, hints, error messages, and validation styling. Learn autofill best practices and pass a11y audits."
+  },
   "docs/designer/instructions": {
-    "hash": "2e3637decb6e6860",
+    "hash": "5855a2f3b612d311",
     "title": "Jay Stack Agent Kit",
-    "description": "Complete guide for building Jay Stack pages. Master jay-html templates, contracts, plugins, and rendering phases with detailed workflows."
+    "description": "Build jay-html pages for Jay Stack. Learn plugins, contracts, rendering phases, and the complete workflow for creating headless full-stack components."
   },
   "docs/designer/jay-html-components": {
-    "hash": "c322b52214968e67",
-    "title": "Component Import Patterns in Jay-HTML",
-    "description": "Learn key-based and instance-based patterns for importing Jay-HTML headless components. Configure templates, bind props, and compose pages effectively."
+    "hash": "afaadd3a3da98e7d",
+    "title": "Jay-HTML Component Imports",
+    "description": "Master Jay headless component imports with key-based and instance-based patterns. Learn templates, props, and data bindings for scalable pages."
   },
   "docs/designer/jay-html-styling": {
-    "hash": "5bd7bbaac63452e4",
-    "title": "Styling Guide for Jay-HTML Components",
-    "description": "Complete Jay-HTML styling reference: inline CSS, external stylesheets, dynamic style and class bindings, conditional patterns, and design-system @scope."
+    "hash": "3cf5a47101967177",
+    "title": "Jay-HTML Styling & Class Binding",
+    "description": "Master Jay-HTML styling: inline styles, dynamic bindings, conditional classes, design-system regions, and viewport optimization."
   },
   "docs/designer/jay-html-syntax": {
     "hash": "0436a50ecdb50620",
@@ -1475,9 +1810,9 @@
     "description": "Build AI-designed web pages with Jay-HTML data bindings. Learn component types, nesting rules, validation, and template syntax for dynamic content."
   },
   "docs/designer/jay-html-template-syntax": {
-    "hash": "7a693d0c438b2d37",
+    "hash": "992313ce851a9090",
     "title": "Jay-HTML Template Syntax",
-    "description": "Learn to write Jay-HTML templates: master data bindings, conditional rendering, boolean attributes, and dynamic head tags for modern web apps."
+    "description": "Learn Jay-HTML template syntax: data bindings, expressions, boolean attributes, component imports, and SEO head tag support for dynamic templates."
   },
   "docs/designer/letter-split": {
     "hash": "9eb2515ce77d315f",
@@ -1495,19 +1830,24 @@
     "description": "Implement active menu items, section highlighting, and two-level sidebars using conditional class bindings with === and ^= operators."
   },
   "docs/designer/popover-menu": {
-    "hash": "a12e330e6cad43f1",
-    "title": "Popover Menu Component",
-    "description": "Hover-triggered popover menu component with CSS Anchor Positioning, accessibility features, and active state indicators for dropdowns."
+    "hash": "e8f562f850f9e7c9",
+    "title": "Popover Menu",
+    "description": "Build hover-triggered dropdown menus using this headless component. Features CSS Anchor Positioning, accessibility support, and active states."
   },
   "docs/designer/project-structure": {
     "hash": "899fc19253c51c08",
     "title": "Project Directory Structure",
     "description": "Discover how jay-stack projects are organized. Learn the directory structure, where to create pages and components, and how styling and theming works."
   },
+  "docs/designer/reduced-motion": {
+    "hash": "cc9a1fe7c755739a",
+    "title": "Reduced motion CSS patterns",
+    "description": "Implement reduced motion CSS safely. Learn animation patterns, support users with vestibular disorders, and respect prefers-reduced-motion preferences."
+  },
   "docs/designer/routing": {
-    "hash": "11896ab2fd7d760b",
+    "hash": "18ccd26ea5d7e2ea",
     "title": "Directory-Based Routing",
-    "description": "Learn to build dynamic routes using directory-based routing. Master dynamic parameters, optional segments, catch-all routes, route priority, and static…"
+    "description": "Master directory-based routing in Jay. Learn dynamic segments, route priority, error pages, and advanced patterns for scalable web applications."
   },
   "docs/designer/script-tags": {
     "hash": "a5337e653270bdc4",
@@ -1515,9 +1855,9 @@
     "description": "Master third-party scripts in Jay-HTML with the jay-script attribute. Learn best practices for analytics, chat widgets, tag managers, and placement."
   },
   "docs/designer/scroll-carousel": {
-    "hash": "95d7be46902d0b9e",
+    "hash": "ad4659de4447e743",
     "title": "Scroll Carousel Component",
-    "description": "Headless scroll carousel with CSS snap scroll. Two patterns: arrow navigation or snap-to-center gallery. Native touch and drag support, fully accessible."
+    "description": "Headless carousel with arrow navigation or snap-to-center gallery. CSS scroll snap, keyboard navigation, drag support, and full touch accessibility."
   },
   "docs/designer/spring-button-hover": {
     "hash": "72bd023aaaaf8712",
@@ -1528,6 +1868,11 @@
     "hash": "74d9a4066d0325ca",
     "title": "Sticky header with scroll morphing",
     "description": "Sticky header that morphs on scroll, compressing padding and revealing a wavy edge. Uses CSS animation-timeline for smooth scroll-driven effects."
+  },
+  "docs/designer/swipe-gestures": {
+    "hash": "124269e184441b1f",
+    "title": "Swipe and Touch Gestures in Jay-HTML",
+    "description": "Build swipeable carousels and galleries with CSS scroll snap. Fix touch gesture warnings and ensure keyboard accessibility with best practices."
   },
   "docs/designer/tabs": {
     "hash": "9ce027a6715be2c4",
@@ -1545,9 +1890,9 @@
     "description": "Build accessible hover tooltips with pure CSS using the ::after pseudo-element. Code examples include ARIA labels for screen reader support."
   },
   "docs/designer/validation-guide": {
-    "hash": "48b736a433ecf2ff",
+    "hash": "2533cf87786a2d41",
     "title": "Understanding Validation Output",
-    "description": "Understand how jay-stack validates your HTML templates, what's checked, and how to interpret and fix warnings and errors."
+    "description": "Discover what jay-stack validate analyzes in static templates, the difference between errors and warnings, and how to interpret validation results."
   },
   "docs/designer/validation-tier-2-guide": {
     "hash": "53dfcdde27c815ec",
@@ -1575,9 +1920,9 @@
     "description": "Manage immutable ViewState updates in Jay with signals, JSON Patch operations, and reactive arrays without direct mutations."
   },
   "docs/developer/component-refs": {
-    "hash": "3ef9874fc57398f8",
+    "hash": "93db959df0be949b",
     "title": "Component Refs",
-    "description": "Type-safe DOM element access with component refs. Learn single refs, collection refs, event handling, and element interactions."
+    "description": "Component refs provide type-safe DOM element access in Jay Stack. Learn single refs, collection refs, methods, element types, and best practices."
   },
   "docs/developer/component-state": {
     "hash": "a63806850aa6bb7a",
@@ -1585,24 +1930,34 @@
     "description": "Reactive state management hooks for interactive components. Learn createSignal, createMemo, createEffect, and createEvent for client-side behavior."
   },
   "docs/developer/configuration": {
-    "hash": "3ab9eb9c4713784c",
+    "hash": "c6b006b7224728d5",
     "title": "Project Configuration",
-    "description": "Set up your development environment with .jay configuration files, manage plugin settings, initialize projects, and control npm scripts."
+    "description": "Define Jay Stack project settings via .jay configuration file. Configure dev server ports, component paths, plugins, and project initialization."
   },
   "docs/developer/dev-server-service": {
-    "hash": "b687f44eddf5ca41",
+    "hash": "f6ca769459f2fef2",
     "title": "Dev Server Service API",
-    "description": "Service API for listing routes, loading parameters, and managing frozen page states in design boards, CLI tools, and plugins."
+    "description": "List routes, load parameters, manage ViewState freezes via Dev Server Service API with service injection, direct access, and editor protocol streaming."
+  },
+  "docs/developer/error-pages-guide": {
+    "hash": "d0ecda30672d05f2",
+    "title": "Returning Errors in Jay",
+    "description": "Return enriched errors from Jay page renders. Master error constructors, custom metadata, page resolution by status code, and RenderPipeline API patterns."
+  },
+  "docs/developer/html-safety": {
+    "hash": "98733e33fa6eec2f",
+    "title": "HTML Safety and XSS Prevention",
+    "description": "Learn safe HTML handling and XSS prevention: when to use html-string, proper escaping practices, server-side sanitization, and avoiding raw HTML sinks."
   },
   "docs/developer/instructions": {
-    "hash": "7859ccd8bb8af584",
-    "title": "Developer Guide",
-    "description": "Master Jay Stack development. Comprehensive guides covering project setup, routing, components, contracts, state management, and architecture."
+    "hash": "5e9ddee63f796b7f",
+    "title": "Jay Stack Developer Guide",
+    "description": "Developer guide for jay-stack projects. Learn setup, routing, components, contracts, shared components, services, and validation workflows."
   },
   "docs/developer/page-components": {
-    "hash": "c9bcd185bb259377",
+    "hash": "187fc8803fac7723",
     "title": "Page Components",
-    "description": "Create page components with makeJayStackComponent for multi-phase rendering. Handle params, interactivity, and template refs in your Jay pages."
+    "description": "Create page components using makeJayStackComponent with separate rendering phases, dynamic route params, and client-side interactivity."
   },
   "docs/developer/page-contracts": {
     "hash": "fdfc417e2cce4253",
@@ -1610,64 +1965,89 @@
     "description": "Learn page contracts in the Jay Stack: define type-safe page-level data, handle dynamic routes with params, and integrate with plugin contracts."
   },
   "docs/developer/project-structure": {
-    "hash": "62c2b839c39f2245",
+    "hash": "5cd323706531ada2",
     "title": "Project Structure",
-    "description": "Explore the complete directory layout of jay-stack projects, including components, pages, theming, and what you need to create."
+    "description": "Understand jay-stack project structure: directory layout, files agents create, CSS theme organization, and stylesheet linking patterns."
   },
   "docs/developer/publish-skills-guide": {
     "hash": "a458c52a8c8fe035",
     "title": "Publishing Agent Skills",
     "description": "Publish discoverable agent skills for your website. Learn how to create, configure, and publish SKILL.md files that agents can find and use."
   },
+  "docs/developer/query-param-pages": {
+    "hash": "b135d84f459c21d1",
+    "title": "Query-Param Pages: Precompute Defaults",
+    "description": "Optimize query-param pages by precomputing defaults at build time. Avoid redundant per-request fetches and improve page load performance."
+  },
   "docs/developer/render-results": {
-    "hash": "d013315d653f03e2",
-    "title": "Render Results",
-    "description": "Learn how to return render results with ViewState and CarryForward data, handle errors and redirects, and compose complex rendering logic."
+    "hash": "6ed56c859adac712",
+    "title": "Handling Render Results",
+    "description": "Learn how render results work with phaseOutput. Manage ViewState, CarryForward, response headers, cache freshness, cookies, and error handling."
+  },
+  "docs/developer/responsiveness-guide": {
+    "hash": "3c3a7c5d2c9cab26",
+    "title": "Optimize INP & Responsiveness",
+    "description": "Optimize INP for responsive interactions under 200ms. Learn techniques: data handling, feedback display, event management, and efficient handlers."
   },
   "docs/developer/routing": {
-    "hash": "52f8d987ad218b13",
+    "hash": "b391c1591305eddc",
     "title": "Directory-Based Routing",
-    "description": "Implement file system routing: map directories to URLs with dynamic parameters, static overrides, catch-all patterns, and route priority rules."
+    "description": "Understand directory-based routing: transform file structure into URLs with dynamic parameters, optional segments, catch-alls, and static overrides."
   },
   "docs/developer/seo-guide": {
     "hash": "75b7eec076933dda",
     "title": "Inject SEO Head Tags",
     "description": "Learn to inject SEO head tags during server-side rendering. Covers HeadTag interface, meta tags, Open Graph, Twitter Cards, and JSON-LD."
   },
+  "docs/devops/configuration": {
+    "hash": "a3ed3b441d139d9d",
+    "title": "Configuration (.jay) — file keys and env overrides",
+    "description": "Reference all .jay configuration keys and environment variable overrides. Master precedence rules and defaults for every Jay Stack setting."
+  },
   "docs/devops/fetch-handler": {
-    "hash": "86d0a00226cf0c56",
-    "title": "Fetch Handler for BaaS Platforms",
-    "description": "HTTP handler for BaaS platforms. Covers installation, API configuration, and usage examples for self-hosted, CDN, and custom artifact store deployments."
+    "hash": "4ae415669eeb5d71",
+    "title": "Fetch Handler Package",
+    "description": "Install and configure the Jay fetch handler for serverless HTTP requests. API reference, options, and deployment guide for Wix and Cloudflare Workers."
   },
   "docs/devops/instructions": {
-    "hash": "79194d35f6bde310",
+    "hash": "c0bc112f9f4d8284",
     "title": "DevOps Agent Kit",
-    "description": "Master DevOps production: build, deploy, serve, invalidate, and admin operations. Complete workflow guide with plugin setup, serving modes, and deployment."
+    "description": "Complete guide to DevOps production workflows: build artifacts, deploy to CDN or servers, manage plugins, and control the production lifecycle."
   },
   "docs/devops/invalidation": {
-    "hash": "f13b8dd5f7dfdde4",
-    "title": "Invalidation & Rebuild",
-    "description": "Selectively rebuild pages when source data changes. Target by contract, route, or URL. Automate invalidation with the renderer server."
+    "hash": "c8e9b231fcd617df",
+    "title": "Page Invalidation & Rebuild",
+    "description": "Invalidate pages when data changes. Rebuild using contracts, routes, or URLs. Automate with webhooks via renderer server and contract-based resolution."
+  },
+  "docs/devops/long-request-polling": {
+    "hash": "25a4ad72d78c19e4",
+    "title": "Configure long-request polling",
+    "description": "Long-request polling prevents action timeouts behind gateways. Transparent ticket-based polling recovers lost results without code changes."
   },
   "docs/devops/production-build": {
-    "hash": "80ff141654671872",
-    "title": "Production Build Process",
-    "description": "Learn how to build production artifacts with Jay Stack, including frontend bundles, backend modules, manifests, and deployment structure."
+    "hash": "de1055e7c39f536f",
+    "title": "Production Build Output & Structure",
+    "description": "Learn Jay Stack production builds: build commands, output structure, frontend/backend artifacts, manifests, and deployment requirements for apps."
   },
   "docs/devops/serving-modes": {
-    "hash": "ebcaf9fb3abb91a1",
-    "title": "Server Deployment Modes",
-    "description": "Deploy using three modes with the same build: Self-Hosted for testing, CDN for production, or BaaS for serverless platforms."
+    "hash": "63ba9afeb80d9424",
+    "title": "Production Server Serving Modes",
+    "description": "Deploy your server in three modes: self-hosted, CDN, or BaaS with fetch handlers. Configure static assets and CLI flags for production."
+  },
+  "docs/devops/source-editing": {
+    "hash": "a976e7e7000db3d2",
+    "title": "Source Editing Inspector Guide",
+    "description": "Map rendered pixels back to source code with the source-editing inspector. Complete setup guide and postMessage protocol for DevOps integration."
   },
   "docs/devops/wix-baas-deployment": {
-    "hash": "9edd294e497b3c23",
-    "title": "Deploy Jay Apps to Wix BaaS",
-    "description": "Deploy Jay Framework apps to Wix BaaS serverless. Step-by-step setup including credentials, data collections, and automated code bundling to CDN."
+    "hash": "4dd13fb190572f29",
+    "title": "Deploy to Wix BaaS",
+    "description": "Deploy Jay Framework applications to Wix BaaS. Learn API key configuration, authentication setup, permission management, and backend file deployment."
   },
   "docs/plugin/actions-guide": {
-    "hash": "521f68b079229c5d",
-    "title": "Server Actions API",
-    "description": "Learn to create server actions and queries in Jay Framework. Build mutations, reads, handle file uploads, and implement caching with builder APIs."
+    "hash": "42c6fa4579de44aa",
+    "title": "Server Actions & Queries",
+    "description": "Create server actions for client-to-server communication with makeJayAction and makeJayQuery. Build mutations, queries, with caching and file uploads."
   },
   "docs/plugin/add-menu-guide": {
     "hash": "8256d4cb1e3fb954",
@@ -1715,29 +2095,29 @@
     "description": "Create full-stack components with the builder API. Explore three rendering phases—slowly, fast, and interactive—plus service and context injection."
   },
   "docs/plugin/contracts-guide": {
-    "hash": "cff96fab2b7cb58f",
-    "title": "Writing Plugin Component Contracts",
-    "description": "Define plugin component contracts with YAML syntax. Learn tag types, rendering phases, async data handling, and interactive components."
+    "hash": "6801a48df07721a5",
+    "title": "Plugin Contract Guide",
+    "description": "Learn to write plugin contracts defining component data shapes. Covers tag types, nested objects, arrays, outcomes, and best practices."
   },
   "docs/plugin/design-system-guide": {
-    "hash": "efe074bdbfd5c1c7",
-    "title": "Ship Design-System Elements",
-    "description": "Build opinionated design-system components with templates. Designers flatten and customize them while syncing updates. Covers contracts, styling, and…"
+    "hash": "cbf6e682f52b0ac1",
+    "title": "Shipping a Design-System Element",
+    "description": "Ship design-system elements with templates, contracts, and optional logic. Designers flatten and customize your opinionated components in projects."
   },
   "docs/plugin/dev-server-service": {
-    "hash": "af77ce63b303e197",
+    "hash": "f58775ca52773a18",
     "title": "Dev Server Service API",
-    "description": "Dev server APIs for route listing, parameter discovery, and ViewState freeze management in Jay Framework plugins and design board applications."
+    "description": "Manage plugin routes and frozen page states. Access route listing, parameter discovery, and freeze management for plugins and design boards."
   },
   "docs/plugin/instructions": {
-    "hash": "4d4de1fb95df0689",
+    "hash": "0c578fde0e139055",
     "title": "Jay Plugin Development",
-    "description": "Learn to build Jay plugins with contracts, headless components, server actions, and routes. Complete guide to workflow, structure, CLI, and setup."
+    "description": "Build jay-stack plugins: define contracts, create components, add actions and routes. Learn the workflow, CLI commands, and plugin lifecycle."
   },
   "docs/plugin/plugin-routes": {
-    "hash": "f8aa1aeb3befb919",
-    "title": "Plugin Routes: Complete Guide",
-    "description": "Build admin dashboards, editors, and developer tools with plugin routes. Learn to create jay-html templates, components, and route configuration."
+    "hash": "e13e1e080f22da88",
+    "title": "Plugin Routes",
+    "description": "Learn to create plugin routes for admin dashboards and editor tools. Serve complete pages using jay-html templates and components."
   },
   "docs/plugin/plugin-structure": {
     "hash": "223a712c304eba2f",
@@ -1745,9 +2125,9 @@
     "description": "Understand how to structure Jay plugins: map capabilities to exports, master the runtime/tools split, and distinguish actions from commands."
   },
   "docs/plugin/render-results": {
-    "hash": "2c479bdae9abc530",
-    "title": "Render Results: Success, Errors & Redirects",
-    "description": "Learn to return render results in Jay Framework: use phaseOutput for ViewState, handle errors and redirects, manage cookies and HTTP response headers."
+    "hash": "da5d36c801e4aa19",
+    "title": "Render Results: Handle ViewState & Errors",
+    "description": "Return render results with ViewState and CarryForward data. Configure caching freshness with TTL, set HTTP headers, handle cookies, and return errors."
   },
   "docs/plugin/seo-guide": {
     "hash": "8b50f022eb68485f",
@@ -1764,14 +2144,24 @@
     "title": "Plugin Setup & Agent-Kit",
     "description": "Declare and implement setup and agent-kit handlers in Jay Framework plugins to manage configuration, credentials, and AI agent discovery."
   },
+  "docs/plugin/source-editing": {
+    "hash": "2ec9c6e80bbb5eab",
+    "title": "Source Editing for Plugins",
+    "description": "Declare editing stories for plugin contracts to guide AI agents. Learn how to enable inspector-based source editing and instruct agents to edit bound…"
+  },
   "docs/plugin/validation": {
-    "hash": "3cef4d25d633badf",
-    "title": "Plugin Validation",
-    "description": "Validate plugin structure, contracts, and types with jay-stack. Learn what gets checked and how to fix common validation errors."
+    "hash": "086d2c44c75dc565",
+    "title": "Plugin Validation Commands",
+    "description": "Validate plugin structure, contracts, and templates with jay-stack validate commands. Check YAML, components, routes, and catch errors before deployment."
   },
   "docs/plugin/webhooks-guide": {
     "hash": "c2c70929452ac0d1",
     "title": "Webhooks & Data Change Invalidation",
     "description": "Webhooks let external systems notify your renderer of data changes and trigger targeted rebuilds using contract-based invalidation."
+  },
+  "docs/plugin/wix-request-session": {
+    "hash": "8c135832b744ed79",
+    "title": "Request caller identification",
+    "description": "Learn how to identify who is calling your server—whether site, visitor, or member—and enforce permission rules accordingly."
   }
 }
