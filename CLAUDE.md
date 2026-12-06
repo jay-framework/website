@@ -10,11 +10,11 @@ Read `agent-kit/` for contracts, plugin references, and role guides. See the `/j
 
 Before making changes, read `agent-kit/plugins-index.yaml` and the relevant role guide (`agent-kit/designer/`, `agent-kit/developer/`, etc.).
 
-Run `npm run validate` after changes. There are two passes: `npm run validate` checks the page templates, and `npm run validate -- --from-build` validates the final rendered content (dynamic `[slug]` routes expanded) — run a build first, and see the SEO Metadata section below.
+Run `npm run validate` after changes. There are two passes: `npm run validate` checks the page templates, and `npm run validate -- --tier-2` validates the final rendered content (dynamic `[slug]` routes expanded) — run a build first, and see the SEO Metadata section below.
 
 ## SEO Metadata
 
-Markdown-synced pages (`/design-log/*`, `/docs/*`) get their `<title>` and `<meta name="description">` from frontmatter via `@jay-framework/markdown`. Source markdown mostly lacks descriptions and has long titles, which fails the `--from-build` SEO validation.
+Markdown-synced pages (`/design-log/*`, `/docs/*`) get their `<title>` and `<meta name="description">` from frontmatter via `@jay-framework/markdown`. Source markdown mostly lacks descriptions and has long titles, which fails the `--tier-2` SEO validation.
 
 This is handled by a two-layer pipeline (see Design Log #06):
 

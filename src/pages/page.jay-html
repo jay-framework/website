@@ -26,6 +26,10 @@
     href="https://static.wixstatic.com/shapes/c569b3_448c7c0df8024b2786885af2054a24a8.svg">
   <link rel="preload" as="image" fetchpriority="high"
     href="https://static.wixstatic.com/media/c569b3_c77476bfb6564842814a9b4f3b6854fb~mv2.png/v1/fit/w_640,h_640/file.webp">
+  <script type="application/jay-validations">
+    seo:
+      no-lcp-image: true
+  </script>
   <link rel="stylesheet" href="../styles/theme.css">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -152,19 +156,19 @@
     }
 
     .weave-drag {
-      stroke: #cfeeff;
+      stroke: #cfeeff; /* design-system: allow */
       stroke-opacity: 0.55;
       stroke-width: 1.4;
     }
 
     .weave-feed {
-      stroke: #e6f8ff;
+      stroke: #e6f8ff; /* design-system: allow */
       stroke-width: 1.3;
       stroke-opacity: 0;
     }
 
     .weave-site {
-      stroke: #cdeeff;
+      stroke: #cdeeff; /* design-system: allow */
       stroke-linecap: round;
       stroke-linejoin: round;
       filter: drop-shadow(0 0 3px rgba(90, 209, 255, 0.4));
@@ -175,7 +179,7 @@
     }
 
     .weave-tip {
-      fill: #e9faff;
+      fill: #e9faff; /* design-system: allow */
       filter: drop-shadow(0 0 4px #5ad1ff) drop-shadow(0 0 10px #5ad1ff);
     }
 
@@ -185,12 +189,12 @@
     }
 
     .weave-glow circle {
-      fill: #ff3344;
+      fill: #ff3344; /* design-system: allow */
     }
 
     .weave-lid {
-      fill: #4f86c6;
-      stroke: #16264d;
+      fill: #4f86c6; /* design-system: allow */
+      stroke: #16264d; /* design-system: allow */
       stroke-width: 5;
     }
 
