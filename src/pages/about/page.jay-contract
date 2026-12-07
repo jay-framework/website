@@ -1,0 +1,12 @@
+name: about
+
+tags:
+  - tag: title
+    type: data
+    dataType: string
+    phase: slow
+
+  - tag: description
+    type: data
+    dataType: string
+    phase: slow

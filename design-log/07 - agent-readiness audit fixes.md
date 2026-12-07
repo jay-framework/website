@@ -51,9 +51,19 @@ No. Jay is free (Apache-2.0). A `SoftwareApplication` JSON-LD block with `offers
 `isAccessibleForFree` says this where agents look for it, without a marketing page that says nothing.
 
 **Q4. Canonical host: apex or www?**
-`site.baseUrl` is the apex (`https://jay-framework.dev`), but the live site redirects to `www.`. We keep
-the apex so the canonical URL matches the JSON-LD, sitemap and ARD URLs. ⚠️ Open: pick one host and make
-`baseUrl` match the served host. Every absolute URL currently goes through a redirect.
+`www` (owner decision, 2026-12-07). The live site already redirects the apex to `www.`, so `site.baseUrl`
+is now `https://www.jay-framework.dev`, and every absolute URL (canonical, og:url, JSON-LD, sitemap,
+robots.txt, llms.txt, ARD, api-catalog) uses it. ARD URNs and `trustManifest.identity` keep the
+registrable domain `jay-framework.dev`: the URN publisher is a domain, not a host, and `www` sits under it.
+
+**Q5. Trust-anchor pages (/about, /contact, /privacy)?**
+`/about` explains the framework (owner decision) and carries a `#contact` section that points to GitHub
+issues. It is linked from the footer on every page. **Privacy is open, pending legal.** React links to the
+LF Projects privacy policy because React is a Linux Foundation project. Jay is not, so that policy would
+misstate who controls visitor data: LF Projects, LLC is named as the controller and its processing is
+described. This site's actual processing (Wix hosting, Google Analytics `G-SZ2707EPQV`) is not described.
+Use the operator's real policy (Wix's, if Wix operates the site) or a short site-specific notice that
+links to it.
 
 ## Design (what changed)
 
@@ -62,8 +72,10 @@ the apex so the canonical URL matches the JSON-LD, sitemap and ARD URLs. ⚠️ 
 | `public/.well-known/ard.json` | FQDN-anchored identifiers; `specVersion: "1.0"`; `host` block; per-entry `trustManifest` `{ identity: "https://jay-framework.dev", identityType: "https" }` |
 | `public/.well-known/ai-catalog.json` | Byte-identical copy of `ard.json` (Q2) |
 | `public/.well-known/api-catalog` | Catalog context with `item` links (skills index, ARD, llms.txt, docs); `/` context gains `service-doc` + `describedby`. `publish-skills` preserves both (it only rewrites `agent-skills`) |
-| `.jay` | `logo` → the real hosted SVG; `sameAs` adds the GitHub org and npm org |
+| `.jay` | `baseUrl` → `https://www.jay-framework.dev` (Q4); `logo` → the real hosted SVG; `sameAs` adds the GitHub org and npm org |
 | `src/pages/page.jay-html` | `<link rel="canonical">`, `og:type/site_name/url/title/description/image`, `twitter:card`, `SoftwareApplication` JSON-LD with a free `Offer` |
+| `src/pages/about/*` | New `/about` page (Q5): what Jay is, how it works, open source, contact |
+| footer (component + every page) | `About` link |
 
 ✅ Good: `"identifier": "urn:air:jay-framework.dev:jay:skill"`
 ❌ Bad: `"identifier": "urn:air:jay-framework:skills:jay"`. The publisher is not a domain.
@@ -95,17 +107,20 @@ flowchart LR
 | `org-schema-completeness` (contactPoint), canonical/og defaults on every page | Framework | jay #260 |
 | `sitemap`, `llms-txt-links-resolve` (Wix default llms.txt is served instead of Jay's) | Wix deploy | wix #61 |
 | `/_api/mcp` "Site Visitor Assistant": `mcp-tool-naming`, `mcp-instructions`, `mcp-tool-annotations`, `mcp-error-handling`, `mcp-output-schema`, `registry-branding`, `mcp-registry-listed` | Wix platform | wix #61 (forward) |
-| `trust-anchors` (/about, /contact, /privacy) | Website, **owner decision** | open |
+| `trust-anchors` (/about, /contact, /privacy) | Website | /about + #contact done; /privacy pending legal (Q5) |
 | `agentic-search-specific` (docs title lacks "API"/"CLI"; no per-tool page) | Website content | open |
 | `openapi-spec`, `public-api`, `json-error-responses`, `oauth-*`, `auth-md-*`, `sandbox-environment`, `nlweb-*`, `a2a-agent-card`, `web-bot-auth-directory`, `chatgpt-app-listed`, payments | Not applicable | a framework docs site has no product API or accounts |
 
 ## Verification
 
 - `npm run validate`: 0 errors, 81 warnings (same as before the change).
+- Clean `npm run build`: sitemap, robots.txt and llms.txt list `https://www.jay-framework.dev/...`,
+  including `/about`. ⚠️ An incremental build keeps the previous build's robots.txt/llms.txt (jay DL #256,
+  item 6). Build from a clean `build/` until that is fixed.
 - `npm run build && npm run serve`: the homepage head carries the canonical URL, og:* tags and three
   JSON-LD blocks (Organization, WebSite, SoftwareApplication). All three parse as JSON.
 - ⚠️ Not verified live: this environment cannot reach `jay-framework.dev` or `ora.ai`. Re-run
-  `npx ax audit jay-framework.dev --force` after deploy.
+  `npx ax audit www.jay-framework.dev --force` after deploy.
 
 ## Trade-offs
 

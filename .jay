@@ -1,5 +1,5 @@
 site:
-  baseUrl: https://jay-framework.dev
+  baseUrl: https://www.jay-framework.dev
   name: Jay Framework
   logo: https://static.wixstatic.com/shapes/c569b3_448c7c0df8024b2786885af2054a24a8.svg
   description: Jay bridges the gap between probabilistic AI outputs and deterministic engineering rigor. The self-correcting visual ecosystem for AI-native web development.

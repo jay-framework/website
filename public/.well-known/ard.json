@@ -3,7 +3,7 @@
   "host": {
     "displayName": "Jay Framework",
     "identifier": "urn:air:jay-framework.dev:site:host",
-    "documentationUrl": "https://jay-framework.dev/docs",
+    "documentationUrl": "https://www.jay-framework.dev/docs",
     "logoUrl": "https://static.wixstatic.com/shapes/c569b3_448c7c0df8024b2786885af2054a24a8.svg"
   },
   "entries": [
@@ -11,7 +11,7 @@
       "identifier": "urn:air:jay-framework.dev:jay:skill",
       "displayName": "Jay agent skill: create a Jay Stack project",
       "type": "application/json",
-      "url": "https://jay-framework.dev/.well-known/agent-skills/index.json",
+      "url": "https://www.jay-framework.dev/.well-known/agent-skills/index.json",
       "representativeQueries": [
         "create a new Jay Stack project",
         "scaffold a Jay Framework site",
@@ -32,7 +32,7 @@
       "identifier": "urn:air:jay-framework.dev:get-started:doc",
       "displayName": "Jay Framework: Get Started",
       "type": "text/html",
-      "url": "https://jay-framework.dev/get-started",
+      "url": "https://www.jay-framework.dev/get-started",
       "representativeQueries": [
         "how do I start a Jay project",
         "npm create jay non-interactive flags",
@@ -53,7 +53,7 @@
       "identifier": "urn:air:jay-framework.dev:docs:index",
       "displayName": "Jay Agent Kit documentation",
       "type": "text/html",
-      "url": "https://jay-framework.dev/docs",
+      "url": "https://www.jay-framework.dev/docs",
       "representativeQueries": [
         "Jay Framework documentation",
         "Jay agent-kit guides",
@@ -73,7 +73,7 @@
       "identifier": "urn:air:jay-framework.dev:designer-guide:doc",
       "displayName": "Jay designer guide",
       "type": "text/html",
-      "url": "https://jay-framework.dev/docs/designer/instructions",
+      "url": "https://www.jay-framework.dev/docs/designer/instructions",
       "representativeQueries": [
         "write a jay-html page template",
         "Jay design system components",
@@ -94,7 +94,7 @@
       "identifier": "urn:air:jay-framework.dev:developer-guide:doc",
       "displayName": "Jay developer guide",
       "type": "text/html",
-      "url": "https://jay-framework.dev/docs/developer/instructions",
+      "url": "https://www.jay-framework.dev/docs/developer/instructions",
       "representativeQueries": [
         "write a Jay page component page.ts",
         "Jay rendering phases slow fast interactive",
@@ -115,7 +115,7 @@
       "identifier": "urn:air:jay-framework.dev:plugin-guide:doc",
       "displayName": "Jay plugin developer guide",
       "type": "text/html",
-      "url": "https://jay-framework.dev/docs/plugin/instructions",
+      "url": "https://www.jay-framework.dev/docs/plugin/instructions",
       "representativeQueries": [
         "build a Jay Stack plugin",
         "Jay headless component contract",
@@ -135,7 +135,7 @@
       "identifier": "urn:air:jay-framework.dev:devops-guide:doc",
       "displayName": "Jay devops guide",
       "type": "text/html",
-      "url": "https://jay-framework.dev/docs/devops/instructions",
+      "url": "https://www.jay-framework.dev/docs/devops/instructions",
       "representativeQueries": [
         "build and deploy a Jay Stack site",
         "Jay production build output",
@@ -156,7 +156,7 @@
       "identifier": "urn:air:jay-framework.dev:contracts-guide:doc",
       "displayName": "Jay contract authoring guide",
       "type": "text/html",
-      "url": "https://jay-framework.dev/docs/contracts/guide",
+      "url": "https://www.jay-framework.dev/docs/contracts/guide",
       "representativeQueries": [
         "write a jay-contract file",
         "Jay page contract syntax",
@@ -176,7 +176,7 @@
       "identifier": "urn:air:jay-framework.dev:llms-txt:index",
       "displayName": "Jay Framework llms.txt",
       "type": "text/markdown",
-      "url": "https://jay-framework.dev/llms.txt",
+      "url": "https://www.jay-framework.dev/llms.txt",
       "representativeQueries": [
         "list all Jay Framework docs pages",
         "Jay Framework site index for LLMs"
@@ -195,7 +195,7 @@
       "identifier": "urn:air:jay-framework.dev:design-log:doc",
       "displayName": "Jay design log",
       "type": "text/html",
-      "url": "https://jay-framework.dev/design-log",
+      "url": "https://www.jay-framework.dev/design-log",
       "representativeQueries": [
         "why does Jay work this way",
         "Jay Framework architecture decisions",
