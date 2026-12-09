@@ -516,7 +516,7 @@ ${mobileSummaryLabels}
 ${mobileRoleBlocks.join("\n")}
       </div>
     </details>
-    <aside class="sidebar">
+    <aside class="sidebar" jay-markdown="exclude">
       <nav>
         <a href="/docs" class="sidebar-home">&larr; Documentation</a>
 ${roleBlocks.join("\n")}

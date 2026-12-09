@@ -19,7 +19,7 @@
     key="post">contentDir: content/docs/devops</script>
   <script type="application/jay-validations">
 jay-stack:
-  allow-html-string:
+  allow-html-content:
     - post.content # rendered by @jay-framework/markdown from our own synced repos (jay design log, agent-kit docs)
   </script>
   <script type="application/jay-headless" src="../../../../components/site-header/site-header"
@@ -910,7 +910,7 @@ jay-stack:
                     src="https://static.wixstatic.com/media/c569b3_ebd9e460d96049b195b5ef0b340cffc8~mv2.png/v1/fill/w_24,h_24/file.webp"
                     alt="" width="20" height="20" class="sidebar-role-icon" loading="lazy"><span
                     class="sidebar-role-label">Designer</span></a><span
-                  class="sidebar-role-count">32</span></summary>
+                  class="sidebar-role-count">39</span></summary>
               <ul class="sidebar-guides">
                 <li><a href="/docs/designer/a11y-patterns"
                     class="sidebar-link {currentPath === '/docs/designer/a11y-patterns' ? active}">Accessible
@@ -918,6 +918,9 @@ jay-stack:
                 <li><a href="/docs/designer/accordion"
                     class="sidebar-link {currentPath === '/docs/designer/accordion' ? active}">Accordion</a>
                 </li>
+                <li><a href="/docs/designer/aiditor-galleries"
+                    class="sidebar-link {currentPath === '/docs/designer/aiditor-galleries' ? active}">AIditor
+                    Galleries — gallery and pointer-track</a></li>
                 <li><a href="/docs/designer/cli-commands"
                     class="sidebar-link {currentPath === '/docs/designer/cli-commands' ? active}">CLI
                     Commands Reference</a></li>
@@ -942,9 +945,18 @@ jay-stack:
                 <li><a href="/docs/designer/routing"
                     class="sidebar-link {currentPath === '/docs/designer/routing' ? active}">Directory-Based
                     Routing</a></li>
+                <li><a href="/docs/designer/error-pages-guide"
+                    class="sidebar-link {currentPath === '/docs/designer/error-pages-guide' ? active}">Error
+                    Pages</a></li>
+                <li><a href="/docs/designer/focus-and-dialogs"
+                    class="sidebar-link {currentPath === '/docs/designer/focus-and-dialogs' ? active}">Focus
+                    and Dialogs in Jay-HTML</a></li>
                 <li><a href="/docs/designer/font-fallback-patterns"
                     class="sidebar-link {currentPath === '/docs/designer/font-fallback-patterns' ? active}">Font
                     Fallback Patterns</a></li>
+                <li><a href="/docs/designer/forms-and-autofill"
+                    class="sidebar-link {currentPath === '/docs/designer/forms-and-autofill' ? active}">Forms
+                    and Autofill in Jay-HTML</a></li>
                 <li><a href="/docs/designer/jay-html-syntax"
                     class="sidebar-link {currentPath === '/docs/designer/jay-html-syntax' ? active}">Jay-HTML
                     — AI Designer Instructions</a></li>
@@ -963,6 +975,9 @@ jay-stack:
                 <li><a href="/docs/designer/markdown-usage"
                     class="sidebar-link {currentPath === '/docs/designer/markdown-usage' ? active}">Markdown
                     Plugin</a></li>
+                <li><a href="/docs/designer/markdown"
+                    class="sidebar-link {currentPath === '/docs/designer/markdown' ? active}">Markdown
+                    Twins of Pages</a></li>
                 <li><a href="/docs/designer/navigation-patterns"
                     class="sidebar-link {currentPath === '/docs/designer/navigation-patterns' ? active}">Navigation
                     Patterns</a></li>
@@ -972,6 +987,9 @@ jay-stack:
                 <li><a href="/docs/designer/project-structure"
                     class="sidebar-link {currentPath === '/docs/designer/project-structure' ? active}">Project
                     Structure</a></li>
+                <li><a href="/docs/designer/reduced-motion"
+                    class="sidebar-link {currentPath === '/docs/designer/reduced-motion' ? active}">Reduced
+                    motion</a></li>
                 <li><a href="/docs/designer/script-tags"
                     class="sidebar-link {currentPath === '/docs/designer/script-tags' ? active}">Script
                     Tags in Jay-HTML</a></li>
@@ -984,6 +1002,9 @@ jay-stack:
                 <li><a href="/docs/designer/sticky-header-scroll"
                     class="sidebar-link {currentPath === '/docs/designer/sticky-header-scroll' ? active}">Sticky
                     header that “sticks” (scroll-driven)</a></li>
+                <li><a href="/docs/designer/swipe-gestures"
+                    class="sidebar-link {currentPath === '/docs/designer/swipe-gestures' ? active}">Swipe
+                    and Touch Gestures in Jay-HTML</a></li>
                 <li><a href="/docs/designer/tabs"
                     class="sidebar-link {currentPath === '/docs/designer/tabs' ? active}">Tabs</a>
                 </li>
@@ -1013,7 +1034,7 @@ jay-stack:
                     src="https://static.wixstatic.com/media/c569b3_838a1a4885714dae9579fe0b4d1a2293~mv2.png/v1/fill/w_24,h_24/file.webp"
                     alt="" width="20" height="20" class="sidebar-role-icon" loading="lazy"><span
                     class="sidebar-role-label">Developer</span></a><span
-                  class="sidebar-role-count">14</span></summary>
+                  class="sidebar-role-count">18</span></summary>
               <ul class="sidebar-guides">
                 <li><a href="/docs/developer/cli-commands"
                     class="sidebar-link {currentPath === '/docs/developer/cli-commands' ? active}">CLI
@@ -1033,6 +1054,15 @@ jay-stack:
                 <li><a href="/docs/developer/routing"
                     class="sidebar-link {currentPath === '/docs/developer/routing' ? active}">Directory-Based
                     Routing</a></li>
+                <li><a href="/docs/developer/error-pages-guide"
+                    class="sidebar-link {currentPath === '/docs/developer/error-pages-guide' ? active}">Error
+                    Pages (Developer Side)</a></li>
+                <li><a href="/docs/developer/query-param-pages"
+                    class="sidebar-link {currentPath === '/docs/developer/query-param-pages' ? active}">Fast
+                    Query-Param Pages — Precompute the Default in the Slow Phase</a></li>
+                <li><a href="/docs/developer/html-safety"
+                    class="sidebar-link {currentPath === '/docs/developer/html-safety' ? active}">HTML
+                    safety (XSS)</a></li>
                 <li><a href="/docs/developer/component-data"
                     class="sidebar-link {currentPath === '/docs/developer/component-data' ? active}">Immutable
                     Data and Patching</a></li>
@@ -1051,6 +1081,9 @@ jay-stack:
                 <li><a href="/docs/developer/render-results"
                     class="sidebar-link {currentPath === '/docs/developer/render-results' ? active}">Render
                     Results</a></li>
+                <li><a href="/docs/developer/responsiveness-guide"
+                    class="sidebar-link {currentPath === '/docs/developer/responsiveness-guide' ? active}">Responsiveness
+                    (INP)</a></li>
                 <li><a href="/docs/developer/seo-guide"
                     class="sidebar-link {currentPath === '/docs/developer/seo-guide' ? active}">SEO
                     Head Tags</a></li>
@@ -1062,7 +1095,7 @@ jay-stack:
                     src="https://static.wixstatic.com/media/c569b3_e235dbf4943c4208aba88b4ed6ddd402~mv2.png/v1/fill/w_24,h_24/file.webp"
                     alt="" width="20" height="20" class="sidebar-role-icon" loading="lazy"><span
                     class="sidebar-role-label">Plugin Developer</span></a><span
-                  class="sidebar-role-count">22</span></summary>
+                  class="sidebar-role-count">24</span></summary>
               <ul class="sidebar-guides">
                 <li><a href="/docs/plugin/aiditor-add-menu"
                     class="sidebar-link {currentPath === '/docs/plugin/aiditor-add-menu' ? active}">AIditor
@@ -1124,9 +1157,15 @@ jay-stack:
                 <li><a href="/docs/plugin/design-system-guide"
                     class="sidebar-link {currentPath === '/docs/plugin/design-system-guide' ? active}">Shipping
                     a Design-System Element</a></li>
+                <li><a href="/docs/plugin/source-editing"
+                    class="sidebar-link {currentPath === '/docs/plugin/source-editing' ? active}">Source
+                    Editing — Plugin Contributor Guide</a></li>
                 <li><a href="/docs/plugin/webhooks-guide"
                     class="sidebar-link {currentPath === '/docs/plugin/webhooks-guide' ? active}">Webhooks
                     &amp; Data Change Invalidation</a></li>
+                <li><a href="/docs/plugin/wix-request-session"
+                    class="sidebar-link {currentPath === '/docs/plugin/wix-request-session' ? active}">Wix
+                    request session: who is calling, on the server</a></li>
               </ul>
             </details>
             <details class="sidebar-role" open="currentPath ^= '/docs/devops'">
@@ -1135,8 +1174,11 @@ jay-stack:
                     src="https://static.wixstatic.com/media/c569b3_eaf3402bcc7c4fc784b5ae848a04af28~mv2.png/v1/fill/w_24,h_24/file.webp"
                     alt="" width="20" height="20" class="sidebar-role-icon" loading="lazy"><span
                     class="sidebar-role-label">DevOps</span></a><span
-                  class="sidebar-role-count">6</span></summary>
+                  class="sidebar-role-count">9</span></summary>
               <ul class="sidebar-guides">
+                <li><a href="/docs/devops/configuration"
+                    class="sidebar-link {currentPath === '/docs/devops/configuration' ? active}">Configuration
+                    (`.jay`) — file keys and env overrides</a></li>
                 <li><a href="/docs/devops/wix-baas-deployment"
                     class="sidebar-link {currentPath === '/docs/devops/wix-baas-deployment' ? active}">Deploying
                     to Wix BaaS</a></li>
@@ -1146,12 +1188,18 @@ jay-stack:
                 <li><a href="/docs/devops/invalidation"
                     class="sidebar-link {currentPath === '/docs/devops/invalidation' ? active}">Invalidation
                     &amp; Rebuild</a></li>
+                <li><a href="/docs/devops/long-request-polling"
+                    class="sidebar-link {currentPath === '/docs/devops/long-request-polling' ? active}">Long-request
+                    polling (long actions behind a gateway)</a></li>
                 <li><a href="/docs/devops/production-build"
                     class="sidebar-link {currentPath === '/docs/devops/production-build' ? active}">Production
                     Build</a></li>
                 <li><a href="/docs/devops/serving-modes"
                     class="sidebar-link {currentPath === '/docs/devops/serving-modes' ? active}">Serving
                     Modes</a></li>
+                <li><a href="/docs/devops/source-editing"
+                    class="sidebar-link {currentPath === '/docs/devops/source-editing' ? active}">Source
+                    Editing — DevOps / AIditor Integration Guide</a></li>
               </ul>
             </details>
             <details class="sidebar-role" open="currentPath ^= '/docs/contracts'">
@@ -1178,7 +1226,7 @@ jay-stack:
             </details>
           </div>
         </details>
-        <aside class="sidebar">
+        <aside class="sidebar" jay-markdown="exclude">
           <nav><a href="/docs" class="sidebar-home">&larr; Documentation</a>
             <details class="sidebar-role" open="currentPath ^= '/docs/designer'">
               <summary class="sidebar-role-header"><a href="/docs/designer/instructions"
@@ -1186,7 +1234,7 @@ jay-stack:
                     src="https://static.wixstatic.com/media/c569b3_ebd9e460d96049b195b5ef0b340cffc8~mv2.png/v1/fill/w_24,h_24/file.webp"
                     alt="" width="20" height="20" class="sidebar-role-icon" loading="lazy"><span
                     class="sidebar-role-label">Designer</span></a><span
-                  class="sidebar-role-count">32</span></summary>
+                  class="sidebar-role-count">39</span></summary>
               <ul class="sidebar-guides">
                 <li><a href="/docs/designer/a11y-patterns"
                     class="sidebar-link {currentPath === '/docs/designer/a11y-patterns' ? active}">Accessible
@@ -1194,6 +1242,9 @@ jay-stack:
                 <li><a href="/docs/designer/accordion"
                     class="sidebar-link {currentPath === '/docs/designer/accordion' ? active}">Accordion</a>
                 </li>
+                <li><a href="/docs/designer/aiditor-galleries"
+                    class="sidebar-link {currentPath === '/docs/designer/aiditor-galleries' ? active}">AIditor
+                    Galleries — gallery and pointer-track</a></li>
                 <li><a href="/docs/designer/cli-commands"
                     class="sidebar-link {currentPath === '/docs/designer/cli-commands' ? active}">CLI
                     Commands Reference</a></li>
@@ -1218,9 +1269,18 @@ jay-stack:
                 <li><a href="/docs/designer/routing"
                     class="sidebar-link {currentPath === '/docs/designer/routing' ? active}">Directory-Based
                     Routing</a></li>
+                <li><a href="/docs/designer/error-pages-guide"
+                    class="sidebar-link {currentPath === '/docs/designer/error-pages-guide' ? active}">Error
+                    Pages</a></li>
+                <li><a href="/docs/designer/focus-and-dialogs"
+                    class="sidebar-link {currentPath === '/docs/designer/focus-and-dialogs' ? active}">Focus
+                    and Dialogs in Jay-HTML</a></li>
                 <li><a href="/docs/designer/font-fallback-patterns"
                     class="sidebar-link {currentPath === '/docs/designer/font-fallback-patterns' ? active}">Font
                     Fallback Patterns</a></li>
+                <li><a href="/docs/designer/forms-and-autofill"
+                    class="sidebar-link {currentPath === '/docs/designer/forms-and-autofill' ? active}">Forms
+                    and Autofill in Jay-HTML</a></li>
                 <li><a href="/docs/designer/jay-html-syntax"
                     class="sidebar-link {currentPath === '/docs/designer/jay-html-syntax' ? active}">Jay-HTML
                     — AI Designer Instructions</a></li>
@@ -1239,6 +1299,9 @@ jay-stack:
                 <li><a href="/docs/designer/markdown-usage"
                     class="sidebar-link {currentPath === '/docs/designer/markdown-usage' ? active}">Markdown
                     Plugin</a></li>
+                <li><a href="/docs/designer/markdown"
+                    class="sidebar-link {currentPath === '/docs/designer/markdown' ? active}">Markdown
+                    Twins of Pages</a></li>
                 <li><a href="/docs/designer/navigation-patterns"
                     class="sidebar-link {currentPath === '/docs/designer/navigation-patterns' ? active}">Navigation
                     Patterns</a></li>
@@ -1248,6 +1311,9 @@ jay-stack:
                 <li><a href="/docs/designer/project-structure"
                     class="sidebar-link {currentPath === '/docs/designer/project-structure' ? active}">Project
                     Structure</a></li>
+                <li><a href="/docs/designer/reduced-motion"
+                    class="sidebar-link {currentPath === '/docs/designer/reduced-motion' ? active}">Reduced
+                    motion</a></li>
                 <li><a href="/docs/designer/script-tags"
                     class="sidebar-link {currentPath === '/docs/designer/script-tags' ? active}">Script
                     Tags in Jay-HTML</a></li>
@@ -1260,6 +1326,9 @@ jay-stack:
                 <li><a href="/docs/designer/sticky-header-scroll"
                     class="sidebar-link {currentPath === '/docs/designer/sticky-header-scroll' ? active}">Sticky
                     header that “sticks” (scroll-driven)</a></li>
+                <li><a href="/docs/designer/swipe-gestures"
+                    class="sidebar-link {currentPath === '/docs/designer/swipe-gestures' ? active}">Swipe
+                    and Touch Gestures in Jay-HTML</a></li>
                 <li><a href="/docs/designer/tabs"
                     class="sidebar-link {currentPath === '/docs/designer/tabs' ? active}">Tabs</a>
                 </li>
@@ -1289,7 +1358,7 @@ jay-stack:
                     src="https://static.wixstatic.com/media/c569b3_838a1a4885714dae9579fe0b4d1a2293~mv2.png/v1/fill/w_24,h_24/file.webp"
                     alt="" width="20" height="20" class="sidebar-role-icon" loading="lazy"><span
                     class="sidebar-role-label">Developer</span></a><span
-                  class="sidebar-role-count">14</span></summary>
+                  class="sidebar-role-count">18</span></summary>
               <ul class="sidebar-guides">
                 <li><a href="/docs/developer/cli-commands"
                     class="sidebar-link {currentPath === '/docs/developer/cli-commands' ? active}">CLI
@@ -1309,6 +1378,15 @@ jay-stack:
                 <li><a href="/docs/developer/routing"
                     class="sidebar-link {currentPath === '/docs/developer/routing' ? active}">Directory-Based
                     Routing</a></li>
+                <li><a href="/docs/developer/error-pages-guide"
+                    class="sidebar-link {currentPath === '/docs/developer/error-pages-guide' ? active}">Error
+                    Pages (Developer Side)</a></li>
+                <li><a href="/docs/developer/query-param-pages"
+                    class="sidebar-link {currentPath === '/docs/developer/query-param-pages' ? active}">Fast
+                    Query-Param Pages — Precompute the Default in the Slow Phase</a></li>
+                <li><a href="/docs/developer/html-safety"
+                    class="sidebar-link {currentPath === '/docs/developer/html-safety' ? active}">HTML
+                    safety (XSS)</a></li>
                 <li><a href="/docs/developer/component-data"
                     class="sidebar-link {currentPath === '/docs/developer/component-data' ? active}">Immutable
                     Data and Patching</a></li>
@@ -1327,6 +1405,9 @@ jay-stack:
                 <li><a href="/docs/developer/render-results"
                     class="sidebar-link {currentPath === '/docs/developer/render-results' ? active}">Render
                     Results</a></li>
+                <li><a href="/docs/developer/responsiveness-guide"
+                    class="sidebar-link {currentPath === '/docs/developer/responsiveness-guide' ? active}">Responsiveness
+                    (INP)</a></li>
                 <li><a href="/docs/developer/seo-guide"
                     class="sidebar-link {currentPath === '/docs/developer/seo-guide' ? active}">SEO
                     Head Tags</a></li>
@@ -1338,7 +1419,7 @@ jay-stack:
                     src="https://static.wixstatic.com/media/c569b3_e235dbf4943c4208aba88b4ed6ddd402~mv2.png/v1/fill/w_24,h_24/file.webp"
                     alt="" width="20" height="20" class="sidebar-role-icon" loading="lazy"><span
                     class="sidebar-role-label">Plugin Developer</span></a><span
-                  class="sidebar-role-count">22</span></summary>
+                  class="sidebar-role-count">24</span></summary>
               <ul class="sidebar-guides">
                 <li><a href="/docs/plugin/aiditor-add-menu"
                     class="sidebar-link {currentPath === '/docs/plugin/aiditor-add-menu' ? active}">AIditor
@@ -1400,9 +1481,15 @@ jay-stack:
                 <li><a href="/docs/plugin/design-system-guide"
                     class="sidebar-link {currentPath === '/docs/plugin/design-system-guide' ? active}">Shipping
                     a Design-System Element</a></li>
+                <li><a href="/docs/plugin/source-editing"
+                    class="sidebar-link {currentPath === '/docs/plugin/source-editing' ? active}">Source
+                    Editing — Plugin Contributor Guide</a></li>
                 <li><a href="/docs/plugin/webhooks-guide"
                     class="sidebar-link {currentPath === '/docs/plugin/webhooks-guide' ? active}">Webhooks
                     &amp; Data Change Invalidation</a></li>
+                <li><a href="/docs/plugin/wix-request-session"
+                    class="sidebar-link {currentPath === '/docs/plugin/wix-request-session' ? active}">Wix
+                    request session: who is calling, on the server</a></li>
               </ul>
             </details>
             <details class="sidebar-role" open="currentPath ^= '/docs/devops'">
@@ -1411,8 +1498,11 @@ jay-stack:
                     src="https://static.wixstatic.com/media/c569b3_eaf3402bcc7c4fc784b5ae848a04af28~mv2.png/v1/fill/w_24,h_24/file.webp"
                     alt="" width="20" height="20" class="sidebar-role-icon" loading="lazy"><span
                     class="sidebar-role-label">DevOps</span></a><span
-                  class="sidebar-role-count">6</span></summary>
+                  class="sidebar-role-count">9</span></summary>
               <ul class="sidebar-guides">
+                <li><a href="/docs/devops/configuration"
+                    class="sidebar-link {currentPath === '/docs/devops/configuration' ? active}">Configuration
+                    (`.jay`) — file keys and env overrides</a></li>
                 <li><a href="/docs/devops/wix-baas-deployment"
                     class="sidebar-link {currentPath === '/docs/devops/wix-baas-deployment' ? active}">Deploying
                     to Wix BaaS</a></li>
@@ -1422,12 +1512,18 @@ jay-stack:
                 <li><a href="/docs/devops/invalidation"
                     class="sidebar-link {currentPath === '/docs/devops/invalidation' ? active}">Invalidation
                     &amp; Rebuild</a></li>
+                <li><a href="/docs/devops/long-request-polling"
+                    class="sidebar-link {currentPath === '/docs/devops/long-request-polling' ? active}">Long-request
+                    polling (long actions behind a gateway)</a></li>
                 <li><a href="/docs/devops/production-build"
                     class="sidebar-link {currentPath === '/docs/devops/production-build' ? active}">Production
                     Build</a></li>
                 <li><a href="/docs/devops/serving-modes"
                     class="sidebar-link {currentPath === '/docs/devops/serving-modes' ? active}">Serving
                     Modes</a></li>
+                <li><a href="/docs/devops/source-editing"
+                    class="sidebar-link {currentPath === '/docs/devops/source-editing' ? active}">Source
+                    Editing — DevOps / AIditor Integration Guide</a></li>
               </ul>
             </details>
             <details class="sidebar-role" open="currentPath ^= '/docs/contracts'">

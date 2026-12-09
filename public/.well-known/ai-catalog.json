@@ -1,7 +1,8 @@
 {
+  "specVersion": "1.0",
   "entries": [
     {
-      "identifier": "urn:air:jay-framework:skills:jay",
+      "identifier": "urn:air:jay-framework.dev:skills:jay",
       "displayName": "Jay agent skill: create a Jay Stack project",
       "type": "application/json",
       "url": "https://jay-framework.dev/.well-known/agent-skills/index.json",
@@ -11,10 +12,14 @@
         "install the jay agent skill"
       ],
       "description": "Agent Skills discovery index for the `jay` skill: the preconditions to check and the non-interactive scaffolding command that generates a working Jay Stack project, then hands off to the in-project CLAUDE.md and agent-kit.",
-      "tags": ["agent-skill", "scaffolding", "jay-stack"]
+      "tags": [
+        "agent-skill",
+        "scaffolding",
+        "jay-stack"
+      ]
     },
     {
-      "identifier": "urn:air:jay-framework:docs:get-started",
+      "identifier": "urn:air:jay-framework.dev:docs:get-started",
       "displayName": "Jay Framework: Get Started",
       "type": "text/html",
       "url": "https://jay-framework.dev/get-started",
@@ -24,10 +29,14 @@
         "Jay project structure"
       ],
       "description": "Getting-started guide, including a For AI Agents section: run `npm create jay@latest -- --name <name> --plugins \"...\"` with all options as flags to scaffold without prompts.",
-      "tags": ["getting-started", "cli", "jay-stack"]
+      "tags": [
+        "getting-started",
+        "cli",
+        "jay-stack"
+      ]
     },
     {
-      "identifier": "urn:air:jay-framework:docs:index",
+      "identifier": "urn:air:jay-framework.dev:docs:index",
       "displayName": "Jay Agent Kit documentation",
       "type": "text/html",
       "url": "https://jay-framework.dev/docs",
@@ -37,10 +46,13 @@
         "how do agents build with Jay"
       ],
       "description": "Index of the agent-kit documentation that every Jay Stack project generates for AI agents, organized by role: designer, developer, plugin developer, devops, and contracts.",
-      "tags": ["documentation", "agent-kit"]
+      "tags": [
+        "documentation",
+        "agent-kit"
+      ]
     },
     {
-      "identifier": "urn:air:jay-framework:docs:designer",
+      "identifier": "urn:air:jay-framework.dev:docs:designer",
       "displayName": "Jay designer guide",
       "type": "text/html",
       "url": "https://jay-framework.dev/docs/designer/instructions",
@@ -50,10 +62,14 @@
         "fix jay-stack validate warnings"
       ],
       "description": "Role guide for agents designing pages: jay-html templates, routing, design-system elements, styling, and validation.",
-      "tags": ["documentation", "designer", "jay-html"]
+      "tags": [
+        "documentation",
+        "designer",
+        "jay-html"
+      ]
     },
     {
-      "identifier": "urn:air:jay-framework:docs:developer",
+      "identifier": "urn:air:jay-framework.dev:docs:developer",
       "displayName": "Jay developer guide",
       "type": "text/html",
       "url": "https://jay-framework.dev/docs/developer/instructions",
@@ -63,10 +79,14 @@
         "Jay component refs and state"
       ],
       "description": "Role guide for agents writing page and component logic: makeJayStackComponent, rendering phases, refs, state, SEO head tags, and CLI commands.",
-      "tags": ["documentation", "developer", "typescript"]
+      "tags": [
+        "documentation",
+        "developer",
+        "typescript"
+      ]
     },
     {
-      "identifier": "urn:air:jay-framework:docs:plugin",
+      "identifier": "urn:air:jay-framework.dev:docs:plugin",
       "displayName": "Jay plugin developer guide",
       "type": "text/html",
       "url": "https://jay-framework.dev/docs/plugin/instructions",
@@ -76,10 +96,13 @@
         "Jay plugin actions and routes"
       ],
       "description": "Role guide for agents building Jay plugins: headless components, contracts, actions, plugin routes, and agent-kit contributions.",
-      "tags": ["documentation", "plugin"]
+      "tags": [
+        "documentation",
+        "plugin"
+      ]
     },
     {
-      "identifier": "urn:air:jay-framework:docs:devops",
+      "identifier": "urn:air:jay-framework.dev:docs:devops",
       "displayName": "Jay devops guide",
       "type": "text/html",
       "url": "https://jay-framework.dev/docs/devops/instructions",
@@ -89,10 +112,14 @@
         "serve Jay from a CDN or fetch handler"
       ],
       "description": "Role guide for agents running Jay Stack in production: plugin setup, the production build, and serving modes (self-hosted, CDN, BaaS fetch handler).",
-      "tags": ["documentation", "devops", "deployment"]
+      "tags": [
+        "documentation",
+        "devops",
+        "deployment"
+      ]
     },
     {
-      "identifier": "urn:air:jay-framework:docs:contracts",
+      "identifier": "urn:air:jay-framework.dev:docs:contracts",
       "displayName": "Jay contract authoring guide",
       "type": "text/html",
       "url": "https://jay-framework.dev/docs/contracts/guide",
@@ -102,10 +129,13 @@
         "Jay ViewState and phase annotations"
       ],
       "description": "How to write Jay contracts: page, component, and linked contracts, tag types, and phase annotations.",
-      "tags": ["documentation", "contracts"]
+      "tags": [
+        "documentation",
+        "contracts"
+      ]
     },
     {
-      "identifier": "urn:air:jay-framework:site:llms-txt",
+      "identifier": "urn:air:jay-framework.dev:site:llms-txt",
       "displayName": "Jay Framework llms.txt",
       "type": "text/markdown",
       "url": "https://jay-framework.dev/llms.txt",
@@ -114,10 +144,13 @@
         "Jay Framework site index for LLMs"
       ],
       "description": "Markdown index of every page on the site, with titles and descriptions, for LLMs.",
-      "tags": ["index", "llms-txt"]
+      "tags": [
+        "index",
+        "llms-txt"
+      ]
     },
     {
-      "identifier": "urn:air:jay-framework:docs:design-log",
+      "identifier": "urn:air:jay-framework.dev:docs:design-log",
       "displayName": "Jay design log",
       "type": "text/html",
       "url": "https://jay-framework.dev/design-log",
@@ -127,7 +160,10 @@
         "Jay design log entry"
       ],
       "description": "The framework's design log: numbered entries recording architecture decisions, rationale, and trade-offs. It is the source of truth for Jay's design.",
-      "tags": ["design-log", "architecture"]
+      "tags": [
+        "design-log",
+        "architecture"
+      ]
     }
   ]
 }

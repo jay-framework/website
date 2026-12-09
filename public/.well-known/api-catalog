@@ -1,6 +1,24 @@
 {
   "linkset": [
     {
+      "anchor": "https://www.jay-framework.dev/.well-known/api-catalog",
+      "item": [
+        {
+          "href": "https://www.jay-framework.dev/.well-known/agent-skills/index.json",
+          "type": "application/json"
+        }
+      ]
+    },
+    {
+      "anchor": "https://jay-framework.dev/.well-known/api-catalog",
+      "item": [
+        {
+          "href": "https://jay-framework.dev/.well-known/agent-skills/index.json",
+          "type": "application/json"
+        }
+      ]
+    },
+    {
       "anchor": "/",
       "agent-skills": [
         {
