@@ -1050,19 +1050,12 @@
       line-height: 19px;
       overflow: auto;
       color: var(--color-secondary-dim);
+      margin: 0;
+      tab-size: 4;
     }
 
-    .code-line {
-      white-space: pre;
-      min-height: 19px;
-    }
-
-    .cb::before {
-      content: '{';
-    }
-
-    .ce::before {
-      content: '}';
+    .code-panel-content code {
+      font: inherit;
     }
 
     #code-tab-contract:checked~.code-tabs label[for="code-tab-contract"],
@@ -2118,90 +2111,55 @@
                   HTML</label><label for="code-tab-types" class="code-tab">Types</label><label
                   for="code-tab-component" class="code-tab">Component</label></div>
               <div class="code-panels">
-                <div class="code-panel-content" id="panel-contract">
-                  <div class="code-line">props:</div>
-                  <div class="code-line">&nbsp; - name: text</div>
-                  <div class="code-line">&nbsp;&nbsp;&nbsp; kind: required</div>
-                  <div class="code-line">tags:</div>
-                  <div class="code-line">&nbsp; - tag: text</div>
-                  <div class="code-line">&nbsp;&nbsp;&nbsp; type: data</div>
-                  <div class="code-line">&nbsp;&nbsp;&nbsp; dataType: string</div>
-                  <div class="code-line">&nbsp;&nbsp;&nbsp; phase: fast+interactive</div>
-                  <div class="code-line">&nbsp; - tag: copied</div>
-                  <div class="code-line">&nbsp;&nbsp;&nbsp; type: data</div>
-                  <div class="code-line">&nbsp;&nbsp;&nbsp; dataType: boolean</div>
-                  <div class="code-line">&nbsp;&nbsp;&nbsp; phase: fast+interactive</div>
-                  <div class="code-line">&nbsp; - tag: copyBtn</div>
-                  <div class="code-line">&nbsp;&nbsp;&nbsp; type: interactive</div>
-                  <div class="code-line">&nbsp;&nbsp;&nbsp; elementType: HTMLButtonElement</div>
-                </div>
-                <div class="code-panel-content" id="panel-html">
-                  <div class="code-line">&lt;!-- nested headless component --&gt;</div>
-                  <div class="code-line">&lt;jay:clipboard-copy text="..."&gt;</div>
-                  <div class="code-line">&nbsp; &lt;div class="copy-row"&gt;</div>
-                  <div class="code-line">&nbsp;&nbsp;&nbsp; &lt;div class="copy-url"&gt;</div>
-                  <div class="code-line">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; the text tag renders here
-                  </div>
-                  <div class="code-line">&nbsp;&nbsp;&nbsp; &lt;/div&gt;</div>
-                  <div class="code-line">&nbsp;&nbsp;&nbsp; &lt;button ref="copyBtn"&gt;</div>
-                  <div class="code-line">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; &lt;span
-                    if="!copied"&gt;Copy Link&lt;/span&gt;</div>
-                  <div class="code-line">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; &lt;span
-                    if="copied"&gt;Copied!&lt;/span&gt;</div>
-                  <div class="code-line">&nbsp;&nbsp;&nbsp; &lt;/button&gt;</div>
-                  <div class="code-line">&nbsp; &lt;/div&gt;</div>
-                  <div class="code-line">&lt;/jay:clipboard-copy&gt;</div>
-                </div>
-                <div class="code-panel-content" id="panel-types">
-                  <div class="code-line">export interface ClipboardCopyViewState <span
-                      class="cb"></span></div>
-                  <div class="code-line">&nbsp;&nbsp;&nbsp; text: string;</div>
-                  <div class="code-line">&nbsp;&nbsp;&nbsp; copied: boolean;</div>
-                  <div class="code-line"><span class="ce"></span></div>
-                  <div class="code-line">export interface ClipboardCopyRefs <span class="cb"></span>
-                  </div>
-                  <div class="code-line">&nbsp;&nbsp;&nbsp; copyBtn:
-                    HTMLElementProxy&lt;ClipboardCopyViewState, HTMLButtonElement&gt;;</div>
-                  <div class="code-line"><span class="ce"></span></div>
-                  <div class="code-line">export interface ClipboardCopyProps <span
-                      class="cb"></span></div>
-                  <div class="code-line">&nbsp;&nbsp;&nbsp; text?: string;</div>
-                  <div class="code-line"><span class="ce"></span></div>
-                </div>
-                <div class="code-panel-content" id="panel-component">
-                  <div class="code-line">export const clipboardCopy =
-                    makeJayStackComponent&lt;ClipboardCopyContract&gt;()</div>
-                  <div class="code-line">&nbsp;&nbsp;&nbsp; .withProps&lt;ClipboardCopyProps&gt;()
-                  </div>
-                  <div class="code-line">&nbsp;&nbsp;&nbsp; .withFastRender(async (props) =&gt;
-                  </div>
-                  <div class="code-line">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
-                    phaseOutput(<span class="cb"></span> text: props.text ?? '', copied: false <span
-                      class="ce"></span>, <span class="cb"></span><span class="ce"></span>),</div>
-                  <div class="code-line">&nbsp;&nbsp;&nbsp; )</div>
-                  <div class="code-line">&nbsp;&nbsp;&nbsp; .withInteractive(function
-                    ClipboardCopy(props, refs) <span class="cb"></span></div>
-                  <div class="code-line">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; const [copied,
-                    setCopied] = createSignal(false);</div>
-                  <div class="code-line">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
-                    refs.copyBtn.onclick(async () =&gt; <span class="cb"></span></div>
-                  <div class="code-line">
-                    &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; await
-                    navigator.clipboard.writeText(props.text());</div>
-                  <div class="code-line">
-                    &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
-                    setCopied(true);</div>
-                  <div class="code-line">
-                    &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; setTimeout(()
-                    =&gt; setCopied(false), 2000);</div>
-                  <div class="code-line">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; <span
-                      class="ce"></span>);</div>
-                  <div class="code-line">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; return <span
-                      class="cb"></span> render: () =&gt; (<span class="cb"></span> text:
-                    props.text(), copied: copied() <span class="ce"></span>) <span
-                      class="ce"></span>;</div>
-                  <div class="code-line">&nbsp;&nbsp;&nbsp; <span class="ce"></span>);</div>
-                </div>
+                <pre class="code-panel-content" id="panel-contract"><code class="language-yaml">props:
+  - name: text
+    kind: required
+tags:
+  - tag: text
+    type: data
+    dataType: string
+    phase: fast+interactive
+  - tag: copied
+    type: data
+    dataType: boolean
+    phase: fast+interactive
+  - tag: copyBtn
+    type: interactive
+    elementType: HTMLButtonElement</code></pre>
+                <pre class="code-panel-content" id="panel-html"><code class="language-html">&lt;!-- nested headless component --&gt;
+&lt;jay:clipboard-copy text="..."&gt;
+  &lt;div class="copy-row"&gt;
+    &lt;div class="copy-url"&gt;&#123;text&#125;&lt;/div&gt;
+    &lt;button ref="copyBtn"&gt;
+      &lt;span if="!copied"&gt;Copy Link&lt;/span&gt;
+      &lt;span if="copied"&gt;Copied!&lt;/span&gt;
+    &lt;/button&gt;
+  &lt;/div&gt;
+&lt;/jay:clipboard-copy&gt;</code></pre>
+                <pre class="code-panel-content" id="panel-types"><code class="language-ts">export interface ClipboardCopyViewState &#123;
+    text: string;
+    copied: boolean;
+&#125;
+export interface ClipboardCopyRefs &#123;
+    copyBtn: HTMLElementProxy&lt;ClipboardCopyViewState, HTMLButtonElement&gt;;
+&#125;
+export interface ClipboardCopyProps &#123;
+    text?: string;
+&#125;</code></pre>
+                <pre class="code-panel-content" id="panel-component"><code class="language-ts">export const clipboardCopy = makeJayStackComponent&lt;ClipboardCopyContract&gt;()
+    .withProps&lt;ClipboardCopyProps&gt;()
+    .withFastRender(async (props) =&gt;
+        phaseOutput(&#123; text: props.text ?? '', copied: false &#125;, &#123;&#125;),
+    )
+    .withInteractive(function ClipboardCopy(props, refs) &#123;
+        const [copied, setCopied] = createSignal(false);
+        refs.copyBtn.onclick(async () =&gt; &#123;
+            await navigator.clipboard.writeText(props.text());
+            setCopied(true);
+            setTimeout(() =&gt; setCopied(false), 2000);
+        &#125;);
+        return &#123; render: () =&gt; (&#123; text: props.text(), copied: copied() &#125;) &#125;;
+    &#125;);</code></pre>
               </div>
             </div>
           </div>

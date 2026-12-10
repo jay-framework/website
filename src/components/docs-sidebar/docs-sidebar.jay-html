@@ -216,7 +216,7 @@
             <img src="https://static.wixstatic.com/media/c569b3_ebd9e460d96049b195b5ef0b340cffc8~mv2.png/v1/fill/w_24,h_24/file.webp" alt="" width="20" height="20" class="sidebar-role-icon" loading="lazy">
             <span class="sidebar-role-label">Designer</span>
           </a>
-          <span class="sidebar-role-count">38</span>
+          <span class="sidebar-role-count">39</span>
         </summary>
         <ul class="sidebar-guides">
           <li><a href="/docs/designer/a11y-patterns" class="sidebar-link {currentPath === '/docs/designer/a11y-patterns' ? active}">Accessible Patterns for Jay-HTML</a></li>
@@ -240,6 +240,7 @@
           <li><a href="/docs/designer/jay-html-template-syntax" class="sidebar-link {currentPath === '/docs/designer/jay-html-template-syntax' ? active}">Jay-HTML Template Syntax</a></li>
           <li><a href="/docs/designer/letter-split" class="sidebar-link {currentPath === '/docs/designer/letter-split' ? active}">Letter Split</a></li>
           <li><a href="/docs/designer/markdown-usage" class="sidebar-link {currentPath === '/docs/designer/markdown-usage' ? active}">Markdown Plugin</a></li>
+          <li><a href="/docs/designer/markdown" class="sidebar-link {currentPath === '/docs/designer/markdown' ? active}">Markdown Twins of Pages</a></li>
           <li><a href="/docs/designer/navigation-patterns" class="sidebar-link {currentPath === '/docs/designer/navigation-patterns' ? active}">Navigation Patterns</a></li>
           <li><a href="/docs/designer/popover-menu" class="sidebar-link {currentPath === '/docs/designer/popover-menu' ? active}">Popover Menu</a></li>
           <li><a href="/docs/designer/project-structure" class="sidebar-link {currentPath === '/docs/designer/project-structure' ? active}">Project Structure</a></li>
@@ -360,7 +361,7 @@
       </details>
       </div>
     </details>
-    <aside class="sidebar">
+    <aside class="sidebar" jay-markdown="exclude">
       <nav>
         <a href="/docs" class="sidebar-home">&larr; Documentation</a>
 
@@ -370,7 +371,7 @@
             <img src="https://static.wixstatic.com/media/c569b3_ebd9e460d96049b195b5ef0b340cffc8~mv2.png/v1/fill/w_24,h_24/file.webp" alt="" width="20" height="20" class="sidebar-role-icon" loading="lazy">
             <span class="sidebar-role-label">Designer</span>
           </a>
-          <span class="sidebar-role-count">38</span>
+          <span class="sidebar-role-count">39</span>
         </summary>
         <ul class="sidebar-guides">
           <li><a href="/docs/designer/a11y-patterns" class="sidebar-link {currentPath === '/docs/designer/a11y-patterns' ? active}">Accessible Patterns for Jay-HTML</a></li>
@@ -394,6 +395,7 @@
           <li><a href="/docs/designer/jay-html-template-syntax" class="sidebar-link {currentPath === '/docs/designer/jay-html-template-syntax' ? active}">Jay-HTML Template Syntax</a></li>
           <li><a href="/docs/designer/letter-split" class="sidebar-link {currentPath === '/docs/designer/letter-split' ? active}">Letter Split</a></li>
           <li><a href="/docs/designer/markdown-usage" class="sidebar-link {currentPath === '/docs/designer/markdown-usage' ? active}">Markdown Plugin</a></li>
+          <li><a href="/docs/designer/markdown" class="sidebar-link {currentPath === '/docs/designer/markdown' ? active}">Markdown Twins of Pages</a></li>
           <li><a href="/docs/designer/navigation-patterns" class="sidebar-link {currentPath === '/docs/designer/navigation-patterns' ? active}">Navigation Patterns</a></li>
           <li><a href="/docs/designer/popover-menu" class="sidebar-link {currentPath === '/docs/designer/popover-menu' ? active}">Popover Menu</a></li>
           <li><a href="/docs/designer/project-structure" class="sidebar-link {currentPath === '/docs/designer/project-structure' ? active}">Project Structure</a></li>

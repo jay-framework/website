@@ -19,7 +19,7 @@
     key="post">contentDir: content/design-log/wix</script>
   <script type="application/jay-validations">
 jay-stack:
-  allow-html-string:
+  allow-html-content:
     - post.content # rendered by @jay-framework/markdown from our own synced repos (jay design log, agent-kit docs)
   </script>
   <script type="application/jay-headless" src="../../../../components/site-header/site-header"
