@@ -1032,6 +1032,7 @@
               <h2 class="footer-heading">Resources</h2>
               <ul class="footer-links">
                 <li override="children"><span>Documentation</span></li>
+                <li><a href="/about">About</a></li>
                 <li><a href="https://github.com/jay-framework/jay/" target="_blank">GitHub</a></li>
               </ul>
             </div>

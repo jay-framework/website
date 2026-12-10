@@ -6,15 +6,18 @@
         {
           "href": "https://www.jay-framework.dev/.well-known/agent-skills/index.json",
           "type": "application/json"
-        }
-      ]
-    },
-    {
-      "anchor": "https://jay-framework.dev/.well-known/api-catalog",
-      "item": [
+        },
         {
-          "href": "https://jay-framework.dev/.well-known/agent-skills/index.json",
+          "href": "https://www.jay-framework.dev/.well-known/ard.json",
           "type": "application/json"
+        },
+        {
+          "href": "https://www.jay-framework.dev/llms.txt",
+          "type": "text/markdown"
+        },
+        {
+          "href": "https://www.jay-framework.dev/docs",
+          "type": "text/html"
         }
       ]
     },
@@ -24,6 +27,18 @@
         {
           "href": "/.well-known/agent-skills/index.json",
           "type": "application/json"
+        }
+      ],
+      "service-doc": [
+        {
+          "href": "https://www.jay-framework.dev/docs",
+          "type": "text/html"
+        }
+      ],
+      "describedby": [
+        {
+          "href": "https://www.jay-framework.dev/llms.txt",
+          "type": "text/markdown"
         }
       ]
     }

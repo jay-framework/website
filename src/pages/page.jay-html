@@ -14,6 +14,7 @@
   </script>
   <title>{title}</title>
   <meta name="description" content="{description}">
+  <meta name="twitter:card" content="summary_large_image">
   <script type="application/jay-data" contract="./page.jay-contract"></script>
   <script type="application/jay-headless" src="../components/site-header/site-header"
     contract="../components/site-header/site-header.jay-contract"
@@ -2360,6 +2361,7 @@ export interface ClipboardCopyProps &#123;
               <h2 class="footer-heading">Resources</h2>
               <ul class="footer-links">
                 <li><a href="/docs">Documentation</a></li>
+                <li><a href="/about">About</a></li>
                 <li><a href="https://github.com/jay-framework/jay/" target="_blank">GitHub</a></li>
               </ul>
             </div>
