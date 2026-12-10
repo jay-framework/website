@@ -3,10 +3,22 @@
     {
       "anchor": "https://www.jay-framework.dev/.well-known/api-catalog",
       "item": [
-        { "href": "https://www.jay-framework.dev/.well-known/agent-skills/index.json", "type": "application/json" },
-        { "href": "https://www.jay-framework.dev/.well-known/ard.json", "type": "application/json" },
-        { "href": "https://www.jay-framework.dev/llms.txt", "type": "text/markdown" },
-        { "href": "https://www.jay-framework.dev/docs", "type": "text/html" }
+        {
+          "href": "https://www.jay-framework.dev/.well-known/agent-skills/index.json",
+          "type": "application/json"
+        },
+        {
+          "href": "https://www.jay-framework.dev/.well-known/ard.json",
+          "type": "application/json"
+        },
+        {
+          "href": "https://www.jay-framework.dev/llms.txt",
+          "type": "text/markdown"
+        },
+        {
+          "href": "https://www.jay-framework.dev/docs",
+          "type": "text/html"
+        }
       ]
     },
     {
@@ -18,10 +30,16 @@
         }
       ],
       "service-doc": [
-        { "href": "https://www.jay-framework.dev/docs", "type": "text/html" }
+        {
+          "href": "https://www.jay-framework.dev/docs",
+          "type": "text/html"
+        }
       ],
       "describedby": [
-        { "href": "https://www.jay-framework.dev/llms.txt", "type": "text/markdown" }
+        {
+          "href": "https://www.jay-framework.dev/llms.txt",
+          "type": "text/markdown"
+        }
       ]
     }
   ]

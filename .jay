@@ -2,11 +2,28 @@ site:
   baseUrl: https://www.jay-framework.dev
   name: Jay Framework
   logo: https://static.wixstatic.com/shapes/c569b3_448c7c0df8024b2786885af2054a24a8.svg
+  ogImage: https://static.wixstatic.com/media/c569b3_c77476bfb6564842814a9b4f3b6854fb~mv2.png
   description: Jay bridges the gap between probabilistic AI outputs and deterministic engineering rigor. The self-correcting visual ecosystem for AI-native web development.
   sameAs:
     - https://github.com/jay-framework/jay
     - https://github.com/jay-framework
     - https://www.npmjs.com/org/jay-framework
+  contactPoint:
+    contactType: support
+    url: https://github.com/jay-framework/jay/issues
+  product: # SoftwareApplication JSON-LD (DL#260)
+    applicationCategory: DeveloperApplication
+    operatingSystem: Node.js
+    downloadUrl: https://www.npmjs.com/package/create-jay
+    installUrl: https://www.jay-framework.dev/get-started
+    softwareHelp: https://www.jay-framework.dev/docs
+    codeRepository: https://github.com/jay-framework/jay
+    license: https://github.com/jay-framework/jay/blob/main/LICENSE
+    isAccessibleForFree: true
+    offers:
+      price: '0'
+      priceCurrency: USD
+      description: Jay Framework is free and open source under the Apache 2.0 license.
 devServer:
   portRange: [3000, 3010]
   pagesBase: './src/pages'

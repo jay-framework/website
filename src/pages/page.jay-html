@@ -14,18 +14,7 @@
   </script>
   <title>{title}</title>
   <meta name="description" content="{description}">
-  <link rel="canonical" href="https://www.jay-framework.dev/">
-  <meta property="og:type" content="website">
-  <meta property="og:site_name" content="Jay Framework">
-  <meta property="og:url" content="https://www.jay-framework.dev/">
-  <meta property="og:title" content="{title}">
-  <meta property="og:description" content="{description}">
-  <meta property="og:image"
-    content="https://static.wixstatic.com/media/c569b3_c77476bfb6564842814a9b4f3b6854fb~mv2.png">
   <meta name="twitter:card" content="summary_large_image">
-  <script type="application/ld+json">
-    {"@context":"https://schema.org","@type":"SoftwareApplication","name":"Jay Framework","applicationCategory":"DeveloperApplication","operatingSystem":"Node.js","url":"https://www.jay-framework.dev/","downloadUrl":"https://www.npmjs.com/package/create-jay","installUrl":"https://www.jay-framework.dev/get-started","softwareHelp":"https://www.jay-framework.dev/docs","codeRepository":"https://github.com/jay-framework/jay","license":"https://github.com/jay-framework/jay/blob/main/LICENSE","isAccessibleForFree":true,"offers":{"@type":"Offer","price":"0","priceCurrency":"USD","description":"Jay Framework is free and open source under the Apache 2.0 license."}}
-  </script>
   <script type="application/jay-data" contract="./page.jay-contract"></script>
   <script type="application/jay-headless" src="../components/site-header/site-header"
     contract="../components/site-header/site-header.jay-contract"
