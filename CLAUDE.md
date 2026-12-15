@@ -25,38 +25,90 @@ When editing the `<title>` suffix in a `[slug]` template, keep it in sync with t
 
 ## Design Log
 
-This project syncs the design log from the jay framework repo (`jay-framework/jay`). The design log captures design decisions as they happen and is the source of truth for the framework's architecture.
+This project publishes three design logs: the framework's (`jay-framework/jay`), Wix's (`jay-framework/wix`), and this site's own (`./design-log/`). Design logs capture design decisions as they happen and are the source of truth for the architecture.
 
 ### Syncing
 
-Run `npm run sync:design-log` to pull the latest design log. This clones the design-log folder from the jay repo, processes markdown files into `content/design-log/`, copies images to `public/design-log/`, uploads new images to Wix Media, and generates the media map. The script caches the commit hash and skips re-cloning when up to date. Use `--force` to re-sync regardless.
+Run `npm run sync:design-log` to pull the latest design log. This clones the design-log folders from the jay and wix repos, picks up the local `./design-log/`, processes markdown files into `content/design-log/`, copies images to `public/design-log/`, uploads new images to Wix Media, and generates the media map. The script caches the commit hash and skips re-cloning when up to date. Use `--force` to re-sync regardless.
 
-### Reading Design Logs
+### Where Design Logs Live
 
-Before searching the codebase or guessing at how things work, check the per-repo design log indexes to find relevant entries: `content/design-log/jay/index.md` (framework) and `content/design-log/website/index.md` (this site); Wix entries live under `content/design-log/wix/`. Design logs explain architecture, patterns, and rationale — use them as your starting point.
+- **This site's design logs** are authored in `./design-log/` (`NN - title.md`), cataloged in `./design-log/index.md`. Edit them there — `content/design-log/` is generated (gitignored) and overwritten by sync.
+- **Framework and Wix design logs** are synced read-only into `content/design-log/jay/` and `content/design-log/wix/` (each with an `index.md`). Never edit them here: framework design changes belong in `jay-framework/jay`. If you find a wrong claim in one, report it (or fix it upstream) rather than patching the synced copy.
+- "DL#N" refers to this repo's logs; qualify cross-repo references (e.g. "jay DL#50").
 
 ### Design Log Methodology
 
-The jay framework follows a rigorous design log methodology for all significant features and architectural changes. The design log is the source of truth. Any plan must be validated against the design log before implementation.
+This project follows a rigorous design log methodology for all significant features and architectural changes (canonical: [yoavaa/design-log-methodology](https://github.com/yoavaa/design-log-methodology/blob/main/design-log.mdc)). **The design log is the source of truth.** Any plan — whether provided by the user, generated during plan mode, or inferred — must be validated against the design log before implementation. If a plan deviates from the design log, flag the deviation and follow the design log. Do not accept or implement plans that contradict the design log without explicit user approval to change the design.
 
-1. **Structure**: Background → Problem → Questions and Answers → Design → Implementation Plan → Examples → Trade-offs
-2. **Be specific**: Include file paths, type signatures, validation rules
-3. **Show examples**: Use checkmark/cross for good/bad patterns, include realistic code
-4. **Explain why**: Don't just describe what — explain rationale and trade-offs
-5. **Be brief**: Write short explanations and only what is most relevant
-6. **Draw diagrams**: Use mermaid inline diagrams when it makes sense
-7. **Tag claims**: mark checkable claims ✅ verified (with file:line / command / test), ⚠️ assumed, or ♻️ inherited (cite source DL §). Inherited claims count as assumed until re-verified in current code. Code and proto comments are claims, not evidence.
-8. **Reversals**: when a DL reverses an earlier decision, append `↩️ Reversed by DL#N: <reason>` to the original DL and its index line. For high-stakes decisions, rejected alternatives may state "Revisit if: <observation>".
-9. **Same-obstacle tripwire (suggested)**: on the second workaround for one obstacle, name the shared cause in Prior Art before adding a third.
+#### Before Making Changes
 
-### When Implementing a Design Log
+1. **Check design logs first** — Before searching the codebase or guessing at how things work, read `./design-log/index.md` (this site) and, for framework behavior, `content/design-log/jay/index.md` (run `npm run sync:design-log` if `content/` is missing), then the related design logs. They explain the architecture, patterns, rationale, and constraints. Use them as your starting point, not blind code searching.
+2. **For new features**: Create design log first, get approval, then implement.
+3. **Prioritize prevention over features** — For any new task, bug, or feature, evaluate solutions in this order:
+   - **Validation first** — Can the problem be caught at build/validation time (`npm run validate`, `--tier-2`, `scripts/check-urls.mjs`, a sync-script check, a type check)? Add a check that detects the issue and reports it with a clear message.
+   - **Documentation second** — Can the problem be prevented by better guidance? Update this CLAUDE.md, a design log, or the agent-kit guides so AI agents and humans avoid the pattern.
+   - **New code last** — Only add new mechanisms (scripts, plugins, components, pipeline steps) when validation and documentation cannot solve the problem. New surface has the highest maintenance cost.
+4. **Name the shared cause before the second workaround** — if a change works around the same obstacle as a recent related DL, say so in Prior Art; two workarounds for one obstacle means redesign the obstacle (or, for a framework obstacle, raise it in `jay-framework/jay`).
+5. **Serial-supersession tripwire** — if a DL supersedes or reverses (Creating #17) part of its own predecessor twice in a short span, stop and write a root-cause retrospective DL before the next increment.
 
-1. **Resolve assumptions first**: before each phase, verify its ⚠️/♻️ claims against the code or by running them.
-2. **Claims falsified**: list in Implementation Results every claim (this DL or earlier) found wrong, and how. Write "none" if none.
-3. **Corrections travel**: on finding a wrong claim in any DL: append a ⚠️ Correction block (never edit in place), add a ⚠️ pointer in every DL that depends on it (grep design-log/), name the correction in the index line, and fix code/comments repeating it.
+#### When Creating Design Logs
 
-### When Answering Questions
+1. **Structure**: Decisions for the Implementer (TL;DR) → Background → Problem → Prior Art / Adjacent Mechanisms → Questions and Answers → Design → Verification Criteria → Scope Pre-mortem → Implementation Plan → Examples → Trade-offs
+2. **Lead with a "Decisions for the Implementer" TL;DR**: at the very top, list the settled decisions and the non-obvious constraints (the things a dev would otherwise reconstruct by reading the whole Q&A thread).
+3. **Prior Art / Adjacent Mechanisms section**: before designing, enumerate existing mechanisms in the same area (sync scripts, Jay plugins, agent-kit contracts, related site and framework DLs) and state whether each solves or constrains the problem. Do not rely on review to surface what already exists.
+4. **Minimize new surface (null hypothesis first)**: for every proposed new mechanism (script, plugin, component, contract, config), first state why an _existing_ primitive does not already suffice. Prefer subtraction.
+5. **Trace it through the real code**: for any design touching runtime behavior or a data/build path (sync → `content/` → render, slow/fast phases, SEO pipeline), walk one concrete change through the actual functions with file:line citations _before_ declaring the design sound. Tag each step's claims per #16.
+6. **Be specific**: Include file paths, type signatures, validation rules.
+7. **Show examples**: Use ✅/❌ for good/bad patterns, include realistic code.
+8. **Explain why**: Don't just describe what, explain rationale and trade-offs.
+9. **Ask Questions (in the file)**: For anything that is not clear, or missing information.
+10. **When answering questions**: keep the questions, just add answers.
+11. **Be brief**: write short explanations and only what is most relevant.
+12. **Draw Diagrams**: Use mermaid inline diagrams when it makes sense.
+13. **Define verification criteria**: how do we know the implementation solves the original problem (e.g. `npm run validate`, `--tier-2` after a build, a rendered page check).
+14. **Scope pre-mortem**: before the Implementation Plan, list what this will _not_ handle and decide each gap (defer / own DL). A multi-subsystem design is a program — decompose it.
+15. **Boundary / multi-target changes need fixtures + a live example up front**: changes that cross a boundary (upstream repo → sync script → `content/`, server/client, build vs. dev, Wix Media upload) often fail _silently_ — invisible to types and validation — so plan fixtures and a running example from the start, not a late phase.
+16. **Tag claims**: mark every checkable claim, above all the load-bearing ones (a file:line, "no new runtime", "primitive X suffices", a framework or platform behavior), ✅ verified (with the file:line read / command / test run), ⚠️ assumed, or ♻️ inherited (cite source DL §). Inherited claims count as assumed until re-verified in current code. Code comments are claims, not evidence.
+17. **Reversals**: when a DL reverses a decision of an earlier DL, append `↩️ Reversed by DL#N: <reason>` to the original DL and its index line. (A reversal overturns one decision; `[Superseded by #N]` means the whole DL was replaced.) For high-stakes decisions, rejected alternatives may state "Revisit if: <observation>".
 
-1. **Reference design logs** by number when relevant (e.g., "See Design Log #50")
-2. **Check design logs first** before guessing at implementation details
-3. **Use codebase terminology**: ViewState, Contract, JayContract, phase annotations
+#### When Implementing
+
+1. **Follow the implementation plan** phases from the design log.
+2. **Never rewrite the initial design sections** once implementation started — append-only from here.
+3. **Resolve assumptions first**: before each phase, verify its ⚠️/♻️ claims against the code or by running them.
+4. **Then write tests** (or validation checks) or update existing ones to match new behavior, before the implementation.
+5. **Implementation Results**: append results, findings, bugs, and deviations (with why the implementation differs from the design) as you go; after implementation, end with a summary of deviations.
+6. **Run checks**: Include results (`npm run validate`, tests: X/Y passing) in Implementation Results.
+7. **Claims falsified**: list in Implementation Results every claim (this DL or earlier) found wrong, and how. Write "none" if none.
+8. **Corrections travel**: on finding a wrong claim in any of this repo's DLs: append a ⚠️ Correction block (never edit in place), add a ⚠️ pointer in every DL that depends on it (grep `design-log/`), append `⚠️ Corrected by DL#N` to its index line, and fix code/comments repeating it. For a wrong claim in a synced framework/Wix DL, correct it upstream.
+9. **A new mini-design gets its own DL**: don't embed speculative design (own options/status) in an Implementation Results appendix — split and link it.
+
+#### When Answering Questions
+
+1. **Reference design logs** by number when relevant (e.g., "See DL#06", "jay DL#50").
+2. **Use codebase terminology**: ViewState, Contract, JayContract, phase annotations.
+3. **Show type signatures** and interfaces when they clarify the answer.
+
+#### On User Feedback
+
+1. **Assess feedback type**: Clarification → answer directly; Bug → fix or design log; Feature → evaluate design log need; Implementation issue → append to existing log.
+2. **Append to existing design log** if: relates to in-progress work, missed constraint, implementation deviation, or refines existing design.
+3. **Create new design log** if: new feature, multi-component change, architectural challenge, or affects multiple design logs.
+4. **Ask clarifying questions** when: goal unclear, scope ambiguous, trade-offs exist, or missing context.
+5. **Proceed directly** when: feedback specific and actionable, solution straightforward, no significant trade-offs.
+6. **When uncertain**: State assumptions, propose options (quick fix vs. proper solution), ask for preference.
+
+#### Design Log Index
+
+1. **Maintain `./design-log/index.md`**: Catalog this site's design logs in markdown tables.
+2. **After creating/updating**: Add new entries to the appropriate table.
+3. **One line per entry, led by a status tag**: **[Design]** / **[Implemented]** / **[Parked]** / **[Rejected]** / **[Retrospective]** / **[Promoted]** / **[Superseded by #N]**. A partially implemented DL may qualify the tag with its phases (**[Implemented: A1–A3]**). After the tag, append any `↩️ Reversed by DL#N` or `⚠️ Corrected by DL#N` markers. Keep descriptions to one short line.
+4. **Table format** — keep the `[Title](NN-slug)` link form; the sync script rewrites it into site URLs:
+```markdown
+   ## Category Name
+   | # | Title | Description |
+   |---|-------|-------------|
+   | NN | [Title](NN-slug) | **[Status]** brief description |
+```
+5. **Group by feature area** once the list grows: e.g. Content Sync, Docs & Navigation, SEO & Agent Readiness.
