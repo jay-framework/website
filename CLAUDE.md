@@ -46,7 +46,7 @@ This project follows a rigorous design log methodology for all significant featu
 1. **Check design logs first** — Before searching the codebase or guessing at how things work, read `./design-log/index.md` (this site) and, for framework behavior, `content/design-log/jay/index.md` (run `npm run sync:design-log` if `content/` is missing), then the related design logs. They explain the architecture, patterns, rationale, and constraints. Use them as your starting point, not blind code searching.
 2. **For new features**: Create design log first, get approval, then implement.
 3. **Prioritize prevention over features** — For any new task, bug, or feature, evaluate solutions in this order:
-   - **Validation first** — Can the problem be caught at build/validation time (`npm run validate`, `--tier-2`, `scripts/check-urls.mjs`, a sync-script check, a type check)? Add a check that detects the issue and reports it with a clear message.
+   - **Validation first** — Can the problem be caught at build/validation time (`npm run validate`, `--tier-2`, `scripts/check-urls.mjs`, a sync-script check, a type check)? Add a check that detects the issue and reports it with a clear message. Most bugs become non-issues if they're caught early.
    - **Documentation second** — Can the problem be prevented by better guidance? Update this CLAUDE.md, a design log, or the agent-kit guides so AI agents and humans avoid the pattern.
    - **New code last** — Only add new mechanisms (scripts, plugins, components, pipeline steps) when validation and documentation cannot solve the problem. New surface has the highest maintenance cost.
 4. **Name the shared cause before the second workaround** — if a change works around the same obstacle as a recent related DL, say so in Prior Art; two workarounds for one obstacle means redesign the obstacle (or, for a framework obstacle, raise it in `jay-framework/jay`).
@@ -55,10 +55,10 @@ This project follows a rigorous design log methodology for all significant featu
 #### When Creating Design Logs
 
 1. **Structure**: Decisions for the Implementer (TL;DR) → Background → Problem → Prior Art / Adjacent Mechanisms → Questions and Answers → Design → Verification Criteria → Scope Pre-mortem → Implementation Plan → Examples → Trade-offs
-2. **Lead with a "Decisions for the Implementer" TL;DR**: at the very top, list the settled decisions and the non-obvious constraints (the things a dev would otherwise reconstruct by reading the whole Q&A thread).
-3. **Prior Art / Adjacent Mechanisms section**: before designing, enumerate existing mechanisms in the same area (sync scripts, Jay plugins, agent-kit contracts, related site and framework DLs) and state whether each solves or constrains the problem. Do not rely on review to surface what already exists.
-4. **Minimize new surface (null hypothesis first)**: for every proposed new mechanism (script, plugin, component, contract, config), first state why an _existing_ primitive does not already suffice. Prefer subtraction.
-5. **Trace it through the real code**: for any design touching runtime behavior or a data/build path (sync → `content/` → render, slow/fast phases, SEO pipeline), walk one concrete change through the actual functions with file:line citations _before_ declaring the design sound. Tag each step's claims per #16.
+2. **Lead with a "Decisions for the Implementer" TL;DR**: at the very top, list the settled decisions and the non-obvious constraints (the things a dev would otherwise reconstruct by reading the whole Q&A thread). Thoroughness lives below; navigability lives on top.
+3. **Prior Art / Adjacent Mechanisms section**: before designing, enumerate existing mechanisms in the same area (sync scripts, Jay plugins, agent-kit contracts, related site and framework DLs) and state whether each solves or constrains the problem. This is the author's job up front — do not rely on review to surface what already exists.
+4. **Minimize new surface (null hypothesis first)**: for every proposed new mechanism (script, plugin, component, contract, config), first state why an _existing_ primitive does not already suffice. Prefer subtraction. The simpler model is often also the more correct one — reach for new surface only after the null hypothesis fails.
+5. **Trace it through the real code**: for any design touching runtime behavior or a data/build path (sync → `content/` → render, slow/fast phases, SEO pipeline), walk one concrete change through the actual functions with file:line citations _before_ declaring the design sound. Do not reason about runtime behavior abstractly — slow/fast phase boundaries, sync caching and skip logic, and build order are where designs break. Tag each step's claims per #16.
 6. **Be specific**: Include file paths, type signatures, validation rules.
 7. **Show examples**: Use ✅/❌ for good/bad patterns, include realistic code.
 8. **Explain why**: Don't just describe what, explain rationale and trade-offs.
@@ -67,9 +67,9 @@ This project follows a rigorous design log methodology for all significant featu
 11. **Be brief**: write short explanations and only what is most relevant.
 12. **Draw Diagrams**: Use mermaid inline diagrams when it makes sense.
 13. **Define verification criteria**: how do we know the implementation solves the original problem (e.g. `npm run validate`, `--tier-2` after a build, a rendered page check).
-14. **Scope pre-mortem**: before the Implementation Plan, list what this will _not_ handle and decide each gap (defer / own DL). A multi-subsystem design is a program — decompose it.
+14. **Scope pre-mortem**: before the Implementation Plan, list what this will _not_ handle and decide each gap (defer / own DL). A multi-subsystem design is a program — decompose it; a long tail of follow-ups patching foreseeable gaps means the surface was under-specified.
 15. **Boundary / multi-target changes need fixtures + a live example up front**: changes that cross a boundary (upstream repo → sync script → `content/`, server/client, build vs. dev, Wix Media upload) often fail _silently_ — invisible to types and validation — so plan fixtures and a running example from the start, not a late phase.
-16. **Tag claims**: mark every checkable claim, above all the load-bearing ones (a file:line, "no new runtime", "primitive X suffices", a framework or platform behavior), ✅ verified (with the file:line read / command / test run), ⚠️ assumed, or ♻️ inherited (cite source DL §). Inherited claims count as assumed until re-verified in current code. Code comments are claims, not evidence.
+16. **Tag claims**: mark every checkable claim, above all the load-bearing ones (a file:line, "no new runtime", "primitive X suffices", a framework or platform behavior), ✅ verified (with the file:line read / command / test run), ⚠️ assumed, or ♻️ inherited (cite source DL §). Inherited claims count as assumed until re-verified in current code. Code comments are claims, not evidence. Unverified claims are what review attacks first.
 17. **Reversals**: when a DL reverses a decision of an earlier DL, append `↩️ Reversed by DL#N: <reason>` to the original DL and its index line. (A reversal overturns one decision; `[Superseded by #N]` means the whole DL was replaced.) For high-stakes decisions, rejected alternatives may state "Revisit if: <observation>".
 
 #### When Implementing
@@ -103,7 +103,7 @@ This project follows a rigorous design log methodology for all significant featu
 
 1. **Maintain `./design-log/index.md`**: Catalog this site's design logs in markdown tables.
 2. **After creating/updating**: Add new entries to the appropriate table.
-3. **One line per entry, led by a status tag**: **[Design]** / **[Implemented]** / **[Parked]** / **[Rejected]** / **[Retrospective]** / **[Promoted]** / **[Superseded by #N]**. A partially implemented DL may qualify the tag with its phases (**[Implemented: A1–A3]**). After the tag, append any `↩️ Reversed by DL#N` or `⚠️ Corrected by DL#N` markers. Keep descriptions to one short line.
+3. **One line per entry, led by a status tag**: **[Design]** / **[Implemented]** / **[Parked]** / **[Rejected]** / **[Retrospective]** / **[Promoted]** / **[Superseded by #N]**. A partially implemented DL may qualify the tag with its phases (**[Implemented: A1–A3]**). After the tag, append any `↩️ Reversed by DL#N` (Creating #17) or `⚠️ Corrected by DL#N` (Implementing #8) markers. Keep descriptions to one short line — detail lives in the DL.
 4. **Table format** — keep the `[Title](NN-slug)` link form; the sync script rewrites it into site URLs:
 ```markdown
    ## Category Name
