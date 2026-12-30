@@ -220,7 +220,7 @@ async function main() {
   } catch (err) {
     reportFallback(pending.length, `agent unavailable: ${err.message}`);
     console.warn(
-      "The Claude Agent SDK uses your `claude login` credentials; run `claude` once to authenticate (or set ANTHROPIC_API_KEY)."
+      "If the login is missing: the Claude Agent SDK uses your `claude login` credentials; run `claude` once to authenticate (or set ANTHROPIC_API_KEY)."
     );
     return;
   }
