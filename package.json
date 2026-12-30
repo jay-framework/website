@@ -34,7 +34,6 @@
     "@jay-framework/wix-server-client": "^0.26.19"
   },
   "devDependencies": {
-    "@anthropic-ai/claude-agent-sdk": "^0.2.141",
     "@jay-framework/a11y-validator": "^0.26.19",
     "@jay-framework/agent-skills": "^0.26.19",
     "@jay-framework/aiditor": "^0.26.19",

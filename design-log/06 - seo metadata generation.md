@@ -147,19 +147,12 @@ truncated to **43** so `title + suffix ≤ 60`.
 
 ## Implementation Results — build on a machine without a GitHub key (2026-12-30)
 
-**Finding.** On glibc Linux, `generate:seo` always used the baseline, even with a Claude login.
-`@anthropic-ai/claude-agent-sdk` 0.2.119 tries its `linux-*-musl` binary first on every Linux and
-only checks that the package resolves, and `npm ci` installed both variants because the lockfile
-entries had no `libc` field. The musl binary cannot start on glibc. ✅ verified by running both binaries.
+**Change.** The fallback still exits 0, and now prints `FALLBACK USED: N doc(s) ...` with the reason, also
+when only some docs fail or `--limit` skips some.
 
-**Changes.**
-
-- The SDK is now a direct devDependency (`^0.2.141`). Before, the script used whatever version
-  `@jay-framework/aiditor` pinned. 0.2.141 detects the libc and prefers the matching binary, so no
-  `pathToClaudeCodeExecutable` is needed. 0.3.x has the same fix, but its peer range
-  (`@anthropic-ai/sdk` >= 0.93) did not resolve against the existing lockfile.
-- The fallback still exits 0, and now prints `FALLBACK USED: N doc(s) ...` with the reason, also when
-  only some docs fail or `--limit` skips some.
+**Finding, no change made.** `@anthropic-ai/claude-agent-sdk` 0.2.119 (pinned by `@jay-framework/aiditor`)
+tries its `linux-*-musl` binary first on every Linux. A glibc machine needs the musl loader (package
+`musl`) for it to start. Without the loader, `generate:seo` uses the fallback and prints the reason.
 
 **Claims falsified.** Implementation Plan #5 and the "In-place patch" trade-off say `generate:seo` runs
 before `jay-stack build`. In `package.json` it runs after it, so new texts reach the pages on the next
