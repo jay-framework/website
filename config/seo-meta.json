@@ -1430,9 +1430,9 @@
     "description": "Discover starter project templates and Jay plugins. Browse ready-to-use templates with examples and explore our collection of installable plugins."
   },
   "design-log/website/06-seo-metadata-generation": {
-    "hash": "9e636bf9bb1ac7bd",
-    "title": "Hybrid SEO Metadata System",
-    "description": "Hybrid SEO metadata combining deterministic extraction with optional agent refinement. Solves empty descriptions and title-length issues."
+    "hash": "7d153f1d857b7a36",
+    "title": "SEO Metadata Generation",
+    "description": "Generate SEO metadata for markdown pages using a hybrid approach. Deterministic baselines ensure consistency while optional agent copy improves quality."
   },
   "design-log/website/index": {
     "hash": "621ddba607b9be91",

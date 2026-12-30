@@ -164,3 +164,10 @@ entries had no `libc` field. The musl binary cannot start on glibc. ✅ verified
 **Claims falsified.** Implementation Plan #5 and the "In-place patch" trade-off say `generate:seo` runs
 before `jay-stack build`. In `package.json` it runs after it, so new texts reach the pages on the next
 build. Not changed here.
+
+**Checks** (fresh clone, empty HOME, no SSH, no Claude login). `jay-stack-cli validate --json`: 0 errors and
+0 warnings before and after the build. `build:production`: exit 0, 506 pages. With a complete cache:
+"0 need generation". With a Claude login: Claude wrote the metadata of this log and of DL#02.
+
+**Known gap.** `build` regenerates `agent-kit/` after `sync:docs` has read it. After a framework update, the
+new docs texts (and their missing SEO entries) appear only on the next build.

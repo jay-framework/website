@@ -21,5 +21,5 @@ Design logs for the jay-website project — the official website for the Jay Fra
 
 | # | Title | Description |
 |---|-------|-------------|
-| 06 | [SEO Metadata Generation](06-seo-metadata-generation) | **[Implemented]** Deterministic + agent-generated titles/descriptions for synced markdown |
+| 06 | [SEO Metadata Generation](06-seo-metadata-generation) | **[Implemented]** ⚠️ Corrected by DL#06 (Implementation Results: build order) Deterministic + agent-generated titles/descriptions for synced markdown |
 | 07 | [Agent-Readiness Audit Fixes](07-agent-readiness-audit-fixes) | **[Implemented]** ora scan fixes (website part); framework follow-ups in jay DL#256–260, wix DL#61 |
