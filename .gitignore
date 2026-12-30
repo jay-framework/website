@@ -11,4 +11,5 @@ content/docs
 src/skills
 public/*
 !public/.well-known/
+!public/robots.txt
 .aiditor

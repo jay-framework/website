@@ -143,3 +143,24 @@ truncated to **43** so `title + suffix ≤ 60`.
   (`claude-haiku-4-5`, override via `SEO_MODEL`), so steady-state builds make zero API calls.
 - **Baseline quality.** The first-paragraph excerpt is adequate but generic; agent overrides are the
   quality path. The baseline guarantees correctness, not polish.
+
+
+## Implementation Results — build on a machine without a GitHub key (2026-12-30)
+
+**Finding.** On glibc Linux, `generate:seo` always used the baseline, even with a Claude login.
+`@anthropic-ai/claude-agent-sdk` 0.2.119 tries its `linux-*-musl` binary first on every Linux and
+only checks that the package resolves, and `npm ci` installed both variants because the lockfile
+entries had no `libc` field. The musl binary cannot start on glibc. ✅ verified by running both binaries.
+
+**Changes.**
+
+- The SDK is now a direct devDependency (`^0.2.141`). Before, the script used whatever version
+  `@jay-framework/aiditor` pinned. 0.2.141 detects the libc and prefers the matching binary, so no
+  `pathToClaudeCodeExecutable` is needed. 0.3.x has the same fix, but its peer range
+  (`@anthropic-ai/sdk` >= 0.93) did not resolve against the existing lockfile.
+- The fallback still exits 0, and now prints `FALLBACK USED: N doc(s) ...` with the reason, also when
+  only some docs fail or `--limit` skips some.
+
+**Claims falsified.** Implementation Plan #5 and the "In-place patch" trade-off say `generate:seo` runs
+before `jay-stack build`. In `package.json` it runs after it, so new texts reach the pages on the next
+build. Not changed here.

@@ -22,7 +22,7 @@ const SCRIPT_DIR = __dirname;
 const ROOT_DIR = path.resolve(path.join(SCRIPT_DIR, ".."));
 
 // ── Source (jay repo) ──
-const REPO_URL = "git@github.com:jay-framework/jay.git";
+const REPO_URL = "https://github.com/jay-framework/jay.git";
 const BRANCH = "main";
 // Folder (within the repo) to sparse-checkout, and the SKILL.md inside it.
 const SKILL_DIR_IN_REPO = "packages/jay-stack/create-jay/skills/jay";

@@ -1410,9 +1410,9 @@
     "description": "Automated import for Jay Framework design logs. Processes markdown files, uploads images to CDN, rewrites internal links, and manages incremental syncing."
   },
   "design-log/website/02-multi-repo-design-log-sync": {
-    "hash": "7395e18b7014230d",
+    "hash": "c95794c8e17eafc1",
     "title": "Multi-Repo Design Log Sync",
-    "description": "Sync design logs across multiple repositories. Covers route architecture, independent caching per repo, and media configuration handling."
+    "description": "Design Log #02: Generalizing design log sync from single to multi-repo architecture with independent caching, configuration, and routing."
   },
   "design-log/website/03-agent-kit-documentation-pages": {
     "hash": "96fae9f7a7b0df8f",
@@ -1430,9 +1430,9 @@
     "description": "Discover starter project templates and Jay plugins. Browse ready-to-use templates with examples and explore our collection of installable plugins."
   },
   "design-log/website/06-seo-metadata-generation": {
-    "hash": "bb008a0ddc91660f",
-    "title": "SEO Metadata Generation",
-    "description": "Solve markdown documentation SEO issues using a hybrid approach combining deterministic extraction with optional agent-authored metadata overrides."
+    "hash": "9e636bf9bb1ac7bd",
+    "title": "Hybrid SEO Metadata System",
+    "description": "Hybrid SEO metadata combining deterministic extraction with optional agent refinement. Solves empty descriptions and title-length issues."
   },
   "design-log/website/index": {
     "hash": "621ddba607b9be91",

@@ -60,3 +60,10 @@ The `/design-log` landing page links to both sub-routes. Each repo has its own `
 ## Implementation Results
 
 Implemented as designed. The wix repo has 31 markdown files and no images. Adding a new repo requires only appending to the `REPOS` array and creating a page template under `src/pages/design-log/{name}/[slug]/`.
+
+
+## Implementation Results — HTTPS clone URLs (2026-12-30)
+
+⚠️ Correction: the `git@github.com:` URLs in the design above are now `https://github.com/...`, here and
+in `scripts/sync-skill.cjs`. Both repos are public, and SSH made the build fail on a machine without a
+GitHub key.
