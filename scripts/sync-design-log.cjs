@@ -21,12 +21,12 @@ const MEDIA_INDEX_FILE = path.join(
 const REPOS = [
   {
     name: "jay",
-    url: "git@github.com:jay-framework/jay.git",
+    url: "https://github.com/jay-framework/jay.git",
     folder: "design-log",
   },
   {
     name: "wix",
-    url: "git@github.com:jay-framework/wix.git",
+    url: "https://github.com/jay-framework/wix.git",
     folder: "design-log",
   },
 ];

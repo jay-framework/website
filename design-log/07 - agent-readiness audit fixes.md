@@ -128,3 +128,11 @@ flowchart LR
   for every page. Remove these lines once that ships.
 - `trustManifest` uses an `https` identity with no signature or attestations. That is the weakest
   trust level, but it is honest and binds every entry to our domain.
+
+
+## Implementation Results — committed robots.txt (2026-12-30)
+
+`public/robots.txt` is now committed (`.gitignore` ignored it), because `validate` warns when it is
+missing. The content equals what the build generated. An authored file always wins: the build copies
+`public/` and generates its own `robots.txt` only when none exists, so there is one version. If
+`site.baseUrl` in `.jay` changes, update the `Sitemap:` line too.

@@ -103,8 +103,12 @@ async function callModel(system, user) {
   let result = null;
   for await (const msg of run) {
     if (msg.type === "result") {
-      if (msg.subtype === "success") result = msg.result;
-      else throw new Error(`agent ${msg.subtype}${msg.result ? `: ${msg.result}` : ""}`);
+      // The CLI reports e.g. "Not logged in" as a success carrying is_error.
+      if (msg.subtype === "success" && !msg.is_error) result = msg.result;
+      else {
+        const kind = msg.is_error && msg.subtype === "success" ? "error" : msg.subtype;
+        throw new Error(`agent ${kind}${msg.result ? `: ${msg.result}` : ""}`);
+      }
     }
   }
   if (result == null) throw new Error("agent returned no result");
@@ -170,6 +174,15 @@ function patchContentFile(file, text, title, description) {
 
 // ── Main ──
 
+// Say plainly which docs did NOT get Claude's text. The run still exits 0: the
+// baseline is valid metadata, and a build must not fail because of a missing login.
+function reportFallback(count, reason) {
+  if (!count) return;
+  console.warn(
+    `FALLBACK USED: ${count} doc(s) keep the plain baseline title/description, not text from Claude (${reason}).`
+  );
+}
+
 async function main() {
   const cache = seo.loadCache();
   const docs = collect();
@@ -205,11 +218,9 @@ async function main() {
     console.log(`  [1/${todo.length}] ${todo[0].key} — ${r.title}`);
     seo.saveCache(cache);
   } catch (err) {
+    reportFallback(pending.length, `agent unavailable: ${err.message}`);
     console.warn(
-      `Agent SEO generation unavailable (${err.message}) — using deterministic baseline.`
-    );
-    console.warn(
-      "The Claude Agent SDK uses your `claude login` credentials; run `claude` once to authenticate (or set ANTHROPIC_API_KEY)."
+      "If the login is missing: the Claude Agent SDK uses your `claude login` credentials; run `claude` once to authenticate (or set ANTHROPIC_API_KEY)."
     );
     return;
   }
@@ -235,6 +246,10 @@ async function main() {
   seo.saveCache(cache);
 
   console.log(`\nDone: ${done} generated, ${failed} failed. Cache: ${seo.CACHE_FILE}`);
+  reportFallback(
+    pending.length - done,
+    `${failed} failed, ${pending.length - todo.length} skipped by --limit`
+  );
   console.log("Commit config/seo-meta.json, then re-run sync (or build).");
 }
 

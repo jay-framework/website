@@ -143,3 +143,24 @@ truncated to **43** so `title + suffix ≤ 60`.
   (`claude-haiku-4-5`, override via `SEO_MODEL`), so steady-state builds make zero API calls.
 - **Baseline quality.** The first-paragraph excerpt is adequate but generic; agent overrides are the
   quality path. The baseline guarantees correctness, not polish.
+
+
+## Implementation Results — build on a machine without a GitHub key (2026-12-30)
+
+**Change.** The fallback still exits 0, and now prints `FALLBACK USED: N doc(s) ...` with the reason, also
+when only some docs fail or `--limit` skips some.
+
+**Finding, no change made.** `@anthropic-ai/claude-agent-sdk` 0.2.119 (pinned by `@jay-framework/aiditor`)
+tries its `linux-*-musl` binary first on every Linux. A glibc machine needs the musl loader (package
+`musl`) for it to start. Without the loader, `generate:seo` uses the fallback and prints the reason.
+
+**Claims falsified.** Implementation Plan #5 and the "In-place patch" trade-off say `generate:seo` runs
+before `jay-stack build`. In `package.json` it runs after it, so new texts reach the pages on the next
+build. Not changed here.
+
+**Checks** (fresh clone, empty HOME, no SSH, no Claude login). `jay-stack-cli validate --json`: 0 errors and
+0 warnings before and after the build. `build:production`: exit 0, 506 pages. With a complete cache:
+"0 need generation". With a Claude login: Claude wrote the metadata of this log and of DL#02.
+
+**Known gap.** `build` regenerates `agent-kit/` after `sync:docs` has read it. After a framework update, the
+new docs texts (and their missing SEO entries) appear only on the next build.
